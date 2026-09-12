@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Kalimera · Aprende griego</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="phone">
+
+  <!-- ===================== INICIO ===================== -->
+  <section class="screen active" id="screen-inicio">
+    <div class="hero">
+      <div class="hero-top">
+        <div class="hero-logo">&#127963;</div>
+        <button class="icon-btn" id="btn-settings" aria-label="Ajustes">&#9881;</button>
+      </div>
+      <h1 class="hero-title">Καλημέρα</h1>
+      <p class="hero-sub">Tu viaje al griego empieza hoy</p>
+      <div class="hero-meta">
+        <span id="hero-level">Nivel A1</span>
+        <span class="dot">&middot;</span>
+        <span id="hero-percent">0% completado</span>
+      </div>
+      <div class="progress-bar"><div class="progress-bar-fill" id="hero-progress-fill"></div></div>
+    </div>
+
+    <button class="continue-card" id="btn-continue">
+      <span class="continue-icon">&#9654;</span>
+      <span class="continue-text">
+        <strong>Continuar aprendiendo</strong>
+        <small id="continue-sub">Cargando&hellip;</small>
+      </span>
+      <span class="chev">&rsaquo;</span>
+    </button>
+
+    <div class="grid-2">
+      <button class="tile" data-nav="lecciones">
+        <span class="tile-icon tile-icon-blue">&#128218;</span>
+        <strong>Lecciones</strong>
+        <small>Gramática y práctica</small>
+      </button>
+      <button class="tile" data-nav="vocabulario">
+        <span class="tile-icon tile-icon-purple">&#128172;</span>
+        <strong>Vocabulario</strong>
+        <small>Palabras y frases</small>
+      </button>
+      <button class="tile" data-nav="lecciones">
+        <span class="tile-icon tile-icon-yellow">&#127919;</span>
+        <strong>Ejercicios</strong>
+        <small>Pon a prueba lo aprendido</small>
+      </button>
+      <button class="tile" data-nav="vocabulario" data-cat="viaje">
+        <span class="tile-icon tile-icon-green">&#128188;</span>
+        <strong>Viaje</strong>
+        <small>Frases útiles</small>
+      </button>
+    </div>
+  </section>
+
+  <!-- ===================== LECCIONES ===================== -->
+  <section class="screen" id="screen-lecciones">
+    <header class="topbar">
+      <button class="icon-btn back-btn" data-nav="inicio">&#8592;</button>
+      <h2>Lecciones</h2>
+      <span class="topbar-spacer"></span>
+    </header>
+    <div class="lesson-list" id="lesson-list"></div>
+  </section>
+
+  <!-- ===================== DETALLE DE LECCIÓN ===================== -->
+  <section class="screen" id="screen-leccion">
+    <header class="topbar">
+      <button class="icon-btn back-btn" data-nav="lecciones">&#8592;</button>
+      <h2 id="leccion-progreso-label">Lección</h2>
+      <span class="topbar-spacer"></span>
+    </header>
+    <div class="progress-bar thin"><div class="progress-bar-fill" id="leccion-progress-fill"></div></div>
+    <div class="lesson-body" id="leccion-body"></div>
+    <button class="btn-primary sticky-btn" id="btn-leccion-siguiente">Siguiente</button>
+  </section>
+
+  <!-- ===================== EJERCICIO ===================== -->
+  <section class="screen" id="screen-ejercicio">
+    <header class="topbar">
+      <button class="icon-btn back-btn" data-nav="lecciones">&#8592;</button>
+      <h2 id="ejercicio-titulo">Ejercicio 1 de 10</h2>
+      <span class="topbar-spacer"></span>
+    </header>
+    <div class="progress-bar thin"><div class="progress-bar-fill" id="ejercicio-progress-fill"></div></div>
+    <div class="exercise-body">
+      <p class="exercise-prompt" id="exercise-prompt"></p>
+      <p class="exercise-phrase" id="exercise-phrase"></p>
+      <div class="exercise-options" id="exercise-options"></div>
+    </div>
+    <button class="btn-primary sticky-btn" id="btn-exercise-siguiente">Siguiente</button>
+    <button class="link-btn" id="btn-exercise-saltar">Saltar</button>
+  </section>
+
+  <!-- ===================== VOCABULARIO ===================== -->
+  <section class="screen" id="screen-vocabulario">
+    <header class="topbar">
+      <button class="icon-btn back-btn" data-nav="inicio">&#8592;</button>
+      <h2>Vocabulario</h2>
+      <span class="topbar-spacer"></span>
+    </header>
+    <div class="tabs" id="vocab-tabs">
+      <button class="tab active" data-filter="todos">Todos</button>
+      <button class="tab" data-filter="favoritos">Favoritos</button>
+      <button class="tab" data-filter="temas">Por temas</button>
+    </div>
+    <div class="search-box">
+      <span>&#128269;</span>
+      <input type="text" id="vocab-search" placeholder="Buscar palabra o frase...">
+    </div>
+    <div class="vocab-list" id="vocab-list"></div>
+  </section>
+
+  <!-- ===================== PROGRESO ===================== -->
+  <section class="screen" id="screen-progreso">
+    <header class="topbar">
+      <h2>Progreso</h2>
+    </header>
+    <div class="progress-ring-card">
+      <svg viewBox="0 0 120 120" class="ring">
+        <circle cx="60" cy="60" r="52" class="ring-bg"></circle>
+        <circle cx="60" cy="60" r="52" class="ring-fill" id="progress-ring-fill"></circle>
+      </svg>
+      <div class="ring-label">
+        <strong id="ring-percent">0%</strong>
+      </div>
+      <div class="ring-desc">
+        <strong id="ring-level">Nivel A1</strong>
+        <small id="ring-sub">0 de 0 lecciones completadas</small>
+      </div>
+    </div>
+
+    <div class="streak-card">
+      <div class="streak-head">&#128293; Tu racha</div>
+      <div class="streak-days" id="streak-days">
+        <strong id="streak-count">0 días</strong>
+        <small>¡Sigue así!</small>
+      </div>
+      <div class="streak-row" id="streak-row"></div>
+    </div>
+
+    <div class="stats-card">
+      <h3>Estadísticas</h3>
+      <div class="stat-row"><span>&#128214; Palabras aprendidas</span><strong id="stat-words">0</strong></div>
+      <div class="stat-row"><span>&#9989; Ejercicios completados</span><strong id="stat-exercises">0</strong></div>
+      <div class="stat-row"><span>&#9201; Tiempo de estudio</span><strong id="stat-time">0 min</strong></div>
+    </div>
+  </section>
+
+  <!-- ===================== PERFIL ===================== -->
+  <section class="screen" id="screen-perfil">
+    <header class="topbar">
+      <h2>Perfil</h2>
+    </header>
+    <div class="stats-card" id="perfil-body">
+      <p id="auth-status">Conectando con Firebase&hellip;</p>
+    </div>
+  </section>
+
+  <!-- ===================== NAV INFERIOR ===================== -->
+  <nav class="bottom-nav">
+    <button class="nav-item active" data-nav="inicio">
+      <span>&#127968;</span><small>Inicio</small>
+    </button>
+    <button class="nav-item" data-nav="lecciones">
+      <span>&#128218;</span><small>Aprender</small>
+    </button>
+    <button class="nav-item" data-nav="progreso">
+      <span>&#128202;</span><small>Progreso</small>
+    </button>
+    <button class="nav-item" data-nav="perfil">
+      <span>&#128100;</span><small>Perfil</small>
+    </button>
+  </nav>
+
+</div>
+
+<!-- Firebase (módulos v10, vía CDN) -->
+<script type="module" src="{{ url_for('static', filename='js/firebase-config.js') }}"></script>
+<script type="module" src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

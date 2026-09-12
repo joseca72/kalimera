@@ -1,0 +1,443 @@
+// ============================================================
+// Kalimera - lógica de la app
+// ============================================================
+
+const TOTAL_LESSONS = 8;
+
+let LESSONS = [];
+let VOCAB = [];
+let state = {
+  completedLessons: [],
+  favorites: [],
+  stats: { wordsLearned: 0, exercisesCompleted: 0, studyMinutes: 0 },
+  streak: { activeDates: [] }
+};
+
+let uid = null;
+let db, doc, getDoc, setDoc;
+let currentLessonId = null;
+let currentExerciseList = [];
+let currentExerciseIndex = 0;
+let vocabFilter = "todos";
+
+// ---------------- Navegación ----------------
+function goTo(screenName) {
+  document.querySelectorAll(".screen").forEach(s => s.classList.remove("active"));
+  document.getElementById("screen-" + screenName).classList.add("active");
+
+  document.querySelectorAll(".nav-item").forEach(n => n.classList.remove("active"));
+  const navBtn = document.querySelector(`.nav-item[data-nav="${screenName}"]`);
+  if (navBtn) navBtn.classList.add("active");
+
+  if (screenName === "progreso") renderProgress();
+  if (screenName === "vocabulario") renderVocab();
+  if (screenName === "perfil") renderPerfil();
+  window.scrollTo(0, 0);
+}
+
+document.addEventListener("click", (e) => {
+  const navEl = e.target.closest("[data-nav]");
+  if (navEl) goTo(navEl.dataset.nav);
+});
+
+// ---------------- Carga de datos estáticos ----------------
+async function loadData() {
+  const [lessonsRes, vocabRes] = await Promise.all([
+    fetch("/api/lessons"), fetch("/api/vocabulary")
+  ]);
+  LESSONS = (await lessonsRes.json()).lessons;
+  VOCAB = (await vocabRes.json()).words;
+  renderHome();
+  renderLessonList();
+}
+
+// ---------------- Inicio ----------------
+function nextLesson() {
+  return LESSONS.find(l => l.type !== "locked" && !state.completedLessons.includes(l.id));
+}
+
+function renderHome() {
+  const percent = Math.round((state.completedLessons.length / TOTAL_LESSONS) * 100);
+  document.getElementById("hero-percent").textContent = percent + "% completado";
+  document.getElementById("hero-progress-fill").style.width = percent + "%";
+
+  const nl = nextLesson();
+  if (nl) {
+    document.getElementById("continue-sub").textContent = `Lección ${nl.number} · ${nl.title}`;
+    document.getElementById("btn-continue").onclick = () => openLesson(nl.id);
+  } else {
+    document.getElementById("continue-sub").textContent = "¡Has completado todas las lecciones disponibles!";
+    document.getElementById("btn-continue").onclick = () => goTo("lecciones");
+  }
+}
+
+// ---------------- Lecciones (lista) ----------------
+// Todas las lecciones están siempre disponibles: se puede entrar a
+// cualquiera en el orden que se quiera. "done" y "current" son solo
+// indicadores visuales, no restricciones.
+function lessonStatus(lesson) {
+  if (state.completedLessons.includes(lesson.id)) return "done";
+  const nl = nextLesson();
+  if (nl && nl.id === lesson.id) return "current";
+  return "available";
+}
+
+function renderLessonList() {
+  const list = document.getElementById("lesson-list");
+  list.innerHTML = "";
+  LESSONS.forEach(lesson => {
+    const status = lessonStatus(lesson);
+    const item = document.createElement("div");
+    item.className = `lesson-item ${status}`;
+    const icon = status === "done" ? "&#9989;" : "&rsaquo;";
+    item.innerHTML = `
+      <div class="lesson-num">${status === "done" ? "&#10003;" : lesson.number}</div>
+      <div class="lesson-text"><strong>${lesson.title}</strong><small>${lesson.subtitle || ""}</small></div>
+      <div class="lesson-status">${icon}</div>
+    `;
+    item.addEventListener("click", () => openLesson(lesson.id));
+    list.appendChild(item);
+  });
+}
+
+// ---------------- Detalle de lección ----------------
+function openLesson(id) {
+  currentLessonId = id;
+  const lesson = LESSONS.find(l => l.id === id);
+  document.getElementById("leccion-progreso-label").textContent =
+    `Lección ${lesson.number} de ${TOTAL_LESSONS}`;
+  const percent = Math.round((lesson.number / TOTAL_LESSONS) * 100);
+  document.getElementById("leccion-progress-fill").style.width = percent + "%";
+
+  const body = document.getElementById("leccion-body");
+  let html = `<h3>${lesson.title}</h3><p class="subtitle">${lesson.subtitle || ""}</p>`;
+  if (lesson.intro) html += `<p class="subtitle">${lesson.intro}</p>`;
+
+  if (lesson.type === "alphabet") {
+    html += `<div class="alpha-list">` + lesson.alphabet.map(a => `
+      <div class="alpha-row">
+        <div class="alpha-letter">${a.letter}</div>
+        <div class="alpha-info">
+          <span class="alpha-name">${a.name}</span>
+          <span class="alpha-sound">suena como: "${a.sound_es}"</span>
+          <span class="alpha-example">${a.example}</span>
+        </div>
+      </div>`).join("") + `</div>`;
+  } else if (lesson.type === "phrases") {
+    html += `<div class="phrase-list">` + lesson.phrases.map(p => `
+      <div class="phrase-row">
+        <div>
+          <div class="phrase-greek">${p.greek}</div>
+          <div class="phrase-pron">${p.pron}</div>
+        </div>
+        <div class="phrase-es">${p.es}</div>
+      </div>`).join("") + `</div>`;
+  } else if (lesson.type === "grammar") {
+    if (lesson.concept) {
+      html += `<div class="concept-card">
+        <div class="concept-title">&#128161; Concepto clave</div>
+        <p>${lesson.concept}</p>
+      </div>`;
+    }
+    const renderTable = (t) => `
+      ${t.title ? `<p class="subtitle" style="margin-top:18px; font-weight:700; color:var(--text);">${t.title}</p>` : ""}
+      <table class="simple-table"><thead><tr>${
+        t.headers.map(h => `<th>${h}</th>`).join("")
+      }</tr></thead><tbody>${
+        t.rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join("")}</tr>`).join("")
+      }</tbody></table>`;
+
+    if (lesson.tables) {
+      html += lesson.tables.map(renderTable).join("");
+    } else if (lesson.table) {
+      html += renderTable(lesson.table);
+    }
+  }
+  body.innerHTML = html;
+  goTo("leccion");
+}
+
+document.getElementById("btn-leccion-siguiente").addEventListener("click", async () => {
+  if (!state.completedLessons.includes(currentLessonId)) {
+    state.completedLessons.push(currentLessonId);
+    markActiveToday();
+    await saveState();
+  }
+  renderHome();
+  renderLessonList();
+
+  const res = await fetch(`/api/exercises/${currentLessonId}`);
+  const exercises = await res.json();
+  if (exercises.length > 0) {
+    startExercises(exercises);
+  } else {
+    goTo("lecciones");
+  }
+});
+
+// ---------------- Ejercicios ----------------
+function startExercises(exercises) {
+  currentExerciseList = exercises;
+  currentExerciseIndex = 0;
+  renderExercise();
+  goTo("ejercicio");
+}
+
+function renderExercise() {
+  const total = currentExerciseList.length;
+  const ex = currentExerciseList[currentExerciseIndex];
+  document.getElementById("ejercicio-titulo").textContent =
+    `Ejercicio ${currentExerciseIndex + 1} de ${total}`;
+  document.getElementById("ejercicio-progress-fill").style.width =
+    Math.round(((currentExerciseIndex) / total) * 100) + "%";
+  document.getElementById("exercise-prompt").textContent = ex.prompt;
+  document.getElementById("exercise-phrase").textContent = ex.phrase || "";
+
+  const optsWrap = document.getElementById("exercise-options");
+  optsWrap.innerHTML = "";
+  const nextBtn = document.getElementById("btn-exercise-siguiente");
+  nextBtn.disabled = true;
+
+  ex.options.forEach((opt, i) => {
+    const btn = document.createElement("button");
+    btn.className = "exercise-option";
+    btn.textContent = opt;
+    btn.addEventListener("click", () => {
+      if (btn.classList.contains("locked-choice")) return;
+      document.querySelectorAll(".exercise-option").forEach(b => {
+        b.classList.add("locked-choice");
+      });
+      if (i === ex.correct) {
+        btn.classList.add("correct");
+      } else {
+        btn.classList.add("wrong");
+        optsWrap.children[ex.correct].classList.add("correct");
+      }
+      nextBtn.disabled = false;
+    });
+    optsWrap.appendChild(btn);
+  });
+}
+
+document.getElementById("btn-exercise-siguiente").addEventListener("click", async () => {
+  currentExerciseIndex++;
+  if (currentExerciseIndex >= currentExerciseList.length) {
+    state.stats.exercisesCompleted += currentExerciseList.length;
+    state.stats.studyMinutes += 5;
+    await saveState();
+    goTo("lecciones");
+  } else {
+    renderExercise();
+  }
+});
+
+document.getElementById("btn-exercise-saltar").addEventListener("click", () => {
+  currentExerciseIndex++;
+  if (currentExerciseIndex >= currentExerciseList.length) {
+    goTo("lecciones");
+  } else {
+    renderExercise();
+  }
+});
+
+// ---------------- Vocabulario ----------------
+document.getElementById("vocab-tabs").addEventListener("click", (e) => {
+  const btn = e.target.closest(".tab");
+  if (!btn) return;
+  document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
+  btn.classList.add("active");
+  vocabFilter = btn.dataset.filter;
+  renderVocab();
+});
+
+document.getElementById("vocab-search").addEventListener("input", renderVocab);
+
+function renderVocab() {
+  const query = document.getElementById("vocab-search").value.trim().toLowerCase();
+  let words = VOCAB.filter(w =>
+    w.greek.toLowerCase().includes(query) ||
+    w.es.toLowerCase().includes(query) ||
+    w.pron.toLowerCase().includes(query)
+  );
+  if (vocabFilter === "favoritos") {
+    words = words.filter(w => state.favorites.includes(w.greek));
+  }
+
+  const list = document.getElementById("vocab-list");
+  list.innerHTML = "";
+
+  if (vocabFilter === "temas") {
+    const byCat = {};
+    words.forEach(w => { (byCat[w.category] ||= []).push(w); });
+    Object.entries(byCat).forEach(([cat, items]) => {
+      const header = document.createElement("small");
+      header.style.color = "var(--text-dim)";
+      header.style.textTransform = "capitalize";
+      header.style.margin = "6px 0";
+      header.textContent = cat;
+      list.appendChild(header);
+      items.forEach(w => list.appendChild(vocabRow(w)));
+    });
+  } else {
+    words.forEach(w => list.appendChild(vocabRow(w)));
+  }
+
+  if (words.length === 0) {
+    const empty = document.createElement("p");
+    empty.style.color = "var(--text-dim)";
+    empty.style.textAlign = "center";
+    empty.style.marginTop = "24px";
+    empty.textContent = "No se encontraron palabras.";
+    list.appendChild(empty);
+  }
+}
+
+function vocabRow(w) {
+  const row = document.createElement("div");
+  row.className = "vocab-item";
+  const isFav = state.favorites.includes(w.greek);
+  row.innerHTML = `
+    <div class="vocab-word">
+      <strong>${w.greek}</strong>
+      <span class="pron">(${w.pron})</span>
+      <span class="es">${w.es}</span>
+    </div>
+    <div class="vocab-actions">
+      <button class="fav-btn ${isFav ? "active" : ""}">&#9829;</button>
+    </div>
+  `;
+  row.querySelector(".fav-btn").addEventListener("click", async () => {
+    if (state.favorites.includes(w.greek)) {
+      state.favorites = state.favorites.filter(g => g !== w.greek);
+    } else {
+      state.favorites.push(w.greek);
+      if (!state.stats.wordsLearned || state.stats.wordsLearned < state.favorites.length) {
+        state.stats.wordsLearned = Math.max(state.stats.wordsLearned, state.favorites.length);
+      }
+    }
+    await saveState();
+    renderVocab();
+  });
+  return row;
+}
+
+// ---------------- Progreso ----------------
+function renderProgress() {
+  const percent = Math.round((state.completedLessons.length / TOTAL_LESSONS) * 100);
+  document.getElementById("ring-percent").textContent = percent + "%";
+  document.getElementById("ring-level").textContent = "Nivel A1";
+  document.getElementById("ring-sub").textContent =
+    `${state.completedLessons.length} de ${TOTAL_LESSONS} lecciones completadas`;
+
+  const circumference = 326.7;
+  const offset = circumference * (1 - percent / 100);
+  document.getElementById("progress-ring-fill").style.strokeDashoffset = offset;
+
+  const { streakCount, weekMap } = computeStreak();
+  document.getElementById("streak-count").textContent = `${streakCount} día${streakCount === 1 ? "" : "s"}`;
+
+  const dayLabels = ["L", "M", "X", "J", "V", "S", "D"];
+  const row = document.getElementById("streak-row");
+  row.innerHTML = "";
+  dayLabels.forEach((label, i) => {
+    const el = document.createElement("div");
+    el.className = "streak-day" + (weekMap[i] ? " done" : "");
+    el.innerHTML = weekMap[i] ? "&#10003;" : label;
+    row.appendChild(el);
+  });
+
+  document.getElementById("stat-words").textContent = state.favorites.length;
+  document.getElementById("stat-exercises").textContent = state.stats.exercisesCompleted;
+  const mins = state.stats.studyMinutes;
+  document.getElementById("stat-time").textContent =
+    mins >= 60 ? `${Math.floor(mins / 60)}h ${mins % 60}min` : `${mins} min`;
+}
+
+function markActiveToday() {
+  const today = new Date().toISOString().slice(0, 10);
+  if (!state.streak.activeDates.includes(today)) {
+    state.streak.activeDates.push(today);
+  }
+}
+
+function computeStreak() {
+  const dates = new Set(state.streak.activeDates);
+  let streakCount = 0;
+  let cursor = new Date();
+  // cuenta hacia atrás desde hoy mientras haya actividad consecutiva
+  while (dates.has(cursor.toISOString().slice(0, 10))) {
+    streakCount++;
+    cursor.setDate(cursor.getDate() - 1);
+  }
+
+  // mapa de la semana actual (lunes=0 ... domingo=6)
+  const now = new Date();
+  const dayOfWeek = (now.getDay() + 6) % 7; // convierte domingo=0 a domingo=6
+  const monday = new Date(now);
+  monday.setDate(now.getDate() - dayOfWeek);
+
+  const weekMap = [];
+  for (let i = 0; i < 7; i++) {
+    const d = new Date(monday);
+    d.setDate(monday.getDate() + i);
+    weekMap.push(dates.has(d.toISOString().slice(0, 10)));
+  }
+  return { streakCount, weekMap };
+}
+
+// ---------------- Perfil ----------------
+function renderPerfil() {
+  const el = document.getElementById("auth-status");
+  el.textContent = uid
+    ? `Conectado · tu progreso se guarda automáticamente en la nube.`
+    : "No se pudo conectar con Firebase. Revisa static/js/firebase-config.js.";
+}
+
+// ---------------- Firebase: carga y guardado de estado ----------------
+async function saveState() {
+  if (!uid || !db) return;
+  try {
+    await setDoc(doc(db, "users", uid), state, { merge: false });
+  } catch (err) {
+    console.error("Error guardando en Firestore:", err);
+  }
+}
+
+async function loadState() {
+  if (!uid || !db) return;
+  try {
+    const snap = await getDoc(doc(db, "users", uid));
+    if (snap.exists()) {
+      state = { ...state, ...snap.data() };
+    }
+  } catch (err) {
+    console.error("Error leyendo Firestore:", err);
+  }
+}
+
+async function initFirebase() {
+  const fb = window.__firebase;
+  db = fb.db;
+  doc = fb.doc;
+  getDoc = fb.getDoc;
+  setDoc = fb.setDoc;
+
+  fb.onAuthStateChanged(fb.auth, async (user) => {
+    if (user) {
+      uid = user.uid;
+      await loadState();
+      renderHome();
+      renderLessonList();
+    }
+  });
+
+  try {
+    await fb.signInAnonymously(fb.auth);
+  } catch (err) {
+    console.error("No se pudo iniciar sesión anónima en Firebase:", err);
+  }
+}
+
+// ---------------- Arranque ----------------
+window.addEventListener("firebase-ready", initFirebase);
+loadData();

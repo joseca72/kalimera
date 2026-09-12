@@ -1,0 +1,214 @@
+{
+  "lessons": [
+    {
+      "id": "alfabeto",
+      "number": 1,
+      "title": "El alfabeto griego",
+      "subtitle": "Aprende las letras y su pronunciación",
+      "type": "alphabet",
+      "intro": "El griego usa su propio alfabeto, con 24 letras. Muchas se parecen a las que ya usas en matemáticas. Aquí tienes cada letra con cómo suena usando el alfabeto español.",
+      "alphabet": [
+        {"letter": "Α α", "name": "alfa", "sound_es": "a", "example": "άνθρωπος (ánzropos) = persona"},
+        {"letter": "Β β", "name": "vita", "sound_es": "v", "example": "βιβλίο (vivlío) = libro"},
+        {"letter": "Γ γ", "name": "gama", "sound_es": "g suave (entre g y y)", "example": "γάτα (gáta) = gato"},
+        {"letter": "Δ δ", "name": "delta", "sound_es": "d suave (como la d de nada)", "example": "δρόμος (drómos) = calle"},
+        {"letter": "Ε ε", "name": "épsilon", "sound_es": "e", "example": "ελπίδα (elpída) = esperanza"},
+        {"letter": "Ζ ζ", "name": "zita", "sound_es": "z (como en inglés zoo)", "example": "ζωή (zoí) = vida"},
+        {"letter": "Η η", "name": "ita", "sound_es": "i", "example": "ήλιος (ílios) = sol"},
+        {"letter": "Θ θ", "name": "zita/theta", "sound_es": "z española (como en cielo)", "example": "θάλασσα (zálasa) = mar"},
+        {"letter": "Ι ι", "name": "iota", "sound_es": "i", "example": "ιδέα (idéa) = idea"},
+        {"letter": "Κ κ", "name": "kapa", "sound_es": "k", "example": "καλός (kalós) = bueno"},
+        {"letter": "Λ λ", "name": "lambda", "sound_es": "l", "example": "λέξη (léxi) = palabra"},
+        {"letter": "Μ μ", "name": "mi", "sound_es": "m", "example": "μέρα (méra) = día"},
+        {"letter": "Ν ν", "name": "ni", "sound_es": "n", "example": "νερό (neró) = agua"},
+        {"letter": "Ξ ξ", "name": "xi", "sound_es": "x (ks)", "example": "ξένος (xénos) = extranjero"},
+        {"letter": "Ο ο", "name": "ómicron", "sound_es": "o", "example": "όνομα (ónoma) = nombre"},
+        {"letter": "Π π", "name": "pi", "sound_es": "p", "example": "πόλη (póli) = ciudad"},
+        {"letter": "Ρ ρ", "name": "ro", "sound_es": "r", "example": "ρολόι (rolói) = reloj"},
+        {"letter": "Σ σ/ς", "name": "sigma", "sound_es": "s", "example": "σπίτι (spíti) = casa"},
+        {"letter": "Τ τ", "name": "taf", "sound_es": "t", "example": "τι (ti) = qué"},
+        {"letter": "Υ υ", "name": "ípsilon", "sound_es": "i", "example": "ύπνος (ípnos) = sueño"},
+        {"letter": "Φ φ", "name": "fi", "sound_es": "f", "example": "φίλος (fílos) = amigo"},
+        {"letter": "Χ χ", "name": "ji", "sound_es": "j (como la jota española)", "example": "χαρά (jará) = alegría"},
+        {"letter": "Ψ ψ", "name": "psi", "sound_es": "ps", "example": "ψωμί (psomí) = pan"},
+        {"letter": "Ω ω", "name": "omega", "sound_es": "o", "example": "ώρα (óra) = hora"}
+      ]
+    },
+    {
+      "id": "saludos",
+      "number": 2,
+      "title": "Saludos y presentaciones",
+      "subtitle": "Frases básicas para empezar",
+      "type": "phrases",
+      "intro": "Con estas frases ya puedes saludar, presentarte y despedirte en griego.",
+      "phrases": [
+        {"greek": "Γεια σου", "pron": "Yá su", "es": "Hola (informal)"},
+        {"greek": "Γεια σας", "pron": "Yá sas", "es": "Hola (formal / a varias personas)"},
+        {"greek": "Καλημέρα", "pron": "Kaliméra", "es": "Buenos días"},
+        {"greek": "Καλησπέρα", "pron": "Kalispéra", "es": "Buenas tardes"},
+        {"greek": "Καληνύχτα", "pron": "Kaliníjta", "es": "Buenas noches"},
+        {"greek": "Πώς σε λένε;", "pron": "Pos se léne?", "es": "¿Cómo te llamas?"},
+        {"greek": "Με λένε...", "pron": "Me léne...", "es": "Me llamo..."},
+        {"greek": "Χάρηκα", "pron": "Járika", "es": "Encantado/a"},
+        {"greek": "Αντίο", "pron": "Adío", "es": "Adiós"}
+      ]
+    },
+    {
+      "id": "sustantivos",
+      "number": 3,
+      "title": "Sustantivos y artículos",
+      "subtitle": "Género, número y artículos",
+      "type": "grammar",
+      "intro": "En griego los sustantivos tienen género (masculino, femenino, neutro) y el artículo cambia según el género.",
+      "table": {
+        "headers": ["Género", "Artículo", "Ejemplo"],
+        "rows": [
+          ["Masculino", "ο (o)", "ο άντρας (o ándras) = el hombre"],
+          ["Femenino", "η (i)", "η γυναίκα (i yinéka) = la mujer"],
+          ["Neutro", "το (to)", "το παιδί (to pedí) = el niño/a"]
+        ]
+      }
+    },
+    {
+      "id": "adjetivos",
+      "number": 4,
+      "title": "Adjetivos",
+      "subtitle": "Cómo describir personas y cosas",
+      "type": "grammar",
+      "intro": "Los adjetivos concuerdan en género y número con el sustantivo al que acompañan.",
+      "table": {
+        "headers": ["Masculino", "Femenino", "Neutro", "Significado"],
+        "rows": [
+          ["καλός (kalós)", "καλή (kalí)", "καλό (kaló)", "bueno/a"],
+          ["μεγάλος (megálos)", "μεγάλη (megáli)", "μεγάλο (megálo)", "grande"],
+          ["μικρός (mikrós)", "μικρή (mikrí)", "μικρό (mikró)", "pequeño/a"]
+        ]
+      }
+    },
+    {
+      "id": "presente",
+      "number": 5,
+      "title": "Presente de los verbos",
+      "subtitle": "Conjugación básica",
+      "type": "grammar",
+      "intro": "Aprende a conjugar los verbos en presente, que es el tiempo más usado en griego.",
+      "concept": "En griego, los verbos se conjugan según la persona, el número y el tiempo. El presente indica una acción que ocurre ahora o de forma habitual.",
+      "table": {
+        "headers": ["Persona", "Verbo: λύω (hablar)"],
+        "rows": [
+          ["Εγώ", "λύω (yo hablo)"],
+          ["Εσύ", "λες (tú hablas)"],
+          ["Αυτός/Αυτή/Αυτό", "λέει (él/ella habla)"],
+          ["Εμείς", "λέμε (nosotros hablamos)"],
+          ["Εσείς", "λέτε (vosotros habláis)"],
+          ["Αυτοί/Αυτές/Αυτά", "λένε (ellos/ellas hablan)"]
+        ]
+      }
+    },
+    {
+      "id": "pronombres",
+      "number": 6,
+      "title": "Pronombres",
+      "subtitle": "Personales, posesivos y reflexivos",
+      "type": "grammar",
+      "intro": "Ya conoces los pronombres personales de la lección 5. Ahora toca los posesivos (que van después del sustantivo) y el reflexivo.",
+      "concept": "Los posesivos griegos son cortos y van SIEMPRE detrás del sustantivo, no delante como en español: 'το σπίτι μου' es literalmente 'la casa mi' = mi casa.",
+      "tables": [
+        {
+          "title": "Personales (recordatorio)",
+          "headers": ["Griego", "Significado"],
+          "rows": [
+            ["εγώ (egó)", "yo"],
+            ["εσύ (esí)", "tú"],
+            ["αυτός/αυτή/αυτό (aftós/aftí/aftó)", "él / ella / ello"],
+            ["εμείς (emís)", "nosotros"],
+            ["εσείς (esís)", "vosotros"],
+            ["αυτοί/αυτές/αυτά (aftí/aftés/aftá)", "ellos / ellas"]
+          ]
+        },
+        {
+          "title": "Posesivos (van después del sustantivo)",
+          "headers": ["Griego", "Significado", "Ejemplo"],
+          "rows": [
+            ["μου (mu)", "mi", "το σπίτι μου = mi casa"],
+            ["σου (su)", "tu", "το σπίτι σου = tu casa"],
+            ["του (tu)", "su (de él)", "το σπίτι του = su casa (de él)"],
+            ["της (tis)", "su (de ella)", "το σπίτι της = su casa (de ella)"],
+            ["μας (mas)", "nuestro", "το σπίτι μας = nuestra casa"],
+            ["σας (sas)", "vuestro", "το σπίτι σας = vuestra casa"],
+            ["τους (tus)", "su (de ellos)", "το σπίτι τους = su casa (de ellos)"]
+          ]
+        },
+        {
+          "title": "Reflexivo",
+          "headers": ["Griego", "Significado"],
+          "rows": [
+            ["τον εαυτό μου (ton eaftó mu)", "a mí mismo/a"],
+            ["τον εαυτό σου (ton eaftó su)", "a ti mismo/a"],
+            ["τον εαυτό του/της (ton eaftó tu/tis)", "a él/ella mismo/a"],
+            ["τον εαυτό μας (ton eaftó mas)", "a nosotros mismos"],
+            ["τον εαυτό σας (ton eaftó sas)", "a vosotros mismos"],
+            ["τον εαυτό τους (ton eaftó tus)", "a ellos mismos"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pasado_futuro",
+      "number": 7,
+      "title": "Pasado y futuro",
+      "subtitle": "Tiempos verbales",
+      "type": "grammar",
+      "intro": "Con el presente que ya sabes, más el pasado y el futuro, puedes contar casi cualquier cosa.",
+      "concept": "El pasado simple (aoristo) suele añadir el acento hacia el principio de la palabra y cambia la terminación. El futuro se forma simplemente poniendo 'θα' (za) delante del verbo en presente/aoristo: 'θα' + verbo = acción futura.",
+      "tables": [
+        {
+          "title": "Pasado (aoristo) — λύνω (resolver/desatar)",
+          "headers": ["Persona", "Forma"],
+          "rows": [
+            ["Εγώ", "έλυσα (élisa) = yo resolví"],
+            ["Εσύ", "έλυσες (élises) = tú resolviste"],
+            ["Αυτός/Αυτή/Αυτό", "έλυσε (élise) = él/ella resolvió"],
+            ["Εμείς", "λύσαμε (lísame) = nosotros resolvimos"],
+            ["Εσείς", "λύσατε (lísate) = vosotros resolvisteis"],
+            ["Αυτοί/Αυτές/Αυτά", "έλυσαν (élisan) = ellos resolvieron"]
+          ]
+        },
+        {
+          "title": "Futuro — θα + λύνω",
+          "headers": ["Persona", "Forma"],
+          "rows": [
+            ["Εγώ", "θα λύσω (za líso) = yo resolveré"],
+            ["Εσύ", "θα λύσεις (za lísis) = tú resolverás"],
+            ["Αυτός/Αυτή/Αυτό", "θα λύσει (za lísi) = él/ella resolverá"],
+            ["Εμείς", "θα λύσουμε (za lísume) = nosotros resolveremos"],
+            ["Εσείς", "θα λύσετε (za lísete) = vosotros resolveréis"],
+            ["Αυτοί/Αυτές/Αυτά", "θα λύσουν (za lísun) = ellos resolverán"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frases_utiles",
+      "number": 8,
+      "title": "Frases útiles",
+      "subtitle": "En el día a día",
+      "type": "phrases",
+      "intro": "Frases que te van a servir en el restaurante, la calle, la tienda... el kit de supervivencia.",
+      "phrases": [
+        {"greek": "Πόσο κάνει;", "pron": "Póso káni?", "es": "¿Cuánto cuesta?"},
+        {"greek": "Τον λογαριασμό, παρακαλώ", "pron": "Ton logariazmó, parakaló", "es": "La cuenta, por favor"},
+        {"greek": "Πού είναι η τουαλέτα;", "pron": "Pu íne i tualéta?", "es": "¿Dónde está el baño?"},
+        {"greek": "Μπορείτε να με βοηθήσετε;", "pron": "Boríte na me voizísete?", "es": "¿Puede ayudarme?"},
+        {"greek": "Δεν καταλαβαίνω", "pron": "Den katalavéno", "es": "No entiendo"},
+        {"greek": "Μιλάτε αγγλικά;", "pron": "Miláte angliká?", "es": "¿Habla inglés?"},
+        {"greek": "Θα ήθελα...", "pron": "Za íthela...", "es": "Me gustaría..."},
+        {"greek": "Ένα εισιτήριο, παρακαλώ", "pron": "Éna isitírio, parakaló", "es": "Un billete, por favor"},
+        {"greek": "Βοήθεια!", "pron": "Voízia!", "es": "¡Ayuda!"},
+        {"greek": "Καλή όρεξη", "pron": "Kalí órexi", "es": "Buen provecho"},
+        {"greek": "Στην υγειά μας!", "pron": "Stin iyá mas!", "es": "¡Salud! (brindis)"},
+        {"greek": "Πού είναι ο σταθμός;", "pron": "Pu íne o stazmós?", "es": "¿Dónde está la estación?"}
+      ]
+    }
+  ]
+}

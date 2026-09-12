@@ -1,0 +1,168 @@
+{
+  "alfabeto": [
+    {
+      "prompt": "¿Qué letra suena como la 'z' española (como en 'cielo')?",
+      "phrase": "",
+      "options": ["Θ θ", "Δ δ", "Χ χ", "Φ φ"],
+      "correct": 0
+    },
+    {
+      "prompt": "¿Cómo se pronuncia la letra Χ χ?",
+      "phrase": "",
+      "options": ["Como 'k'", "Como la 'j' española", "Como 'f'", "Como 'p'"],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Qué letra suena como 'ps'?",
+      "phrase": "",
+      "options": ["Ξ ξ", "Ψ ψ", "Π π", "Σ σ"],
+      "correct": 1
+    },
+    {
+      "prompt": "La letra Β β suena como...",
+      "phrase": "",
+      "options": ["b", "v", "m", "n"],
+      "correct": 1
+    }
+  ],
+  "saludos": [
+    {
+      "prompt": "¿Qué significa 'Καλησπέρα'?",
+      "phrase": "",
+      "options": ["Buenos días", "Buenas tardes", "Buenas noches", "Adiós"],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo se dice 'Me llamo...' en griego?",
+      "phrase": "",
+      "options": ["Πώς σε λένε;", "Χάρηκα", "Με λένε...", "Αντίο"],
+      "correct": 2
+    },
+    {
+      "prompt": "¿Cómo se dice 'Encantado/a' en griego?",
+      "phrase": "",
+      "options": ["Γεια σου", "Χάρηκα", "Καληνύχτα", "Αντίο"],
+      "correct": 1
+    }
+  ],
+  "sustantivos": [
+    {
+      "prompt": "¿Qué artículo usa un sustantivo femenino?",
+      "phrase": "",
+      "options": ["ο", "η", "το", "οι"],
+      "correct": 1
+    },
+    {
+      "prompt": "'το παιδί' significa...",
+      "phrase": "",
+      "options": ["el hombre", "la mujer", "el/la niño/a", "el amigo"],
+      "correct": 2
+    },
+    {
+      "prompt": "¿Qué género tiene 'ο άντρας'?",
+      "phrase": "",
+      "options": ["Masculino", "Femenino", "Neutro", "Plural"],
+      "correct": 0
+    }
+  ],
+  "adjetivos": [
+    {
+      "prompt": "¿Cuál es la forma femenina de 'καλός' (bueno)?",
+      "phrase": "",
+      "options": ["καλή", "καλό", "καλούς", "καλές"],
+      "correct": 0
+    },
+    {
+      "prompt": "'μεγάλο' concuerda con un sustantivo...",
+      "phrase": "",
+      "options": ["masculino", "femenino", "neutro", "plural"],
+      "correct": 2
+    },
+    {
+      "prompt": "Traduce: 'pequeño' (masculino)",
+      "phrase": "",
+      "options": ["μικρός", "μικρή", "μικρό", "μικρά"],
+      "correct": 0
+    }
+  ],
+  "presente": [
+    {
+      "prompt": "Traduce la frase al griego:",
+      "phrase": "Yo hablo griego.",
+      "options": ["Αυτός μιλάει ελληνικά.", "Εγώ μιλάω ελληνικά.", "Εμείς μιλάμε ελληνικά.", "Εσείς μιλάτε ελληνικά."],
+      "correct": 1
+    },
+    {
+      "prompt": "Traduce la frase al griego:",
+      "phrase": "Vosotros habláis griego.",
+      "options": ["Εγώ μιλάω ελληνικά.", "Αυτοί μιλάνε ελληνικά.", "Εσείς μιλάτε ελληνικά.", "Εσύ μιλάς ελληνικά."],
+      "correct": 2
+    },
+    {
+      "prompt": "¿Cómo se dice 'ella habla' en griego?",
+      "phrase": "",
+      "options": ["Αυτή μιλάει.", "Αυτή μιλάω.", "Αυτή μιλάτε.", "Αυτή μιλάμε."],
+      "correct": 0
+    }
+  ],
+  "pronombres": [
+    {
+      "prompt": "¿Cómo se dice 'mi casa' en griego?",
+      "phrase": "",
+      "options": ["το σπίτι σου", "το σπίτι μου", "το σπίτι του", "το σπίτι μας"],
+      "correct": 1
+    },
+    {
+      "prompt": "'τον εαυτό του' significa...",
+      "phrase": "",
+      "options": ["a mí mismo", "a ti mismo", "a él mismo", "a nosotros mismos"],
+      "correct": 2
+    },
+    {
+      "prompt": "¿Qué pronombre corresponde a 'nosotros'?",
+      "phrase": "",
+      "options": ["εσείς", "εμείς", "αυτοί", "εσύ"],
+      "correct": 1
+    }
+  ],
+  "pasado_futuro": [
+    {
+      "prompt": "¿Cómo se dice 'yo resolví' (pasado) del verbo λύνω?",
+      "phrase": "",
+      "options": ["λύνω", "έλυσα", "θα λύσω", "λύσαμε"],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Qué partícula se usa para formar el futuro en griego?",
+      "phrase": "",
+      "options": ["να", "θα", "που", "δεν"],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo se dice 'nosotros resolveremos'?",
+      "phrase": "",
+      "options": ["θα λύσουμε", "λύσαμε", "λύνουμε", "θα λύσω"],
+      "correct": 0
+    }
+  ],
+  "frases_utiles": [
+    {
+      "prompt": "¿Cómo se pide la cuenta en griego?",
+      "phrase": "",
+      "options": ["Πόσο κάνει;", "Τον λογαριασμό, παρακαλώ", "Πού είναι η τουαλέτα;", "Καλή όρεξη"],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Qué significa 'Δεν καταλαβαίνω'?",
+      "phrase": "",
+      "options": ["No entiendo", "No quiero", "No puedo", "No sé"],
+      "correct": 0
+    },
+    {
+      "prompt": "¿Cómo se dice '¡Ayuda!'?",
+      "phrase": "",
+      "options": ["Βοήθεια!", "Παρακαλώ!", "Συγγνώμη!", "Ευχαριστώ!"],
+      "correct": 0
+    }
+  ]
+}
