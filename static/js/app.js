@@ -446,7 +446,15 @@ document.getElementById("form-login").addEventListener("submit", async (e) => {
   const errorEl = document.getElementById("login-error");
   errorEl.textContent = "";
   try {
-    await window.__firebase.signInWithEmailAndPassword(window.__firebase.auth, email, password);
+    const cred = await window.__firebase.signInWithEmailAndPassword(
+      window.__firebase.auth, email, password
+    );
+    currentUser = cred.user;
+    uid = currentUser.uid;
+    await loadState();
+    renderHome();
+    renderLessonList();
+    renderPerfil();
   } catch (err) {
     errorEl.textContent = authErrorMessage(err.code);
   }
