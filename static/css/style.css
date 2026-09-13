@@ -405,3 +405,11 @@ body{
   body{ padding:24px 0; }
   .phone{ border-radius:32px; box-shadow:0 30px 80px rgba(0,0,0,.55); border:1px solid var(--border); }
 }
+
+
+.tile-icon i{
+  width: 18px;
+  height: 18px;
+  stroke-width: 2.2;
+  color: #fff;
+}
