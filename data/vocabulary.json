@@ -1,285 +1,2548 @@
 {
   "words": [
-    {"greek": "καλημέρα", "pron": "kaliméra", "es": "Buenos días", "category": "saludos"},
-    {"greek": "καλησπέρα", "pron": "kalispéra", "es": "Buenas tardes", "category": "saludos"},
-    {"greek": "καληνύχτα", "pron": "kaliníjta", "es": "Buenas noches", "category": "saludos"},
-    {"greek": "γεια σου", "pron": "yá su", "es": "Hola (informal)", "category": "saludos"},
-    {"greek": "γεια σας", "pron": "yá sas", "es": "Hola (formal)", "category": "saludos"},
-    {"greek": "αντίο", "pron": "adío", "es": "Adiós", "category": "saludos"},
-    {"greek": "ευχαριστώ", "pron": "efjaristó", "es": "Gracias", "category": "saludos"},
-    {"greek": "παρακαλώ", "pron": "parakaló", "es": "Por favor / de nada", "category": "saludos"},
-    {"greek": "συγγνώμη", "pron": "sigknómi", "es": "Perdón / disculpa", "category": "saludos"},
-    {"greek": "χάρηκα", "pron": "járika", "es": "Encantado/a", "category": "saludos"},
-
-    {"greek": "ναι", "pron": "ne", "es": "Sí", "category": "basico"},
-    {"greek": "όχι", "pron": "óji", "es": "No", "category": "basico"},
-    {"greek": "εγώ", "pron": "egó", "es": "Yo", "category": "basico"},
-    {"greek": "εσύ", "pron": "esí", "es": "Tú", "category": "basico"},
-    {"greek": "αυτός", "pron": "aftós", "es": "Él", "category": "basico"},
-    {"greek": "αυτή", "pron": "aftí", "es": "Ella", "category": "basico"},
-    {"greek": "εμείς", "pron": "emís", "es": "Nosotros", "category": "basico"},
-    {"greek": "εσείς", "pron": "esís", "es": "Vosotros", "category": "basico"},
-    {"greek": "αυτοί", "pron": "aftí", "es": "Ellos", "category": "basico"},
-    {"greek": "τι", "pron": "ti", "es": "Qué", "category": "basico"},
-    {"greek": "πού", "pron": "pu", "es": "Dónde", "category": "basico"},
-    {"greek": "πότε", "pron": "póte", "es": "Cuándo", "category": "basico"},
-    {"greek": "γιατί", "pron": "yatí", "es": "Por qué", "category": "basico"},
-    {"greek": "πώς", "pron": "pos", "es": "Cómo", "category": "basico"},
-    {"greek": "ποιος", "pron": "pios", "es": "Quién", "category": "basico"},
-
-    {"greek": "ένα", "pron": "éna", "es": "Uno", "category": "numeros"},
-    {"greek": "δύο", "pron": "dío", "es": "Dos", "category": "numeros"},
-    {"greek": "τρία", "pron": "tría", "es": "Tres", "category": "numeros"},
-    {"greek": "τέσσερα", "pron": "tésera", "es": "Cuatro", "category": "numeros"},
-    {"greek": "πέντε", "pron": "pénde", "es": "Cinco", "category": "numeros"},
-    {"greek": "έξι", "pron": "éxi", "es": "Seis", "category": "numeros"},
-    {"greek": "επτά", "pron": "eptá", "es": "Siete", "category": "numeros"},
-    {"greek": "οκτώ", "pron": "októ", "es": "Ocho", "category": "numeros"},
-    {"greek": "εννέα", "pron": "ennéa", "es": "Nueve", "category": "numeros"},
-    {"greek": "δέκα", "pron": "déka", "es": "Diez", "category": "numeros"},
-    {"greek": "έντεκα", "pron": "éndeka", "es": "Once", "category": "numeros"},
-    {"greek": "δώδεκα", "pron": "dódeka", "es": "Doce", "category": "numeros"},
-    {"greek": "είκοσι", "pron": "íkosi", "es": "Veinte", "category": "numeros"},
-    {"greek": "τριάντα", "pron": "triánda", "es": "Treinta", "category": "numeros"},
-    {"greek": "σαράντα", "pron": "saránda", "es": "Cuarenta", "category": "numeros"},
-    {"greek": "πενήντα", "pron": "penínda", "es": "Cincuenta", "category": "numeros"},
-    {"greek": "εκατό", "pron": "ekató", "es": "Cien", "category": "numeros"},
-    {"greek": "χίλια", "pron": "jília", "es": "Mil", "category": "numeros"},
-
-    {"greek": "κόκκινο", "pron": "kókino", "es": "Rojo", "category": "colores"},
-    {"greek": "μπλε", "pron": "ble", "es": "Azul", "category": "colores"},
-    {"greek": "πράσινο", "pron": "prásino", "es": "Verde", "category": "colores"},
-    {"greek": "κίτρινο", "pron": "kítrino", "es": "Amarillo", "category": "colores"},
-    {"greek": "μαύρο", "pron": "mávro", "es": "Negro", "category": "colores"},
-    {"greek": "άσπρο", "pron": "áspro", "es": "Blanco", "category": "colores"},
-    {"greek": "πορτοκαλί", "pron": "portokalí", "es": "Naranja (color)", "category": "colores"},
-    {"greek": "ροζ", "pron": "roz", "es": "Rosa", "category": "colores"},
-    {"greek": "καφέ", "pron": "kafé", "es": "Marrón", "category": "colores"},
-    {"greek": "γκρι", "pron": "gri", "es": "Gris", "category": "colores"},
-
-    {"greek": "Δευτέρα", "pron": "Deftéra", "es": "Lunes", "category": "dias"},
-    {"greek": "Τρίτη", "pron": "Tríti", "es": "Martes", "category": "dias"},
-    {"greek": "Τετάρτη", "pron": "Tetárti", "es": "Miércoles", "category": "dias"},
-    {"greek": "Πέμπτη", "pron": "Pémpti", "es": "Jueves", "category": "dias"},
-    {"greek": "Παρασκευή", "pron": "Paraskeví", "es": "Viernes", "category": "dias"},
-    {"greek": "Σάββατο", "pron": "Sávato", "es": "Sábado", "category": "dias"},
-    {"greek": "Κυριακή", "pron": "Kiriakí", "es": "Domingo", "category": "dias"},
-
-    {"greek": "Ιανουάριος", "pron": "Ianuários", "es": "Enero", "category": "meses"},
-    {"greek": "Φεβρουάριος", "pron": "Fevruários", "es": "Febrero", "category": "meses"},
-    {"greek": "Μάρτιος", "pron": "Mártios", "es": "Marzo", "category": "meses"},
-    {"greek": "Απρίλιος", "pron": "Aprílios", "es": "Abril", "category": "meses"},
-    {"greek": "Μάιος", "pron": "Máios", "es": "Mayo", "category": "meses"},
-    {"greek": "Ιούνιος", "pron": "Iúnios", "es": "Junio", "category": "meses"},
-    {"greek": "Ιούλιος", "pron": "Iúlios", "es": "Julio", "category": "meses"},
-    {"greek": "Αύγουστος", "pron": "Ávgustos", "es": "Agosto", "category": "meses"},
-    {"greek": "Σεπτέμβριος", "pron": "Septémvrios", "es": "Septiembre", "category": "meses"},
-    {"greek": "Οκτώβριος", "pron": "Októvrios", "es": "Octubre", "category": "meses"},
-    {"greek": "Νοέμβριος", "pron": "Noémvrios", "es": "Noviembre", "category": "meses"},
-    {"greek": "Δεκέμβριος", "pron": "Dekémvrios", "es": "Diciembre", "category": "meses"},
-
-    {"greek": "οικογένεια", "pron": "ikoyénia", "es": "Familia", "category": "familia"},
-    {"greek": "μητέρα", "pron": "mitéra", "es": "Madre", "category": "familia"},
-    {"greek": "πατέρας", "pron": "patéras", "es": "Padre", "category": "familia"},
-    {"greek": "αδελφός", "pron": "adelfós", "es": "Hermano", "category": "familia"},
-    {"greek": "αδελφή", "pron": "adelfí", "es": "Hermana", "category": "familia"},
-    {"greek": "γιος", "pron": "yos", "es": "Hijo", "category": "familia"},
-    {"greek": "κόρη", "pron": "kóri", "es": "Hija", "category": "familia"},
-    {"greek": "παππούς", "pron": "papús", "es": "Abuelo", "category": "familia"},
-    {"greek": "γιαγιά", "pron": "yayá", "es": "Abuela", "category": "familia"},
-    {"greek": "θείος", "pron": "zíos", "es": "Tío", "category": "familia"},
-    {"greek": "θεία", "pron": "zía", "es": "Tía", "category": "familia"},
-    {"greek": "ξάδερφος", "pron": "ksáderfos", "es": "Primo", "category": "familia"},
-    {"greek": "σύζυγος", "pron": "sízigos", "es": "Esposo/a", "category": "familia"},
-    {"greek": "φίλος", "pron": "fílos", "es": "Amigo", "category": "familia"},
-    {"greek": "φίλη", "pron": "fíli", "es": "Amiga", "category": "familia"},
-
-    {"greek": "ψωμί", "pron": "psomí", "es": "Pan", "category": "comida"},
-    {"greek": "νερό", "pron": "neró", "es": "Agua", "category": "comida"},
-    {"greek": "κρασί", "pron": "krasí", "es": "Vino", "category": "comida"},
-    {"greek": "γάλα", "pron": "gála", "es": "Leche", "category": "comida"},
-    {"greek": "τυρί", "pron": "tirí", "es": "Queso", "category": "comida"},
-    {"greek": "κρέας", "pron": "kréas", "es": "Carne", "category": "comida"},
-    {"greek": "ψάρι", "pron": "psári", "es": "Pescado", "category": "comida"},
-    {"greek": "λαχανικά", "pron": "lajaniká", "es": "Verduras", "category": "comida"},
-    {"greek": "φρούτο", "pron": "frúto", "es": "Fruta", "category": "comida"},
-    {"greek": "μήλο", "pron": "mílo", "es": "Manzana", "category": "comida"},
-    {"greek": "πορτοκάλι", "pron": "portokáli", "es": "Naranja (fruta)", "category": "comida"},
-    {"greek": "ελιά", "pron": "eliá", "es": "Aceituna", "category": "comida"},
-    {"greek": "λάδι", "pron": "ládi", "es": "Aceite", "category": "comida"},
-    {"greek": "αλάτι", "pron": "aláti", "es": "Sal", "category": "comida"},
-    {"greek": "ζάχαρη", "pron": "zájari", "es": "Azúcar", "category": "comida"},
-    {"greek": "αυγό", "pron": "avgó", "es": "Huevo", "category": "comida"},
-    {"greek": "σαλάτα", "pron": "saláta", "es": "Ensalada", "category": "comida"},
-    {"greek": "σούπα", "pron": "súpa", "es": "Sopa", "category": "comida"},
-    {"greek": "κρεμμύδι", "pron": "kremídi", "es": "Cebolla", "category": "comida"},
-    {"greek": "ντομάτα", "pron": "domáta", "es": "Tomate", "category": "comida"},
-    {"greek": "πατάτα", "pron": "patáta", "es": "Patata", "category": "comida"},
-    {"greek": "ρύζι", "pron": "rízi", "es": "Arroz", "category": "comida"},
-    {"greek": "ζυμαρικά", "pron": "zimariká", "es": "Pasta", "category": "comida"},
-    {"greek": "γλυκό", "pron": "glikó", "es": "Dulce / postre", "category": "comida"},
-    {"greek": "καφές", "pron": "kafés", "es": "Café", "category": "comida"},
-
-    {"greek": "τσάι", "pron": "tsái", "es": "Té", "category": "bebidas"},
-    {"greek": "μπύρα", "pron": "bíra", "es": "Cerveza", "category": "bebidas"},
-    {"greek": "χυμός", "pron": "jimós", "es": "Zumo", "category": "bebidas"},
-    {"greek": "ούζο", "pron": "úzo", "es": "Ouzo", "category": "bebidas"},
-
-    {"greek": "σπίτι", "pron": "spíti", "es": "Casa", "category": "casa"},
-    {"greek": "δωμάτιο", "pron": "domátio", "es": "Habitación", "category": "casa"},
-    {"greek": "κουζίνα", "pron": "kuzína", "es": "Cocina", "category": "casa"},
-    {"greek": "μπάνιο", "pron": "bánio", "es": "Baño", "category": "casa"},
-    {"greek": "κρεβάτι", "pron": "kreváti", "es": "Cama", "category": "casa"},
-    {"greek": "τραπέζι", "pron": "trapézi", "es": "Mesa", "category": "casa"},
-    {"greek": "καρέκλα", "pron": "karékla", "es": "Silla", "category": "casa"},
-    {"greek": "πόρτα", "pron": "pórta", "es": "Puerta", "category": "casa"},
-    {"greek": "παράθυρο", "pron": "paráziro", "es": "Ventana", "category": "casa"},
-    {"greek": "κλειδί", "pron": "klidí", "es": "Llave", "category": "casa"},
-    {"greek": "τηλέφωνο", "pron": "tiléfono", "es": "Teléfono", "category": "casa"},
-    {"greek": "τηλεόραση", "pron": "tileórasi", "es": "Televisión", "category": "casa"},
-    {"greek": "βιβλίο", "pron": "vivlío", "es": "Libro", "category": "casa"},
-    {"greek": "φως", "pron": "fos", "es": "Luz", "category": "casa"},
-    {"greek": "καθρέφτης", "pron": "kazréftis", "es": "Espejo", "category": "casa"},
-
-    {"greek": "κεφάλι", "pron": "kefáli", "es": "Cabeza", "category": "cuerpo"},
-    {"greek": "μάτι", "pron": "máti", "es": "Ojo", "category": "cuerpo"},
-    {"greek": "στόμα", "pron": "stóma", "es": "Boca", "category": "cuerpo"},
-    {"greek": "χέρι", "pron": "jéri", "es": "Mano / brazo", "category": "cuerpo"},
-    {"greek": "πόδι", "pron": "pódi", "es": "Pie / pierna", "category": "cuerpo"},
-    {"greek": "καρδιά", "pron": "kardiá", "es": "Corazón", "category": "cuerpo"},
-    {"greek": "αυτί", "pron": "aftí", "es": "Oreja", "category": "cuerpo"},
-    {"greek": "μαλλιά", "pron": "maliá", "es": "Pelo", "category": "cuerpo"},
-    {"greek": "μύτη", "pron": "míti", "es": "Nariz", "category": "cuerpo"},
-    {"greek": "δόντι", "pron": "dónti", "es": "Diente", "category": "cuerpo"},
-
-    {"greek": "ρούχα", "pron": "rúja", "es": "Ropa", "category": "ropa"},
-    {"greek": "πουκάμισο", "pron": "pukámiso", "es": "Camisa", "category": "ropa"},
-    {"greek": "παντελόνι", "pron": "pandelóni", "es": "Pantalón", "category": "ropa"},
-    {"greek": "φόρεμα", "pron": "fórema", "es": "Vestido", "category": "ropa"},
-    {"greek": "παπούτσια", "pron": "papútsia", "es": "Zapatos", "category": "ropa"},
-    {"greek": "μπλούζα", "pron": "blúza", "es": "Blusa / jersey", "category": "ropa"},
-    {"greek": "ζακέτα", "pron": "zakéta", "es": "Chaqueta", "category": "ropa"},
-    {"greek": "καπέλο", "pron": "kapélo", "es": "Sombrero", "category": "ropa"},
-    {"greek": "κάλτσες", "pron": "káltses", "es": "Calcetines", "category": "ropa"},
-    {"greek": "ζώνη", "pron": "zóni", "es": "Cinturón", "category": "ropa"},
-
-    {"greek": "σκύλος", "pron": "skílos", "es": "Perro", "category": "animales"},
-    {"greek": "γάτα", "pron": "gáta", "es": "Gato", "category": "animales"},
-    {"greek": "πουλί", "pron": "pulí", "es": "Pájaro", "category": "animales"},
-    {"greek": "ψάρι", "pron": "psári", "es": "Pez", "category": "animales"},
-    {"greek": "άλογο", "pron": "álogo", "es": "Caballo", "category": "animales"},
-    {"greek": "αγελάδα", "pron": "ageláda", "es": "Vaca", "category": "animales"},
-    {"greek": "πρόβατο", "pron": "próvato", "es": "Oveja", "category": "animales"},
-    {"greek": "κότα", "pron": "kóta", "es": "Gallina", "category": "animales"},
-    {"greek": "λιοντάρι", "pron": "liondári", "es": "León", "category": "animales"},
-    {"greek": "ελέφαντας", "pron": "eléfandas", "es": "Elefante", "category": "animales"},
-
-    {"greek": "αυτοκίνητο", "pron": "aftokínito", "es": "Coche", "category": "transporte"},
-    {"greek": "λεωφορείο", "pron": "leoforío", "es": "Autobús", "category": "transporte"},
-    {"greek": "τρένο", "pron": "tréno", "es": "Tren", "category": "transporte"},
-    {"greek": "αεροπλάνο", "pron": "aeropláno", "es": "Avión", "category": "transporte"},
-    {"greek": "πλοίο", "pron": "plío", "es": "Barco", "category": "transporte"},
-    {"greek": "ποδήλατο", "pron": "podílato", "es": "Bicicleta", "category": "transporte"},
-    {"greek": "ταξί", "pron": "taxí", "es": "Taxi", "category": "transporte"},
-    {"greek": "δρόμος", "pron": "drómos", "es": "Calle / camino", "category": "transporte"},
-    {"greek": "σταθμός", "pron": "stazmós", "es": "Estación", "category": "transporte"},
-
-    {"greek": "πόλη", "pron": "póli", "es": "Ciudad", "category": "lugares"},
-    {"greek": "χωριό", "pron": "jorió", "es": "Pueblo", "category": "lugares"},
-    {"greek": "σχολείο", "pron": "sjolío", "es": "Escuela", "category": "lugares"},
-    {"greek": "εκκλησία", "pron": "eklisía", "es": "Iglesia", "category": "lugares"},
-    {"greek": "εστιατόριο", "pron": "estiatório", "es": "Restaurante", "category": "lugares"},
-    {"greek": "αγορά", "pron": "agorá", "es": "Mercado", "category": "lugares"},
-    {"greek": "νοσοκομείο", "pron": "nosokomío", "es": "Hospital", "category": "lugares"},
-    {"greek": "πλατεία", "pron": "platía", "es": "Plaza", "category": "lugares"},
-    {"greek": "παραλία", "pron": "paralía", "es": "Playa", "category": "lugares"},
-    {"greek": "βουνό", "pron": "vunó", "es": "Montaña", "category": "lugares"},
-    {"greek": "θάλασσα", "pron": "zálasa", "es": "Mar", "category": "lugares"},
-    {"greek": "πάρκο", "pron": "párko", "es": "Parque", "category": "lugares"},
-
-    {"greek": "ήλιος", "pron": "ílios", "es": "Sol", "category": "clima"},
-    {"greek": "βροχή", "pron": "vrojí", "es": "Lluvia", "category": "clima"},
-    {"greek": "χιόνι", "pron": "jióni", "es": "Nieve", "category": "clima"},
-    {"greek": "άνεμος", "pron": "ánemos", "es": "Viento", "category": "clima"},
-    {"greek": "σύννεφο", "pron": "sínnefo", "es": "Nube", "category": "clima"},
-    {"greek": "ζέστη", "pron": "zésti", "es": "Calor", "category": "clima"},
-    {"greek": "κρύο", "pron": "krío", "es": "Frío", "category": "clima"},
-
-    {"greek": "καλός", "pron": "kalós", "es": "Bueno", "category": "adjetivos"},
-    {"greek": "κακός", "pron": "kakós", "es": "Malo", "category": "adjetivos"},
-    {"greek": "μεγάλος", "pron": "megálos", "es": "Grande", "category": "adjetivos"},
-    {"greek": "μικρός", "pron": "mikrós", "es": "Pequeño", "category": "adjetivos"},
-    {"greek": "όμορφος", "pron": "ómorfos", "es": "Guapo / bonito", "category": "adjetivos"},
-    {"greek": "άσχημος", "pron": "ásjimos", "es": "Feo", "category": "adjetivos"},
-    {"greek": "νέος", "pron": "néos", "es": "Joven / nuevo", "category": "adjetivos"},
-    {"greek": "παλιός", "pron": "palós", "es": "Viejo", "category": "adjetivos"},
-    {"greek": "γρήγορος", "pron": "grígoros", "es": "Rápido", "category": "adjetivos"},
-    {"greek": "αργός", "pron": "argós", "es": "Lento", "category": "adjetivos"},
-    {"greek": "εύκολος", "pron": "éfkolos", "es": "Fácil", "category": "adjetivos"},
-    {"greek": "δύσκολος", "pron": "dískolos", "es": "Difícil", "category": "adjetivos"},
-    {"greek": "φτηνός", "pron": "ftinós", "es": "Barato", "category": "adjetivos"},
-    {"greek": "ακριβός", "pron": "akrivós", "es": "Caro", "category": "adjetivos"},
-    {"greek": "δυνατός", "pron": "dinatós", "es": "Fuerte", "category": "adjetivos"},
-    {"greek": "αδύναμος", "pron": "adínamos", "es": "Débil", "category": "adjetivos"},
-    {"greek": "ευτυχισμένος", "pron": "eftijizménos", "es": "Feliz", "category": "adjetivos"},
-    {"greek": "λυπημένος", "pron": "lipiménos", "es": "Triste", "category": "adjetivos"},
-    {"greek": "χαρούμενος", "pron": "jarúmenos", "es": "Alegre", "category": "adjetivos"},
-    {"greek": "έξυπνος", "pron": "éxipnos", "es": "Inteligente", "category": "adjetivos"},
-
-    {"greek": "είμαι", "pron": "íme", "es": "Ser / estar", "category": "verbos"},
-    {"greek": "έχω", "pron": "éjo", "es": "Tener", "category": "verbos"},
-    {"greek": "κάνω", "pron": "káno", "es": "Hacer", "category": "verbos"},
-    {"greek": "πηγαίνω", "pron": "piyéno", "es": "Ir", "category": "verbos"},
-    {"greek": "έρχομαι", "pron": "érjome", "es": "Venir", "category": "verbos"},
-    {"greek": "τρώω", "pron": "tróo", "es": "Comer", "category": "verbos"},
-    {"greek": "πίνω", "pron": "píno", "es": "Beber", "category": "verbos"},
-    {"greek": "βλέπω", "pron": "vlépo", "es": "Ver", "category": "verbos"},
-    {"greek": "ακούω", "pron": "akúo", "es": "Oír / escuchar", "category": "verbos"},
-    {"greek": "μιλάω", "pron": "miláo", "es": "Hablar", "category": "verbos"},
-    {"greek": "γράφω", "pron": "gráfo", "es": "Escribir", "category": "verbos"},
-    {"greek": "διαβάζω", "pron": "diavázo", "es": "Leer", "category": "verbos"},
-    {"greek": "θέλω", "pron": "zélo", "es": "Querer", "category": "verbos"},
-    {"greek": "μπορώ", "pron": "boró", "es": "Poder", "category": "verbos"},
-    {"greek": "ξέρω", "pron": "xéro", "es": "Saber", "category": "verbos"},
-    {"greek": "αγαπάω", "pron": "agapáo", "es": "Amar", "category": "verbos"},
-    {"greek": "δουλεύω", "pron": "dulévo", "es": "Trabajar", "category": "verbos"},
-    {"greek": "παίζω", "pron": "pézo", "es": "Jugar", "category": "verbos"},
-    {"greek": "κοιμάμαι", "pron": "kimáme", "es": "Dormir", "category": "verbos"},
-    {"greek": "ζω", "pron": "zo", "es": "Vivir", "category": "verbos"},
-    {"greek": "περπατάω", "pron": "perpatáo", "es": "Caminar", "category": "verbos"},
-    {"greek": "τρέχω", "pron": "tréjo", "es": "Correr", "category": "verbos"},
-    {"greek": "ανοίγω", "pron": "anígo", "es": "Abrir", "category": "verbos"},
-    {"greek": "κλείνω", "pron": "klíno", "es": "Cerrar", "category": "verbos"},
-    {"greek": "αγοράζω", "pron": "agorázo", "es": "Comprar", "category": "verbos"},
-
-    {"greek": "αγάπη", "pron": "agápi", "es": "Amor", "category": "emociones"},
-    {"greek": "χαρά", "pron": "jará", "es": "Alegría", "category": "emociones"},
-    {"greek": "λύπη", "pron": "lípi", "es": "Tristeza", "category": "emociones"},
-    {"greek": "φόβος", "pron": "fóvos", "es": "Miedo", "category": "emociones"},
-    {"greek": "θυμός", "pron": "zimós", "es": "Enfado", "category": "emociones"},
-    {"greek": "έκπληξη", "pron": "ékplixi", "es": "Sorpresa", "category": "emociones"},
-
-    {"greek": "δουλειά", "pron": "duliá", "es": "Trabajo", "category": "trabajo"},
-    {"greek": "γιατρός", "pron": "yatrós", "es": "Médico", "category": "trabajo"},
-    {"greek": "δάσκαλος", "pron": "dáskalos", "es": "Profesor", "category": "trabajo"},
-    {"greek": "μηχανικός", "pron": "mijanikós", "es": "Ingeniero", "category": "trabajo"},
-    {"greek": "δικηγόρος", "pron": "dikigóros", "es": "Abogado", "category": "trabajo"},
-    {"greek": "μάγειρας", "pron": "máyiras", "es": "Cocinero", "category": "trabajo"},
-    {"greek": "αστυνομικός", "pron": "astinomikós", "es": "Policía", "category": "trabajo"},
-    {"greek": "φοιτητής", "pron": "fititís", "es": "Estudiante (universitario)", "category": "trabajo"},
-    {"greek": "μαθητής", "pron": "mazitís", "es": "Estudiante (colegio)", "category": "trabajo"},
-
-    {"greek": "σήμερα", "pron": "símera", "es": "Hoy", "category": "tiempo"},
-    {"greek": "αύριο", "pron": "ávrio", "es": "Mañana", "category": "tiempo"},
-    {"greek": "χθες", "pron": "jzes", "es": "Ayer", "category": "tiempo"},
-    {"greek": "τώρα", "pron": "tóra", "es": "Ahora", "category": "tiempo"},
-    {"greek": "πάντα", "pron": "pánda", "es": "Siempre", "category": "tiempo"},
-    {"greek": "ποτέ", "pron": "poté", "es": "Nunca", "category": "tiempo"},
-    {"greek": "ώρα", "pron": "óra", "es": "Hora", "category": "tiempo"},
-    {"greek": "μέρα", "pron": "méra", "es": "Día", "category": "tiempo"},
-    {"greek": "νύχτα", "pron": "níjta", "es": "Noche", "category": "tiempo"},
-    {"greek": "εβδομάδα", "pron": "evdomáda", "es": "Semana", "category": "tiempo"},
-    {"greek": "μήνας", "pron": "mínas", "es": "Mes", "category": "tiempo"},
-    {"greek": "χρόνος", "pron": "jrónos", "es": "Año", "category": "tiempo"}
+    {
+      "greek": "καλημέρα",
+      "pron": "kaliméra",
+      "es": "Buenos días",
+      "category": "saludos"
+    },
+    {
+      "greek": "καλησπέρα",
+      "pron": "kalispéra",
+      "es": "Buenas tardes",
+      "category": "saludos"
+    },
+    {
+      "greek": "καληνύχτα",
+      "pron": "kaliníjta",
+      "es": "Buenas noches",
+      "category": "saludos"
+    },
+    {
+      "greek": "γεια σου",
+      "pron": "yá su",
+      "es": "Hola (informal)",
+      "category": "saludos"
+    },
+    {
+      "greek": "γεια σας",
+      "pron": "yá sas",
+      "es": "Hola (formal)",
+      "category": "saludos"
+    },
+    {
+      "greek": "αντίο",
+      "pron": "adío",
+      "es": "Adiós",
+      "category": "saludos"
+    },
+    {
+      "greek": "ευχαριστώ",
+      "pron": "efjaristó",
+      "es": "Gracias",
+      "category": "saludos"
+    },
+    {
+      "greek": "παρακαλώ",
+      "pron": "parakaló",
+      "es": "Por favor / de nada",
+      "category": "saludos"
+    },
+    {
+      "greek": "συγγνώμη",
+      "pron": "sigknómi",
+      "es": "Perdón / disculpa",
+      "category": "saludos"
+    },
+    {
+      "greek": "χάρηκα",
+      "pron": "járika",
+      "es": "Encantado/a",
+      "category": "saludos"
+    },
+    {
+      "greek": "ναι",
+      "pron": "ne",
+      "es": "Sí",
+      "category": "basico"
+    },
+    {
+      "greek": "όχι",
+      "pron": "óji",
+      "es": "No",
+      "category": "basico"
+    },
+    {
+      "greek": "εγώ",
+      "pron": "egó",
+      "es": "Yo",
+      "category": "basico"
+    },
+    {
+      "greek": "εσύ",
+      "pron": "esí",
+      "es": "Tú",
+      "category": "basico"
+    },
+    {
+      "greek": "αυτός",
+      "pron": "aftós",
+      "es": "Él",
+      "category": "basico"
+    },
+    {
+      "greek": "αυτή",
+      "pron": "aftí",
+      "es": "Ella",
+      "category": "basico"
+    },
+    {
+      "greek": "εμείς",
+      "pron": "emís",
+      "es": "Nosotros",
+      "category": "basico"
+    },
+    {
+      "greek": "εσείς",
+      "pron": "esís",
+      "es": "Vosotros",
+      "category": "basico"
+    },
+    {
+      "greek": "αυτοί",
+      "pron": "aftí",
+      "es": "Ellos",
+      "category": "basico"
+    },
+    {
+      "greek": "τι",
+      "pron": "ti",
+      "es": "Qué",
+      "category": "basico"
+    },
+    {
+      "greek": "πού",
+      "pron": "pu",
+      "es": "Dónde",
+      "category": "basico"
+    },
+    {
+      "greek": "πότε",
+      "pron": "póte",
+      "es": "Cuándo",
+      "category": "basico"
+    },
+    {
+      "greek": "γιατί",
+      "pron": "yatí",
+      "es": "Por qué",
+      "category": "basico"
+    },
+    {
+      "greek": "πώς",
+      "pron": "pos",
+      "es": "Cómo",
+      "category": "basico"
+    },
+    {
+      "greek": "ποιος",
+      "pron": "pios",
+      "es": "Quién",
+      "category": "basico"
+    },
+    {
+      "greek": "ένα",
+      "pron": "éna",
+      "es": "Uno",
+      "category": "numeros"
+    },
+    {
+      "greek": "δύο",
+      "pron": "dío",
+      "es": "Dos",
+      "category": "numeros"
+    },
+    {
+      "greek": "τρία",
+      "pron": "tría",
+      "es": "Tres",
+      "category": "numeros"
+    },
+    {
+      "greek": "τέσσερα",
+      "pron": "tésera",
+      "es": "Cuatro",
+      "category": "numeros"
+    },
+    {
+      "greek": "πέντε",
+      "pron": "pénde",
+      "es": "Cinco",
+      "category": "numeros"
+    },
+    {
+      "greek": "έξι",
+      "pron": "éxi",
+      "es": "Seis",
+      "category": "numeros"
+    },
+    {
+      "greek": "επτά",
+      "pron": "eptá",
+      "es": "Siete",
+      "category": "numeros"
+    },
+    {
+      "greek": "οκτώ",
+      "pron": "októ",
+      "es": "Ocho",
+      "category": "numeros"
+    },
+    {
+      "greek": "εννέα",
+      "pron": "ennéa",
+      "es": "Nueve",
+      "category": "numeros"
+    },
+    {
+      "greek": "δέκα",
+      "pron": "déka",
+      "es": "Diez",
+      "category": "numeros"
+    },
+    {
+      "greek": "έντεκα",
+      "pron": "éndeka",
+      "es": "Once",
+      "category": "numeros"
+    },
+    {
+      "greek": "δώδεκα",
+      "pron": "dódeka",
+      "es": "Doce",
+      "category": "numeros"
+    },
+    {
+      "greek": "είκοσι",
+      "pron": "íkosi",
+      "es": "Veinte",
+      "category": "numeros"
+    },
+    {
+      "greek": "τριάντα",
+      "pron": "triánda",
+      "es": "Treinta",
+      "category": "numeros"
+    },
+    {
+      "greek": "σαράντα",
+      "pron": "saránda",
+      "es": "Cuarenta",
+      "category": "numeros"
+    },
+    {
+      "greek": "πενήντα",
+      "pron": "penínda",
+      "es": "Cincuenta",
+      "category": "numeros"
+    },
+    {
+      "greek": "εκατό",
+      "pron": "ekató",
+      "es": "Cien",
+      "category": "numeros"
+    },
+    {
+      "greek": "χίλια",
+      "pron": "jília",
+      "es": "Mil",
+      "category": "numeros"
+    },
+    {
+      "greek": "κόκκινο",
+      "pron": "kókino",
+      "es": "Rojo",
+      "category": "colores"
+    },
+    {
+      "greek": "μπλε",
+      "pron": "ble",
+      "es": "Azul",
+      "category": "colores"
+    },
+    {
+      "greek": "πράσινο",
+      "pron": "prásino",
+      "es": "Verde",
+      "category": "colores"
+    },
+    {
+      "greek": "κίτρινο",
+      "pron": "kítrino",
+      "es": "Amarillo",
+      "category": "colores"
+    },
+    {
+      "greek": "μαύρο",
+      "pron": "mávro",
+      "es": "Negro",
+      "category": "colores"
+    },
+    {
+      "greek": "άσπρο",
+      "pron": "áspro",
+      "es": "Blanco",
+      "category": "colores"
+    },
+    {
+      "greek": "πορτοκαλί",
+      "pron": "portokalí",
+      "es": "Naranja (color)",
+      "category": "colores"
+    },
+    {
+      "greek": "ροζ",
+      "pron": "roz",
+      "es": "Rosa",
+      "category": "colores"
+    },
+    {
+      "greek": "καφέ",
+      "pron": "kafé",
+      "es": "Marrón",
+      "category": "colores"
+    },
+    {
+      "greek": "γκρι",
+      "pron": "gri",
+      "es": "Gris",
+      "category": "colores"
+    },
+    {
+      "greek": "Δευτέρα",
+      "pron": "Deftéra",
+      "es": "Lunes",
+      "category": "dias"
+    },
+    {
+      "greek": "Τρίτη",
+      "pron": "Tríti",
+      "es": "Martes",
+      "category": "dias"
+    },
+    {
+      "greek": "Τετάρτη",
+      "pron": "Tetárti",
+      "es": "Miércoles",
+      "category": "dias"
+    },
+    {
+      "greek": "Πέμπτη",
+      "pron": "Pémpti",
+      "es": "Jueves",
+      "category": "dias"
+    },
+    {
+      "greek": "Παρασκευή",
+      "pron": "Paraskeví",
+      "es": "Viernes",
+      "category": "dias"
+    },
+    {
+      "greek": "Σάββατο",
+      "pron": "Sávato",
+      "es": "Sábado",
+      "category": "dias"
+    },
+    {
+      "greek": "Κυριακή",
+      "pron": "Kiriakí",
+      "es": "Domingo",
+      "category": "dias"
+    },
+    {
+      "greek": "Ιανουάριος",
+      "pron": "Ianuários",
+      "es": "Enero",
+      "category": "meses"
+    },
+    {
+      "greek": "Φεβρουάριος",
+      "pron": "Fevruários",
+      "es": "Febrero",
+      "category": "meses"
+    },
+    {
+      "greek": "Μάρτιος",
+      "pron": "Mártios",
+      "es": "Marzo",
+      "category": "meses"
+    },
+    {
+      "greek": "Απρίλιος",
+      "pron": "Aprílios",
+      "es": "Abril",
+      "category": "meses"
+    },
+    {
+      "greek": "Μάιος",
+      "pron": "Máios",
+      "es": "Mayo",
+      "category": "meses"
+    },
+    {
+      "greek": "Ιούνιος",
+      "pron": "Iúnios",
+      "es": "Junio",
+      "category": "meses"
+    },
+    {
+      "greek": "Ιούλιος",
+      "pron": "Iúlios",
+      "es": "Julio",
+      "category": "meses"
+    },
+    {
+      "greek": "Αύγουστος",
+      "pron": "Ávgustos",
+      "es": "Agosto",
+      "category": "meses"
+    },
+    {
+      "greek": "Σεπτέμβριος",
+      "pron": "Septémvrios",
+      "es": "Septiembre",
+      "category": "meses"
+    },
+    {
+      "greek": "Οκτώβριος",
+      "pron": "Októvrios",
+      "es": "Octubre",
+      "category": "meses"
+    },
+    {
+      "greek": "Νοέμβριος",
+      "pron": "Noémvrios",
+      "es": "Noviembre",
+      "category": "meses"
+    },
+    {
+      "greek": "Δεκέμβριος",
+      "pron": "Dekémvrios",
+      "es": "Diciembre",
+      "category": "meses"
+    },
+    {
+      "greek": "οικογένεια",
+      "pron": "ikoyénia",
+      "es": "Familia",
+      "category": "familia"
+    },
+    {
+      "greek": "μητέρα",
+      "pron": "mitéra",
+      "es": "Madre",
+      "category": "familia"
+    },
+    {
+      "greek": "πατέρας",
+      "pron": "patéras",
+      "es": "Padre",
+      "category": "familia"
+    },
+    {
+      "greek": "αδελφός",
+      "pron": "adelfós",
+      "es": "Hermano",
+      "category": "familia"
+    },
+    {
+      "greek": "αδελφή",
+      "pron": "adelfí",
+      "es": "Hermana",
+      "category": "familia"
+    },
+    {
+      "greek": "γιος",
+      "pron": "yos",
+      "es": "Hijo",
+      "category": "familia"
+    },
+    {
+      "greek": "κόρη",
+      "pron": "kóri",
+      "es": "Hija",
+      "category": "familia"
+    },
+    {
+      "greek": "παππούς",
+      "pron": "papús",
+      "es": "Abuelo",
+      "category": "familia"
+    },
+    {
+      "greek": "γιαγιά",
+      "pron": "yayá",
+      "es": "Abuela",
+      "category": "familia"
+    },
+    {
+      "greek": "θείος",
+      "pron": "zíos",
+      "es": "Tío",
+      "category": "familia"
+    },
+    {
+      "greek": "θεία",
+      "pron": "zía",
+      "es": "Tía",
+      "category": "familia"
+    },
+    {
+      "greek": "ξάδερφος",
+      "pron": "ksáderfos",
+      "es": "Primo",
+      "category": "familia"
+    },
+    {
+      "greek": "σύζυγος",
+      "pron": "sízigos",
+      "es": "Esposo/a",
+      "category": "familia"
+    },
+    {
+      "greek": "φίλος",
+      "pron": "fílos",
+      "es": "Amigo",
+      "category": "familia"
+    },
+    {
+      "greek": "φίλη",
+      "pron": "fíli",
+      "es": "Amiga",
+      "category": "familia"
+    },
+    {
+      "greek": "ψωμί",
+      "pron": "psomí",
+      "es": "Pan",
+      "category": "comida"
+    },
+    {
+      "greek": "νερό",
+      "pron": "neró",
+      "es": "Agua",
+      "category": "comida"
+    },
+    {
+      "greek": "κρασί",
+      "pron": "krasí",
+      "es": "Vino",
+      "category": "comida"
+    },
+    {
+      "greek": "γάλα",
+      "pron": "gála",
+      "es": "Leche",
+      "category": "comida"
+    },
+    {
+      "greek": "τυρί",
+      "pron": "tirí",
+      "es": "Queso",
+      "category": "comida"
+    },
+    {
+      "greek": "κρέας",
+      "pron": "kréas",
+      "es": "Carne",
+      "category": "comida"
+    },
+    {
+      "greek": "ψάρι",
+      "pron": "psári",
+      "es": "Pescado",
+      "category": "comida"
+    },
+    {
+      "greek": "λαχανικά",
+      "pron": "lajaniká",
+      "es": "Verduras",
+      "category": "comida"
+    },
+    {
+      "greek": "φρούτο",
+      "pron": "frúto",
+      "es": "Fruta",
+      "category": "comida"
+    },
+    {
+      "greek": "μήλο",
+      "pron": "mílo",
+      "es": "Manzana",
+      "category": "comida"
+    },
+    {
+      "greek": "πορτοκάλι",
+      "pron": "portokáli",
+      "es": "Naranja (fruta)",
+      "category": "comida"
+    },
+    {
+      "greek": "ελιά",
+      "pron": "eliá",
+      "es": "Aceituna",
+      "category": "comida"
+    },
+    {
+      "greek": "λάδι",
+      "pron": "ládi",
+      "es": "Aceite",
+      "category": "comida"
+    },
+    {
+      "greek": "αλάτι",
+      "pron": "aláti",
+      "es": "Sal",
+      "category": "comida"
+    },
+    {
+      "greek": "ζάχαρη",
+      "pron": "zájari",
+      "es": "Azúcar",
+      "category": "comida"
+    },
+    {
+      "greek": "αυγό",
+      "pron": "avgó",
+      "es": "Huevo",
+      "category": "comida"
+    },
+    {
+      "greek": "σαλάτα",
+      "pron": "saláta",
+      "es": "Ensalada",
+      "category": "comida"
+    },
+    {
+      "greek": "σούπα",
+      "pron": "súpa",
+      "es": "Sopa",
+      "category": "comida"
+    },
+    {
+      "greek": "κρεμμύδι",
+      "pron": "kremídi",
+      "es": "Cebolla",
+      "category": "comida"
+    },
+    {
+      "greek": "ντομάτα",
+      "pron": "domáta",
+      "es": "Tomate",
+      "category": "comida"
+    },
+    {
+      "greek": "πατάτα",
+      "pron": "patáta",
+      "es": "Patata",
+      "category": "comida"
+    },
+    {
+      "greek": "ρύζι",
+      "pron": "rízi",
+      "es": "Arroz",
+      "category": "comida"
+    },
+    {
+      "greek": "ζυμαρικά",
+      "pron": "zimariká",
+      "es": "Pasta",
+      "category": "comida"
+    },
+    {
+      "greek": "γλυκό",
+      "pron": "glikó",
+      "es": "Dulce / postre",
+      "category": "comida"
+    },
+    {
+      "greek": "καφές",
+      "pron": "kafés",
+      "es": "Café",
+      "category": "comida"
+    },
+    {
+      "greek": "τσάι",
+      "pron": "tsái",
+      "es": "Té",
+      "category": "bebidas"
+    },
+    {
+      "greek": "μπύρα",
+      "pron": "bíra",
+      "es": "Cerveza",
+      "category": "bebidas"
+    },
+    {
+      "greek": "χυμός",
+      "pron": "jimós",
+      "es": "Zumo",
+      "category": "bebidas"
+    },
+    {
+      "greek": "ούζο",
+      "pron": "úzo",
+      "es": "Ouzo",
+      "category": "bebidas"
+    },
+    {
+      "greek": "σπίτι",
+      "pron": "spíti",
+      "es": "Casa",
+      "category": "casa"
+    },
+    {
+      "greek": "δωμάτιο",
+      "pron": "domátio",
+      "es": "Habitación",
+      "category": "casa"
+    },
+    {
+      "greek": "κουζίνα",
+      "pron": "kuzína",
+      "es": "Cocina",
+      "category": "casa"
+    },
+    {
+      "greek": "μπάνιο",
+      "pron": "bánio",
+      "es": "Baño",
+      "category": "casa"
+    },
+    {
+      "greek": "κρεβάτι",
+      "pron": "kreváti",
+      "es": "Cama",
+      "category": "casa"
+    },
+    {
+      "greek": "τραπέζι",
+      "pron": "trapézi",
+      "es": "Mesa",
+      "category": "casa"
+    },
+    {
+      "greek": "καρέκλα",
+      "pron": "karékla",
+      "es": "Silla",
+      "category": "casa"
+    },
+    {
+      "greek": "πόρτα",
+      "pron": "pórta",
+      "es": "Puerta",
+      "category": "casa"
+    },
+    {
+      "greek": "παράθυρο",
+      "pron": "paráziro",
+      "es": "Ventana",
+      "category": "casa"
+    },
+    {
+      "greek": "κλειδί",
+      "pron": "klidí",
+      "es": "Llave",
+      "category": "casa"
+    },
+    {
+      "greek": "τηλέφωνο",
+      "pron": "tiléfono",
+      "es": "Teléfono",
+      "category": "casa"
+    },
+    {
+      "greek": "τηλεόραση",
+      "pron": "tileórasi",
+      "es": "Televisión",
+      "category": "casa"
+    },
+    {
+      "greek": "βιβλίο",
+      "pron": "vivlío",
+      "es": "Libro",
+      "category": "casa"
+    },
+    {
+      "greek": "φως",
+      "pron": "fos",
+      "es": "Luz",
+      "category": "casa"
+    },
+    {
+      "greek": "καθρέφτης",
+      "pron": "kazréftis",
+      "es": "Espejo",
+      "category": "casa"
+    },
+    {
+      "greek": "κεφάλι",
+      "pron": "kefáli",
+      "es": "Cabeza",
+      "category": "cuerpo"
+    },
+    {
+      "greek": "μάτι",
+      "pron": "máti",
+      "es": "Ojo",
+      "category": "cuerpo"
+    },
+    {
+      "greek": "στόμα",
+      "pron": "stóma",
+      "es": "Boca",
+      "category": "cuerpo"
+    },
+    {
+      "greek": "χέρι",
+      "pron": "jéri",
+      "es": "Mano / brazo",
+      "category": "cuerpo"
+    },
+    {
+      "greek": "πόδι",
+      "pron": "pódi",
+      "es": "Pie / pierna",
+      "category": "cuerpo"
+    },
+    {
+      "greek": "καρδιά",
+      "pron": "kardiá",
+      "es": "Corazón",
+      "category": "cuerpo"
+    },
+    {
+      "greek": "αυτί",
+      "pron": "aftí",
+      "es": "Oreja",
+      "category": "cuerpo"
+    },
+    {
+      "greek": "μαλλιά",
+      "pron": "maliá",
+      "es": "Pelo",
+      "category": "cuerpo"
+    },
+    {
+      "greek": "μύτη",
+      "pron": "míti",
+      "es": "Nariz",
+      "category": "cuerpo"
+    },
+    {
+      "greek": "δόντι",
+      "pron": "dónti",
+      "es": "Diente",
+      "category": "cuerpo"
+    },
+    {
+      "greek": "ρούχα",
+      "pron": "rúja",
+      "es": "Ropa",
+      "category": "ropa"
+    },
+    {
+      "greek": "πουκάμισο",
+      "pron": "pukámiso",
+      "es": "Camisa",
+      "category": "ropa"
+    },
+    {
+      "greek": "παντελόνι",
+      "pron": "pandelóni",
+      "es": "Pantalón",
+      "category": "ropa"
+    },
+    {
+      "greek": "φόρεμα",
+      "pron": "fórema",
+      "es": "Vestido",
+      "category": "ropa"
+    },
+    {
+      "greek": "παπούτσια",
+      "pron": "papútsia",
+      "es": "Zapatos",
+      "category": "ropa"
+    },
+    {
+      "greek": "μπλούζα",
+      "pron": "blúza",
+      "es": "Blusa / jersey",
+      "category": "ropa"
+    },
+    {
+      "greek": "ζακέτα",
+      "pron": "zakéta",
+      "es": "Chaqueta",
+      "category": "ropa"
+    },
+    {
+      "greek": "καπέλο",
+      "pron": "kapélo",
+      "es": "Sombrero",
+      "category": "ropa"
+    },
+    {
+      "greek": "κάλτσες",
+      "pron": "káltses",
+      "es": "Calcetines",
+      "category": "ropa"
+    },
+    {
+      "greek": "ζώνη",
+      "pron": "zóni",
+      "es": "Cinturón",
+      "category": "ropa"
+    },
+    {
+      "greek": "σκύλος",
+      "pron": "skílos",
+      "es": "Perro",
+      "category": "animales"
+    },
+    {
+      "greek": "γάτα",
+      "pron": "gáta",
+      "es": "Gato",
+      "category": "animales"
+    },
+    {
+      "greek": "πουλί",
+      "pron": "pulí",
+      "es": "Pájaro",
+      "category": "animales"
+    },
+    {
+      "greek": "ψάρι",
+      "pron": "psári",
+      "es": "Pez",
+      "category": "animales"
+    },
+    {
+      "greek": "άλογο",
+      "pron": "álogo",
+      "es": "Caballo",
+      "category": "animales"
+    },
+    {
+      "greek": "αγελάδα",
+      "pron": "ageláda",
+      "es": "Vaca",
+      "category": "animales"
+    },
+    {
+      "greek": "πρόβατο",
+      "pron": "próvato",
+      "es": "Oveja",
+      "category": "animales"
+    },
+    {
+      "greek": "κότα",
+      "pron": "kóta",
+      "es": "Gallina",
+      "category": "animales"
+    },
+    {
+      "greek": "λιοντάρι",
+      "pron": "liondári",
+      "es": "León",
+      "category": "animales"
+    },
+    {
+      "greek": "ελέφαντας",
+      "pron": "eléfandas",
+      "es": "Elefante",
+      "category": "animales"
+    },
+    {
+      "greek": "αυτοκίνητο",
+      "pron": "aftokínito",
+      "es": "Coche",
+      "category": "transporte"
+    },
+    {
+      "greek": "λεωφορείο",
+      "pron": "leoforío",
+      "es": "Autobús",
+      "category": "transporte"
+    },
+    {
+      "greek": "τρένο",
+      "pron": "tréno",
+      "es": "Tren",
+      "category": "transporte"
+    },
+    {
+      "greek": "αεροπλάνο",
+      "pron": "aeropláno",
+      "es": "Avión",
+      "category": "transporte"
+    },
+    {
+      "greek": "πλοίο",
+      "pron": "plío",
+      "es": "Barco",
+      "category": "transporte"
+    },
+    {
+      "greek": "ποδήλατο",
+      "pron": "podílato",
+      "es": "Bicicleta",
+      "category": "transporte"
+    },
+    {
+      "greek": "ταξί",
+      "pron": "taxí",
+      "es": "Taxi",
+      "category": "transporte"
+    },
+    {
+      "greek": "δρόμος",
+      "pron": "drómos",
+      "es": "Calle / camino",
+      "category": "transporte"
+    },
+    {
+      "greek": "σταθμός",
+      "pron": "stazmós",
+      "es": "Estación",
+      "category": "transporte"
+    },
+    {
+      "greek": "πόλη",
+      "pron": "póli",
+      "es": "Ciudad",
+      "category": "lugares"
+    },
+    {
+      "greek": "χωριό",
+      "pron": "jorió",
+      "es": "Pueblo",
+      "category": "lugares"
+    },
+    {
+      "greek": "σχολείο",
+      "pron": "sjolío",
+      "es": "Escuela",
+      "category": "lugares"
+    },
+    {
+      "greek": "εκκλησία",
+      "pron": "eklisía",
+      "es": "Iglesia",
+      "category": "lugares"
+    },
+    {
+      "greek": "εστιατόριο",
+      "pron": "estiatório",
+      "es": "Restaurante",
+      "category": "lugares"
+    },
+    {
+      "greek": "αγορά",
+      "pron": "agorá",
+      "es": "Mercado",
+      "category": "lugares"
+    },
+    {
+      "greek": "νοσοκομείο",
+      "pron": "nosokomío",
+      "es": "Hospital",
+      "category": "lugares"
+    },
+    {
+      "greek": "πλατεία",
+      "pron": "platía",
+      "es": "Plaza",
+      "category": "lugares"
+    },
+    {
+      "greek": "παραλία",
+      "pron": "paralía",
+      "es": "Playa",
+      "category": "lugares"
+    },
+    {
+      "greek": "βουνό",
+      "pron": "vunó",
+      "es": "Montaña",
+      "category": "lugares"
+    },
+    {
+      "greek": "θάλασσα",
+      "pron": "zálasa",
+      "es": "Mar",
+      "category": "lugares"
+    },
+    {
+      "greek": "πάρκο",
+      "pron": "párko",
+      "es": "Parque",
+      "category": "lugares"
+    },
+    {
+      "greek": "ήλιος",
+      "pron": "ílios",
+      "es": "Sol",
+      "category": "clima"
+    },
+    {
+      "greek": "βροχή",
+      "pron": "vrojí",
+      "es": "Lluvia",
+      "category": "clima"
+    },
+    {
+      "greek": "χιόνι",
+      "pron": "jióni",
+      "es": "Nieve",
+      "category": "clima"
+    },
+    {
+      "greek": "άνεμος",
+      "pron": "ánemos",
+      "es": "Viento",
+      "category": "clima"
+    },
+    {
+      "greek": "σύννεφο",
+      "pron": "sínnefo",
+      "es": "Nube",
+      "category": "clima"
+    },
+    {
+      "greek": "ζέστη",
+      "pron": "zésti",
+      "es": "Calor",
+      "category": "clima"
+    },
+    {
+      "greek": "κρύο",
+      "pron": "krío",
+      "es": "Frío",
+      "category": "clima"
+    },
+    {
+      "greek": "καλός",
+      "pron": "kalós",
+      "es": "Bueno",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "κακός",
+      "pron": "kakós",
+      "es": "Malo",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "μεγάλος",
+      "pron": "megálos",
+      "es": "Grande",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "μικρός",
+      "pron": "mikrós",
+      "es": "Pequeño",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "όμορφος",
+      "pron": "ómorfos",
+      "es": "Guapo / bonito",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "άσχημος",
+      "pron": "ásjimos",
+      "es": "Feo",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "νέος",
+      "pron": "néos",
+      "es": "Joven / nuevo",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "παλιός",
+      "pron": "palós",
+      "es": "Viejo",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "γρήγορος",
+      "pron": "grígoros",
+      "es": "Rápido",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "αργός",
+      "pron": "argós",
+      "es": "Lento",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "εύκολος",
+      "pron": "éfkolos",
+      "es": "Fácil",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "δύσκολος",
+      "pron": "dískolos",
+      "es": "Difícil",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "φτηνός",
+      "pron": "ftinós",
+      "es": "Barato",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "ακριβός",
+      "pron": "akrivós",
+      "es": "Caro",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "δυνατός",
+      "pron": "dinatós",
+      "es": "Fuerte",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "αδύναμος",
+      "pron": "adínamos",
+      "es": "Débil",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "ευτυχισμένος",
+      "pron": "eftijizménos",
+      "es": "Feliz",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "λυπημένος",
+      "pron": "lipiménos",
+      "es": "Triste",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "χαρούμενος",
+      "pron": "jarúmenos",
+      "es": "Alegre",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "έξυπνος",
+      "pron": "éxipnos",
+      "es": "Inteligente",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "είμαι",
+      "pron": "íme",
+      "es": "Ser / estar",
+      "category": "verbos"
+    },
+    {
+      "greek": "έχω",
+      "pron": "éjo",
+      "es": "Tener",
+      "category": "verbos"
+    },
+    {
+      "greek": "κάνω",
+      "pron": "káno",
+      "es": "Hacer",
+      "category": "verbos"
+    },
+    {
+      "greek": "πηγαίνω",
+      "pron": "piyéno",
+      "es": "Ir",
+      "category": "verbos"
+    },
+    {
+      "greek": "έρχομαι",
+      "pron": "érjome",
+      "es": "Venir",
+      "category": "verbos"
+    },
+    {
+      "greek": "τρώω",
+      "pron": "tróo",
+      "es": "Comer",
+      "category": "verbos"
+    },
+    {
+      "greek": "πίνω",
+      "pron": "píno",
+      "es": "Beber",
+      "category": "verbos"
+    },
+    {
+      "greek": "βλέπω",
+      "pron": "vlépo",
+      "es": "Ver",
+      "category": "verbos"
+    },
+    {
+      "greek": "ακούω",
+      "pron": "akúo",
+      "es": "Oír / escuchar",
+      "category": "verbos"
+    },
+    {
+      "greek": "μιλάω",
+      "pron": "miláo",
+      "es": "Hablar",
+      "category": "verbos"
+    },
+    {
+      "greek": "γράφω",
+      "pron": "gráfo",
+      "es": "Escribir",
+      "category": "verbos"
+    },
+    {
+      "greek": "διαβάζω",
+      "pron": "diavázo",
+      "es": "Leer",
+      "category": "verbos"
+    },
+    {
+      "greek": "θέλω",
+      "pron": "zélo",
+      "es": "Querer",
+      "category": "verbos"
+    },
+    {
+      "greek": "μπορώ",
+      "pron": "boró",
+      "es": "Poder",
+      "category": "verbos"
+    },
+    {
+      "greek": "ξέρω",
+      "pron": "xéro",
+      "es": "Saber",
+      "category": "verbos"
+    },
+    {
+      "greek": "αγαπάω",
+      "pron": "agapáo",
+      "es": "Amar",
+      "category": "verbos"
+    },
+    {
+      "greek": "δουλεύω",
+      "pron": "dulévo",
+      "es": "Trabajar",
+      "category": "verbos"
+    },
+    {
+      "greek": "παίζω",
+      "pron": "pézo",
+      "es": "Jugar",
+      "category": "verbos"
+    },
+    {
+      "greek": "κοιμάμαι",
+      "pron": "kimáme",
+      "es": "Dormir",
+      "category": "verbos"
+    },
+    {
+      "greek": "ζω",
+      "pron": "zo",
+      "es": "Vivir",
+      "category": "verbos"
+    },
+    {
+      "greek": "περπατάω",
+      "pron": "perpatáo",
+      "es": "Caminar",
+      "category": "verbos"
+    },
+    {
+      "greek": "τρέχω",
+      "pron": "tréjo",
+      "es": "Correr",
+      "category": "verbos"
+    },
+    {
+      "greek": "ανοίγω",
+      "pron": "anígo",
+      "es": "Abrir",
+      "category": "verbos"
+    },
+    {
+      "greek": "κλείνω",
+      "pron": "klíno",
+      "es": "Cerrar",
+      "category": "verbos"
+    },
+    {
+      "greek": "αγοράζω",
+      "pron": "agorázo",
+      "es": "Comprar",
+      "category": "verbos"
+    },
+    {
+      "greek": "αγάπη",
+      "pron": "agápi",
+      "es": "Amor",
+      "category": "emociones"
+    },
+    {
+      "greek": "χαρά",
+      "pron": "jará",
+      "es": "Alegría",
+      "category": "emociones"
+    },
+    {
+      "greek": "λύπη",
+      "pron": "lípi",
+      "es": "Tristeza",
+      "category": "emociones"
+    },
+    {
+      "greek": "φόβος",
+      "pron": "fóvos",
+      "es": "Miedo",
+      "category": "emociones"
+    },
+    {
+      "greek": "θυμός",
+      "pron": "zimós",
+      "es": "Enfado",
+      "category": "emociones"
+    },
+    {
+      "greek": "έκπληξη",
+      "pron": "ékplixi",
+      "es": "Sorpresa",
+      "category": "emociones"
+    },
+    {
+      "greek": "δουλειά",
+      "pron": "duliá",
+      "es": "Trabajo",
+      "category": "trabajo"
+    },
+    {
+      "greek": "γιατρός",
+      "pron": "yatrós",
+      "es": "Médico",
+      "category": "trabajo"
+    },
+    {
+      "greek": "δάσκαλος",
+      "pron": "dáskalos",
+      "es": "Profesor",
+      "category": "trabajo"
+    },
+    {
+      "greek": "μηχανικός",
+      "pron": "mijanikós",
+      "es": "Ingeniero",
+      "category": "trabajo"
+    },
+    {
+      "greek": "δικηγόρος",
+      "pron": "dikigóros",
+      "es": "Abogado",
+      "category": "trabajo"
+    },
+    {
+      "greek": "μάγειρας",
+      "pron": "máyiras",
+      "es": "Cocinero",
+      "category": "trabajo"
+    },
+    {
+      "greek": "αστυνομικός",
+      "pron": "astinomikós",
+      "es": "Policía",
+      "category": "trabajo"
+    },
+    {
+      "greek": "φοιτητής",
+      "pron": "fititís",
+      "es": "Estudiante (universitario)",
+      "category": "trabajo"
+    },
+    {
+      "greek": "μαθητής",
+      "pron": "mazitís",
+      "es": "Estudiante (colegio)",
+      "category": "trabajo"
+    },
+    {
+      "greek": "σήμερα",
+      "pron": "símera",
+      "es": "Hoy",
+      "category": "tiempo"
+    },
+    {
+      "greek": "αύριο",
+      "pron": "ávrio",
+      "es": "Mañana",
+      "category": "tiempo"
+    },
+    {
+      "greek": "χθες",
+      "pron": "jzes",
+      "es": "Ayer",
+      "category": "tiempo"
+    },
+    {
+      "greek": "τώρα",
+      "pron": "tóra",
+      "es": "Ahora",
+      "category": "tiempo"
+    },
+    {
+      "greek": "πάντα",
+      "pron": "pánda",
+      "es": "Siempre",
+      "category": "tiempo"
+    },
+    {
+      "greek": "ποτέ",
+      "pron": "poté",
+      "es": "Nunca",
+      "category": "tiempo"
+    },
+    {
+      "greek": "ώρα",
+      "pron": "óra",
+      "es": "Hora",
+      "category": "tiempo"
+    },
+    {
+      "greek": "μέρα",
+      "pron": "méra",
+      "es": "Día",
+      "category": "tiempo"
+    },
+    {
+      "greek": "νύχτα",
+      "pron": "níjta",
+      "es": "Noche",
+      "category": "tiempo"
+    },
+    {
+      "greek": "εβδομάδα",
+      "pron": "evdomáda",
+      "es": "Semana",
+      "category": "tiempo"
+    },
+    {
+      "greek": "μήνας",
+      "pron": "mínas",
+      "es": "Mes",
+      "category": "tiempo"
+    },
+    {
+      "greek": "χρόνος",
+      "pron": "jrónos",
+      "es": "Año",
+      "category": "tiempo"
+    },
+    {
+      "greek": "καλή τύχη",
+      "pron": "kalí tíji",
+      "es": "Buena suerte",
+      "category": "saludos"
+    },
+    {
+      "greek": "τα λέμε",
+      "pron": "ta léme",
+      "es": "Nos vemos",
+      "category": "saludos"
+    },
+    {
+      "greek": "καλό ταξίδι",
+      "pron": "kaló taxídi",
+      "es": "Buen viaje",
+      "category": "saludos"
+    },
+    {
+      "greek": "καλή όρεξη",
+      "pron": "kalí órexi",
+      "es": "Buen provecho",
+      "category": "saludos"
+    },
+    {
+      "greek": "τι κάνεις;",
+      "pron": "ti kánis?",
+      "es": "¿Qué tal? / ¿Cómo estás?",
+      "category": "saludos"
+    },
+    {
+      "greek": "καλά, εσύ;",
+      "pron": "kalá, esí?",
+      "es": "Bien, ¿y tú?",
+      "category": "saludos"
+    },
+    {
+      "greek": "ίσως",
+      "pron": "ísos",
+      "es": "Quizás",
+      "category": "basico"
+    },
+    {
+      "greek": "πολύ",
+      "pron": "polí",
+      "es": "Muy / mucho",
+      "category": "basico"
+    },
+    {
+      "greek": "λίγο",
+      "pron": "lígo",
+      "es": "Poco / un poco",
+      "category": "basico"
+    },
+    {
+      "greek": "και",
+      "pron": "ke",
+      "es": "Y",
+      "category": "basico"
+    },
+    {
+      "greek": "αλλά",
+      "pron": "allá",
+      "es": "Pero",
+      "category": "basico"
+    },
+    {
+      "greek": "ή",
+      "pron": "i",
+      "es": "O",
+      "category": "basico"
+    },
+    {
+      "greek": "με",
+      "pron": "me",
+      "es": "Con",
+      "category": "basico"
+    },
+    {
+      "greek": "χωρίς",
+      "pron": "jorís",
+      "es": "Sin",
+      "category": "basico"
+    },
+    {
+      "greek": "εδώ",
+      "pron": "edó",
+      "es": "Aquí",
+      "category": "basico"
+    },
+    {
+      "greek": "εκεί",
+      "pron": "ekí",
+      "es": "Allí",
+      "category": "basico"
+    },
+    {
+      "greek": "πόσο",
+      "pron": "póso",
+      "es": "Cuánto",
+      "category": "basico"
+    },
+    {
+      "greek": "ποιο",
+      "pron": "pio",
+      "es": "Cuál",
+      "category": "basico"
+    },
+    {
+      "greek": "εξήντα",
+      "pron": "exínda",
+      "es": "Sesenta",
+      "category": "numeros"
+    },
+    {
+      "greek": "εβδομήντα",
+      "pron": "evdomínda",
+      "es": "Setenta",
+      "category": "numeros"
+    },
+    {
+      "greek": "ογδόντα",
+      "pron": "ogdónda",
+      "es": "Ochenta",
+      "category": "numeros"
+    },
+    {
+      "greek": "ενενήντα",
+      "pron": "enenínda",
+      "es": "Noventa",
+      "category": "numeros"
+    },
+    {
+      "greek": "διακόσια",
+      "pron": "diakósia",
+      "es": "Doscientos",
+      "category": "numeros"
+    },
+    {
+      "greek": "πεντακόσια",
+      "pron": "pendakósia",
+      "es": "Quinientos",
+      "category": "numeros"
+    },
+    {
+      "greek": "εκατομμύριο",
+      "pron": "ekatomírio",
+      "es": "Millón",
+      "category": "numeros"
+    },
+    {
+      "greek": "μηδέν",
+      "pron": "midén",
+      "es": "Cero",
+      "category": "numeros"
+    },
+    {
+      "greek": "πρώτος",
+      "pron": "prótos",
+      "es": "Primero",
+      "category": "numeros"
+    },
+    {
+      "greek": "δεύτερος",
+      "pron": "défteros",
+      "es": "Segundo",
+      "category": "numeros"
+    },
+    {
+      "greek": "τρίτος",
+      "pron": "trítos",
+      "es": "Tercero",
+      "category": "numeros"
+    },
+    {
+      "greek": "τελευταίος",
+      "pron": "telefteos",
+      "es": "Último",
+      "category": "numeros"
+    },
+    {
+      "greek": "μοβ",
+      "pron": "mov",
+      "es": "Morado / violeta",
+      "category": "colores"
+    },
+    {
+      "greek": "χρυσό",
+      "pron": "jrisó",
+      "es": "Dorado",
+      "category": "colores"
+    },
+    {
+      "greek": "ασημί",
+      "pron": "asimí",
+      "es": "Plateado",
+      "category": "colores"
+    },
+    {
+      "greek": "βεζ",
+      "pron": "bez",
+      "es": "Beige",
+      "category": "colores"
+    },
+    {
+      "greek": "χρώμα",
+      "pron": "jróma",
+      "es": "Color",
+      "category": "colores"
+    },
+    {
+      "greek": "σήμερα είναι Δευτέρα",
+      "pron": "símera íne Deftéra",
+      "es": "Hoy es lunes",
+      "category": "dias"
+    },
+    {
+      "greek": "καθημερινά",
+      "pron": "kazimeriná",
+      "es": "Cada día / diariamente",
+      "category": "dias"
+    },
+    {
+      "greek": "Σαββατοκύριακο",
+      "pron": "Savatokíriako",
+      "es": "Fin de semana",
+      "category": "dias"
+    },
+    {
+      "greek": "μήνας",
+      "pron": "mínas",
+      "es": "Mes",
+      "category": "meses"
+    },
+    {
+      "greek": "εποχή",
+      "pron": "epojí",
+      "es": "Estación (del año)",
+      "category": "meses"
+    },
+    {
+      "greek": "άνοιξη",
+      "pron": "ánixi",
+      "es": "Primavera",
+      "category": "meses"
+    },
+    {
+      "greek": "καλοκαίρι",
+      "pron": "kalokéri",
+      "es": "Verano",
+      "category": "meses"
+    },
+    {
+      "greek": "φθινόπωρο",
+      "pron": "fzinóporo",
+      "es": "Otoño",
+      "category": "meses"
+    },
+    {
+      "greek": "χειμώνας",
+      "pron": "jimónas",
+      "es": "Invierno",
+      "category": "meses"
+    },
+    {
+      "greek": "γονείς",
+      "pron": "gonís",
+      "es": "Padres",
+      "category": "familia"
+    },
+    {
+      "greek": "παιδιά",
+      "pron": "pediá",
+      "es": "Niños / hijos",
+      "category": "familia"
+    },
+    {
+      "greek": "εγγόνι",
+      "pron": "engóni",
+      "es": "Nieto/a",
+      "category": "familia"
+    },
+    {
+      "greek": "ξαδέρφη",
+      "pron": "ksadérfi",
+      "es": "Prima",
+      "category": "familia"
+    },
+    {
+      "greek": "μωρό",
+      "pron": "moró",
+      "es": "Bebé",
+      "category": "familia"
+    },
+    {
+      "greek": "μνηστή",
+      "pron": "mnistí",
+      "es": "Prometida",
+      "category": "familia"
+    },
+    {
+      "greek": "αγόρι",
+      "pron": "agóri",
+      "es": "Chico / niño",
+      "category": "familia"
+    },
+    {
+      "greek": "κορίτσι",
+      "pron": "korítsi",
+      "es": "Chica / niña",
+      "category": "familia"
+    },
+    {
+      "greek": "μέλι",
+      "pron": "méli",
+      "es": "Miel",
+      "category": "comida"
+    },
+    {
+      "greek": "γιαούρτι",
+      "pron": "yaúrti",
+      "es": "Yogur",
+      "category": "comida"
+    },
+    {
+      "greek": "λεμόνι",
+      "pron": "lemóni",
+      "es": "Limón",
+      "category": "comida"
+    },
+    {
+      "greek": "σταφύλι",
+      "pron": "stafíli",
+      "es": "Uva",
+      "category": "comida"
+    },
+    {
+      "greek": "καρπούζι",
+      "pron": "karpúzi",
+      "es": "Sandía",
+      "category": "comida"
+    },
+    {
+      "greek": "σοκολάτα",
+      "pron": "sokoláta",
+      "es": "Chocolate",
+      "category": "comida"
+    },
+    {
+      "greek": "πιπέρι",
+      "pron": "pipéri",
+      "es": "Pimienta",
+      "category": "comida"
+    },
+    {
+      "greek": "μαγειρεύω",
+      "pron": "mayirévo",
+      "es": "Cocinar",
+      "category": "comida"
+    },
+    {
+      "greek": "κρύο νερό",
+      "pron": "krío neró",
+      "es": "Agua fría",
+      "category": "bebidas"
+    },
+    {
+      "greek": "λεμονάδα",
+      "pron": "lemonáda",
+      "es": "Limonada",
+      "category": "bebidas"
+    },
+    {
+      "greek": "αναψυκτικό",
+      "pron": "anapsiktikó",
+      "es": "Refresco",
+      "category": "bebidas"
+    },
+    {
+      "greek": "κρασί κόκκινο",
+      "pron": "krasí kókino",
+      "es": "Vino tinto",
+      "category": "bebidas"
+    },
+    {
+      "greek": "σαλόνι",
+      "pron": "salóni",
+      "es": "Salón",
+      "category": "casa"
+    },
+    {
+      "greek": "ντουλάπα",
+      "pron": "dulápa",
+      "es": "Armario",
+      "category": "casa"
+    },
+    {
+      "greek": "κήπος",
+      "pron": "kípos",
+      "es": "Jardín",
+      "category": "casa"
+    },
+    {
+      "greek": "σκάλα",
+      "pron": "skála",
+      "es": "Escalera",
+      "category": "casa"
+    },
+    {
+      "greek": "τοίχος",
+      "pron": "tíjos",
+      "es": "Pared",
+      "category": "casa"
+    },
+    {
+      "greek": "όροφος",
+      "pron": "órofos",
+      "es": "Piso / planta",
+      "category": "casa"
+    },
+    {
+      "greek": "ψυγείο",
+      "pron": "psiyío",
+      "es": "Frigorífico",
+      "category": "casa"
+    },
+    {
+      "greek": "πλάτη",
+      "pron": "pláti",
+      "es": "Espalda",
+      "category": "cuerpo"
+    },
+    {
+      "greek": "στομάχι",
+      "pron": "stomáji",
+      "es": "Estómago",
+      "category": "cuerpo"
+    },
+    {
+      "greek": "δάχτυλο",
+      "pron": "dájtilo",
+      "es": "Dedo",
+      "category": "cuerpo"
+    },
+    {
+      "greek": "λαιμός",
+      "pron": "lemós",
+      "es": "Cuello / garganta",
+      "category": "cuerpo"
+    },
+    {
+      "greek": "δέρμα",
+      "pron": "dérma",
+      "es": "Piel",
+      "category": "cuerpo"
+    },
+    {
+      "greek": "φρύδι",
+      "pron": "frídi",
+      "es": "Ceja",
+      "category": "cuerpo"
+    },
+    {
+      "greek": "γάντια",
+      "pron": "gándia",
+      "es": "Guantes",
+      "category": "ropa"
+    },
+    {
+      "greek": "κασκόλ",
+      "pron": "kaskól",
+      "es": "Bufanda",
+      "category": "ropa"
+    },
+    {
+      "greek": "γυαλιά",
+      "pron": "yaliá",
+      "es": "Gafas",
+      "category": "ropa"
+    },
+    {
+      "greek": "τσάντα",
+      "pron": "tsánda",
+      "es": "Bolso",
+      "category": "ropa"
+    },
+    {
+      "greek": "μαγιό",
+      "pron": "mayó",
+      "es": "Bañador",
+      "category": "ropa"
+    },
+    {
+      "greek": "χελώνα",
+      "pron": "jelóna",
+      "es": "Tortuga",
+      "category": "animales"
+    },
+    {
+      "greek": "φίδι",
+      "pron": "fídi",
+      "es": "Serpiente",
+      "category": "animales"
+    },
+    {
+      "greek": "αρκούδα",
+      "pron": "arkúda",
+      "es": "Oso",
+      "category": "animales"
+    },
+    {
+      "greek": "λύκος",
+      "pron": "líkos",
+      "es": "Lobo",
+      "category": "animales"
+    },
+    {
+      "greek": "δελφίνι",
+      "pron": "delfíni",
+      "es": "Delfín",
+      "category": "animales"
+    },
+    {
+      "greek": "μέλισσα",
+      "pron": "mélisa",
+      "es": "Abeja",
+      "category": "animales"
+    },
+    {
+      "greek": "πεταλούδα",
+      "pron": "petalúda",
+      "es": "Mariposa",
+      "category": "animales"
+    },
+    {
+      "greek": "μετρό",
+      "pron": "metró",
+      "es": "Metro",
+      "category": "transporte"
+    },
+    {
+      "greek": "μηχανή",
+      "pron": "mijaní",
+      "es": "Moto",
+      "category": "transporte"
+    },
+    {
+      "greek": "εισιτήριο",
+      "pron": "isitírio",
+      "es": "Billete / ticket",
+      "category": "transporte"
+    },
+    {
+      "greek": "οδηγώ",
+      "pron": "odigó",
+      "es": "Conducir",
+      "category": "transporte"
+    },
+    {
+      "greek": "τράπεζα",
+      "pron": "trápeza",
+      "es": "Banco",
+      "category": "lugares"
+    },
+    {
+      "greek": "ξενοδοχείο",
+      "pron": "ksenodojío",
+      "es": "Hotel",
+      "category": "lugares"
+    },
+    {
+      "greek": "αεροδρόμιο",
+      "pron": "aerodrómio",
+      "es": "Aeropuerto",
+      "category": "lugares"
+    },
+    {
+      "greek": "βιβλιοθήκη",
+      "pron": "vivliozíki",
+      "es": "Biblioteca",
+      "category": "lugares"
+    },
+    {
+      "greek": "μουσείο",
+      "pron": "musío",
+      "es": "Museo",
+      "category": "lugares"
+    },
+    {
+      "greek": "φαρμακείο",
+      "pron": "farmakío",
+      "es": "Farmacia",
+      "category": "lugares"
+    },
+    {
+      "greek": "καιρός",
+      "pron": "kerós",
+      "es": "Tiempo (meteorológico)",
+      "category": "clima"
+    },
+    {
+      "greek": "καταιγίδα",
+      "pron": "kateyída",
+      "es": "Tormenta",
+      "category": "clima"
+    },
+    {
+      "greek": "ομίχλη",
+      "pron": "omíjli",
+      "es": "Niebla",
+      "category": "clima"
+    },
+    {
+      "greek": "θερμοκρασία",
+      "pron": "zermokrasía",
+      "es": "Temperatura",
+      "category": "clima"
+    },
+    {
+      "greek": "ψηλός",
+      "pron": "psilós",
+      "es": "Alto",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "κοντός",
+      "pron": "kondós",
+      "es": "Bajo (estatura)",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "χοντρός",
+      "pron": "jondrós",
+      "es": "Gordo",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "αδύνατος",
+      "pron": "adínatos",
+      "es": "Delgado",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "καθαρός",
+      "pron": "kazarós",
+      "es": "Limpio",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "βρώμικος",
+      "pron": "vrómikos",
+      "es": "Sucio",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "γεμάτος",
+      "pron": "yemátos",
+      "es": "Lleno",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "άδειος",
+      "pron": "ádios",
+      "es": "Vacío",
+      "category": "adjetivos"
+    },
+    {
+      "greek": "μαθαίνω",
+      "pron": "mazéno",
+      "es": "Aprender",
+      "category": "verbos"
+    },
+    {
+      "greek": "διδάσκω",
+      "pron": "didásko",
+      "es": "Enseñar",
+      "category": "verbos"
+    },
+    {
+      "greek": "ρωτάω",
+      "pron": "rotáo",
+      "es": "Preguntar",
+      "category": "verbos"
+    },
+    {
+      "greek": "απαντάω",
+      "pron": "apandáo",
+      "es": "Responder",
+      "category": "verbos"
+    },
+    {
+      "greek": "βοηθάω",
+      "pron": "voizáo",
+      "es": "Ayudar",
+      "category": "verbos"
+    },
+    {
+      "greek": "σκέφτομαι",
+      "pron": "skéftome",
+      "es": "Pensar",
+      "category": "verbos"
+    },
+    {
+      "greek": "καταλαβαίνω",
+      "pron": "katalavéno",
+      "es": "Entender",
+      "category": "verbos"
+    },
+    {
+      "greek": "νομίζω",
+      "pron": "nomízo",
+      "es": "Creer / suponer",
+      "category": "verbos"
+    },
+    {
+      "greek": "χρειάζομαι",
+      "pron": "jriázome",
+      "es": "Necesitar",
+      "category": "verbos"
+    },
+    {
+      "greek": "στέλνω",
+      "pron": "stélno",
+      "es": "Enviar",
+      "category": "verbos"
+    },
+    {
+      "greek": "άγχος",
+      "pron": "ánjos",
+      "es": "Ansiedad / estrés",
+      "category": "emociones"
+    },
+    {
+      "greek": "ηρεμία",
+      "pron": "iremía",
+      "es": "Calma",
+      "category": "emociones"
+    },
+    {
+      "greek": "νοσταλγία",
+      "pron": "nostalyía",
+      "es": "Nostalgia",
+      "category": "emociones"
+    },
+    {
+      "greek": "περηφάνια",
+      "pron": "perifánia",
+      "es": "Orgullo",
+      "category": "emociones"
+    },
+    {
+      "greek": "ζήλια",
+      "pron": "zília",
+      "es": "Celos",
+      "category": "emociones"
+    },
+    {
+      "greek": "νοσοκόμα",
+      "pron": "nosokóma",
+      "es": "Enfermera",
+      "category": "trabajo"
+    },
+    {
+      "greek": "καλλιτέχνης",
+      "pron": "kalitéjnis",
+      "es": "Artista",
+      "category": "trabajo"
+    },
+    {
+      "greek": "μουσικός",
+      "pron": "musikós",
+      "es": "Músico",
+      "category": "trabajo"
+    },
+    {
+      "greek": "συγγραφέας",
+      "pron": "singraféas",
+      "es": "Escritor/a",
+      "category": "trabajo"
+    },
+    {
+      "greek": "οδηγός",
+      "pron": "odigós",
+      "es": "Conductor",
+      "category": "trabajo"
+    },
+    {
+      "greek": "μισθός",
+      "pron": "misthós",
+      "es": "Sueldo",
+      "category": "trabajo"
+    },
+    {
+      "greek": "συνάδελφος",
+      "pron": "sinádelfos",
+      "es": "Compañero de trabajo",
+      "category": "trabajo"
+    },
+    {
+      "greek": "νωρίς",
+      "pron": "norís",
+      "es": "Temprano",
+      "category": "tiempo"
+    },
+    {
+      "greek": "αργά",
+      "pron": "argá",
+      "es": "Tarde (adverbio)",
+      "category": "tiempo"
+    },
+    {
+      "greek": "μετά",
+      "pron": "metá",
+      "es": "Después",
+      "category": "tiempo"
+    },
+    {
+      "greek": "πριν",
+      "pron": "prin",
+      "es": "Antes",
+      "category": "tiempo"
+    },
+    {
+      "greek": "στιγμή",
+      "pron": "stigmí",
+      "es": "Momento / instante",
+      "category": "tiempo"
+    },
+    {
+      "greek": "λεπτό",
+      "pron": "leptó",
+      "es": "Minuto",
+      "category": "tiempo"
+    },
+    {
+      "greek": "δευτερόλεπτο",
+      "pron": "defterólepto",
+      "es": "Segundo (tiempo)",
+      "category": "tiempo"
+    },
+    {
+      "greek": "ποδόσφαιρο",
+      "pron": "podósfero",
+      "es": "Fútbol",
+      "category": "deportes"
+    },
+    {
+      "greek": "μπάσκετ",
+      "pron": "básket",
+      "es": "Baloncesto",
+      "category": "deportes"
+    },
+    {
+      "greek": "κολύμπι",
+      "pron": "kolímbi",
+      "es": "Natación",
+      "category": "deportes"
+    },
+    {
+      "greek": "τρέξιμο",
+      "pron": "tréksimo",
+      "es": "Correr / running",
+      "category": "deportes"
+    },
+    {
+      "greek": "γυμναστήριο",
+      "pron": "yimnastírio",
+      "es": "Gimnasio",
+      "category": "deportes"
+    },
+    {
+      "greek": "ομάδα",
+      "pron": "omáda",
+      "es": "Equipo",
+      "category": "deportes"
+    },
+    {
+      "greek": "παιχνίδι",
+      "pron": "pejnídi",
+      "es": "Juego / partido",
+      "category": "deportes"
+    },
+    {
+      "greek": "νίκη",
+      "pron": "níki",
+      "es": "Victoria",
+      "category": "deportes"
+    },
+    {
+      "greek": "υπολογιστής",
+      "pron": "ipologistís",
+      "es": "Ordenador",
+      "category": "tecnologia"
+    },
+    {
+      "greek": "κινητό",
+      "pron": "kinitó",
+      "es": "Móvil",
+      "category": "tecnologia"
+    },
+    {
+      "greek": "διαδίκτυο",
+      "pron": "diadíktio",
+      "es": "Internet",
+      "category": "tecnologia"
+    },
+    {
+      "greek": "εφαρμογή",
+      "pron": "efarmoyí",
+      "es": "Aplicación (app)",
+      "category": "tecnologia"
+    },
+    {
+      "greek": "κωδικός",
+      "pron": "kodikós",
+      "es": "Contraseña",
+      "category": "tecnologia"
+    },
+    {
+      "greek": "οθόνη",
+      "pron": "ozóni",
+      "es": "Pantalla",
+      "category": "tecnologia"
+    },
+    {
+      "greek": "φωτογραφία",
+      "pron": "fotografía",
+      "es": "Foto",
+      "category": "tecnologia"
+    },
+    {
+      "greek": "δέντρο",
+      "pron": "déndro",
+      "es": "Árbol",
+      "category": "naturaleza"
+    },
+    {
+      "greek": "λουλούδι",
+      "pron": "lulúdi",
+      "es": "Flor",
+      "category": "naturaleza"
+    },
+    {
+      "greek": "ποτάμι",
+      "pron": "potámi",
+      "es": "Río",
+      "category": "naturaleza"
+    },
+    {
+      "greek": "λίμνη",
+      "pron": "límni",
+      "es": "Lago",
+      "category": "naturaleza"
+    },
+    {
+      "greek": "δάσος",
+      "pron": "dásos",
+      "es": "Bosque",
+      "category": "naturaleza"
+    },
+    {
+      "greek": "άμμος",
+      "pron": "ámos",
+      "es": "Arena",
+      "category": "naturaleza"
+    },
+    {
+      "greek": "πέτρα",
+      "pron": "pétra",
+      "es": "Piedra",
+      "category": "naturaleza"
+    },
+    {
+      "greek": "ουρανός",
+      "pron": "uranós",
+      "es": "Cielo",
+      "category": "naturaleza"
+    }
   ]
 }
