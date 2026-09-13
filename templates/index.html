@@ -7,6 +7,7 @@
 <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
 </head>
 <body>
 
@@ -173,17 +174,18 @@
   <!-- ===================== NAV INFERIOR ===================== -->
   <nav class="bottom-nav">
     <button class="nav-item active" data-nav="inicio">
-      <span>&#127968;</span><small>Inicio</small>
+      <i data-lucide="home"></i><small>Inicio</small>
     </button>
     <button class="nav-item" data-nav="lecciones">
-      <span>&#128218;</span><small>Aprender</small>
+      <i data-lucide="book-open"></i><small>Aprender</small>
     </button>
     <button class="nav-item" data-nav="progreso">
-      <span>&#128202;</span><small>Progreso</small>
+      <i data-lucide="bar-chart-3"></i><small>Progreso</small>
     </button>
     <button class="nav-item" data-nav="perfil">
-      <span>&#128100;</span><small>Perfil</small>
+      <i data-lucide="user"></i><small>Perfil</small>
     </button>
+  
   </nav>
 
 </div>
@@ -191,5 +193,6 @@
 <!-- Firebase (módulos v10, vía CDN) -->
 <script type="module" src="{{ url_for('static', filename='js/firebase-config.js') }}"></script>
 <script type="module" src="{{ url_for('static', filename='js/app.js') }}"></script>
+<script>lucide.createIcons();</script>
 </body>
 </html>
