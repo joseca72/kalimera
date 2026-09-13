@@ -549,5 +549,13 @@ async function initFirebase() {
 }
 
 // ---------------- Arranque ----------------
-window.addEventListener("firebase-ready", initFirebase);
+// Si firebase-config.js ya terminó de cargar (y ya disparó el evento
+// "firebase-ready" antes de que esta línea se ejecutara), window.__firebase
+// ya existe: lo detectamos e iniciamos directamente en vez de esperar
+// un evento que ya pasó y que nunca volveríamos a recibir.
+if (window.__firebase) {
+  initFirebase();
+} else {
+  window.addEventListener("firebase-ready", initFirebase);
+}
 loadData();
