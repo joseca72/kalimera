@@ -25,12 +25,13 @@ import {
 } from "https://www.gstatic.com/firebasejs/10.13.0/firebase-firestore.js";
 
 const firebaseConfig = {
-  apiKey: "TU_API_KEY",
-  authDomain: "TU_PROYECTO.firebaseapp.com",
-  projectId: "TU_PROYECTO",
-  storageBucket: "TU_PROYECTO.appspot.com",
-  messagingSenderId: "TU_SENDER_ID",
-  appId: "TU_APP_ID"
+  apiKey: "AIzaSyBsoiSUr8Cfsr7mRd8He3X-ONucwhoUVaA",
+  authDomain: "kalimera-app-58ce2.firebaseapp.com",
+  projectId: "kalimera-app-58ce2",
+  storageBucket: "kalimera-app-58ce2.firebasestorage.app",
+  messagingSenderId: "191023567716",
+  appId: "1:191023567716:web:b212e9390be149e68e6071",
+  measurementId: "G-40PDDKC6W7"
 };
 
 const app = initializeApp(firebaseConfig);
