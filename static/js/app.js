@@ -6,14 +6,20 @@ const TOTAL_LESSONS = 8;
 
 let LESSONS = [];
 let VOCAB = [];
-let state = {
-  completedLessons: [],
-  favorites: [],
-  stats: { wordsLearned: 0, exercisesCompleted: 0, studyMinutes: 0 },
-  streak: { activeDates: [] }
-};
+
+function defaultState() {
+  return {
+    completedLessons: [],
+    favorites: [],
+    stats: { wordsLearned: 0, exercisesCompleted: 0, studyMinutes: 0 },
+    streak: { activeDates: [] }
+  };
+}
+
+let state = defaultState();
 
 let uid = null;
+let currentUser = null;
 let db, doc, getDoc, setDoc;
 let currentLessonId = null;
 let currentExerciseList = [];
@@ -32,6 +38,7 @@ function goTo(screenName) {
   if (screenName === "progreso") renderProgress();
   if (screenName === "vocabulario") renderVocab();
   if (screenName === "perfil") renderPerfil();
+  if (screenName === "ajustes") renderAjustes();
   window.scrollTo(0, 0);
 }
 
@@ -244,7 +251,7 @@ document.getElementById("btn-exercise-saltar").addEventListener("click", () => {
 document.getElementById("vocab-tabs").addEventListener("click", (e) => {
   const btn = e.target.closest(".tab");
   if (!btn) return;
-  document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
+  document.querySelectorAll("#vocab-tabs .tab").forEach(t => t.classList.remove("active"));
   btn.classList.add("active");
   vocabFilter = btn.dataset.filter;
   renderVocab();
@@ -387,11 +394,112 @@ function computeStreak() {
 
 // ---------------- Perfil ----------------
 function renderPerfil() {
-  const el = document.getElementById("auth-status");
-  el.textContent = uid
-    ? `Conectado · tu progreso se guarda automáticamente en la nube.`
-    : "No se pudo conectar con Firebase. Revisa static/js/firebase-config.js.";
+  const guestView = document.getElementById("perfil-guest");
+  const userView = document.getElementById("perfil-user");
+
+  if (uid && currentUser) {
+    guestView.hidden = true;
+    userView.hidden = false;
+
+    const name = currentUser.displayName || "Sin nombre";
+    const email = currentUser.email || "";
+    document.getElementById("profile-name").textContent = name;
+    document.getElementById("profile-email").textContent = email;
+    document.getElementById("profile-avatar").textContent =
+      (name || email || "?").trim().charAt(0).toUpperCase();
+    document.getElementById("profile-lessons").textContent = state.completedLessons.length;
+    document.getElementById("profile-words").textContent = state.favorites.length;
+  } else {
+    guestView.hidden = false;
+    userView.hidden = true;
+  }
 }
+
+function authErrorMessage(code) {
+  const map = {
+    "auth/invalid-email": "El email no es válido.",
+    "auth/user-not-found": "No existe ninguna cuenta con ese email.",
+    "auth/wrong-password": "Contraseña incorrecta.",
+    "auth/invalid-credential": "Email o contraseña incorrectos.",
+    "auth/email-already-in-use": "Ya existe una cuenta con ese email.",
+    "auth/weak-password": "La contraseña debe tener al menos 6 caracteres.",
+    "auth/missing-password": "Escribe una contraseña.",
+    "auth/too-many-requests": "Demasiados intentos. Espera un momento y vuelve a intentarlo."
+  };
+  return map[code] || "Ha ocurrido un error. Inténtalo de nuevo.";
+}
+
+document.querySelectorAll("[data-auth-tab]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("[data-auth-tab]").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    const isLogin = btn.dataset.authTab === "login";
+    document.getElementById("form-login").hidden = !isLogin;
+    document.getElementById("form-register").hidden = isLogin;
+  });
+});
+
+document.getElementById("form-login").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const email = document.getElementById("login-email").value.trim();
+  const password = document.getElementById("login-password").value;
+  const errorEl = document.getElementById("login-error");
+  errorEl.textContent = "";
+  try {
+    await window.__firebase.signInWithEmailAndPassword(window.__firebase.auth, email, password);
+  } catch (err) {
+    errorEl.textContent = authErrorMessage(err.code);
+  }
+});
+
+document.getElementById("form-register").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const name = document.getElementById("register-name").value.trim();
+  const email = document.getElementById("register-email").value.trim();
+  const password = document.getElementById("register-password").value;
+  const errorEl = document.getElementById("register-error");
+  errorEl.textContent = "";
+  try {
+    const cred = await window.__firebase.createUserWithEmailAndPassword(
+      window.__firebase.auth, email, password
+    );
+    if (name) {
+      await window.__firebase.updateProfile(cred.user, { displayName: name });
+    }
+    currentUser = window.__firebase.auth.currentUser;
+    uid = currentUser.uid;
+    renderPerfil();
+  } catch (err) {
+    errorEl.textContent = authErrorMessage(err.code);
+  }
+});
+
+// ---------------- Ajustes ----------------
+function renderAjustes() {
+  const logoutBtn = document.getElementById("btn-logout");
+  logoutBtn.style.display = uid ? "flex" : "none";
+}
+
+document.getElementById("btn-logout").addEventListener("click", async () => {
+  await window.__firebase.signOut(window.__firebase.auth);
+  uid = null;
+  currentUser = null;
+  state = defaultState();
+  renderHome();
+  renderLessonList();
+  goTo("perfil");
+});
+
+document.getElementById("btn-reset-progress").addEventListener("click", async () => {
+  const ok = confirm("¿Seguro que quieres reiniciar todo tu progreso? Esta acción no se puede deshacer.");
+  if (!ok) return;
+  state = defaultState();
+  await saveState();
+  renderHome();
+  renderLessonList();
+  renderProgress();
+  renderPerfil();
+});
 
 // ---------------- Firebase: carga y guardado de estado ----------------
 async function saveState() {
@@ -408,7 +516,9 @@ async function loadState() {
   try {
     const snap = await getDoc(doc(db, "users", uid));
     if (snap.exists()) {
-      state = { ...state, ...snap.data() };
+      state = { ...defaultState(), ...snap.data() };
+    } else {
+      state = defaultState();
     }
   } catch (err) {
     console.error("Error leyendo Firestore:", err);
@@ -425,17 +535,17 @@ async function initFirebase() {
   fb.onAuthStateChanged(fb.auth, async (user) => {
     if (user) {
       uid = user.uid;
+      currentUser = user;
       await loadState();
-      renderHome();
-      renderLessonList();
+    } else {
+      uid = null;
+      currentUser = null;
+      state = defaultState();
     }
+    renderHome();
+    renderLessonList();
+    renderPerfil();
   });
-
-  try {
-    await fb.signInAnonymously(fb.auth);
-  } catch (err) {
-    console.error("No se pudo iniciar sesión anónima en Firebase:", err);
-  }
 }
 
 // ---------------- Arranque ----------------
