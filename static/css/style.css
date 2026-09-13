@@ -19,6 +19,10 @@
 
 *{box-sizing:border-box; margin:0; padding:0;}
 
+/* El atributo [hidden] de HTML debe ganar siempre a cualquier
+   display:flex/block de un componente (ej. .auth-form, .tile) */
+[hidden]{ display:none !important; }
+
 body{
   background: #05070d;
   font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
