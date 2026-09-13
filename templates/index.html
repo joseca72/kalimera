@@ -14,8 +14,8 @@
 
   <!-- ===================== INICIO ===================== -->
   <section class="screen active" id="screen-inicio">
-    <div class="hero">
-      <div class="hero-top">
+    <div class="hero" style="background-image: url('{{ url_for('static', filename='img/hero-santorini.webp') }}');">
+        <div class="hero-top">
         <div class="hero-logo">&#127963;</div>
         <button class="icon-btn" id="btn-settings" aria-label="Ajustes">&#9881;</button>
       </div>
@@ -118,6 +118,10 @@
       <input type="text" id="vocab-search" placeholder="Buscar palabra o frase...">
     </div>
     <div class="vocab-list" id="vocab-list"></div>
+
+    <div class="decorative-banner" style="background-image: url('{{ url_for('static', filename='img/viaje-santorini.webp') }}');">
+      <p class="quote">Μικρά βήματα,<br>μεγάλα όνειρα!</p>
+    </div>
   </section>
 
   <!-- ===================== PROGRESO ===================== -->
