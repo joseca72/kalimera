@@ -1,6 +1,6 @@
 :root{
-  --bg: #0b1220;
-  --bg-elev: #131c30;
+  --bg: #040F20;
+  --bg-elev:#0D2142;
   --bg-elev-2: #1a2540;
   --border: #232f4d;
   --blue: #2f7bff;
@@ -119,7 +119,7 @@ body{
   content:'';
   position:absolute;
   inset:0;
-  background: linear-gradient(160deg, rgba(11,18,32,.25) 0%, rgba(11,18,32,.92) 80%);
+  background: linear-gradient(160deg, rgba(22, 36, 63, 0.25) 0%, rgba(23, 38, 68, 0.92) 80%);
   z-index:0;
 }
 /* Todo el contenido del hero por encima del degradado */
