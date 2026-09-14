@@ -257,14 +257,24 @@ document.getElementById("vocab-tabs").addEventListener("click", (e) => {
   renderVocab();
 });
 
+
+// Función auxiliar para quitar acentos y pasar a minúsculas
+function cleanText(str) {
+  return (str || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim();
+}
+
 document.getElementById("vocab-search").addEventListener("input", renderVocab);
 
 function renderVocab() {
-  const query = document.getElementById("vocab-search").value.trim().toLowerCase();
+  const query = cleanText(document.getElementById("vocab-search").value);
   let words = VOCAB.filter(w =>
-    w.greek.toLowerCase().includes(query) ||
-    w.es.toLowerCase().includes(query) ||
-    w.pron.toLowerCase().includes(query)
+    cleanText(w.greek).includes(query) ||
+    cleanText(w.es).includes(query) ||
+    cleanText(w.pron).includes(query)
   );
   if (vocabFilter === "favoritos") {
     words = words.filter(w => state.favorites.includes(w.greek));
