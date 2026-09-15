@@ -25,6 +25,8 @@ let currentLessonId = null;
 let currentExerciseList = [];
 let currentExerciseIndex = 0;
 let vocabFilter = "todos";
+let exerciseOrigin = "leccion";       // "leccion" o "practica"
+let practiceModuleNumber = null;
 
 // ---------------- Navegación ----------------
 function goTo(screenName) {
@@ -37,6 +39,7 @@ function goTo(screenName) {
 
   if (screenName === "progreso") renderProgress();
   if (screenName === "lecciones") renderLessonList();
+  if (screenName === "practica") renderPracticeList();
   if (screenName === "vocabulario") renderVocab();
   if (screenName === "perfil") renderPerfil();
   if (screenName === "ajustes") renderAjustes();
@@ -44,6 +47,8 @@ function goTo(screenName) {
 }
 
 document.addEventListener("click", (e) => {
+  const backBtn = e.target.closest("#btn-ejercicio-back");
+  if (backBtn) { exitExercises(); return; }
   const navEl = e.target.closest("[data-nav]");
   if (navEl) goTo(navEl.dataset.nav);
 });
@@ -196,6 +201,94 @@ function openModule(moduleNumber) {
   goTo("modulo");
 }
 
+
+function exitExercises() {
+  if (exerciseOrigin === "practica" && practiceModuleNumber !== null) {
+    openPracticeModule(practiceModuleNumber);
+  } else {
+    goTo("lecciones");
+  }
+  exerciseOrigin = "leccion";
+  practiceModuleNumber = null;
+}
+
+// ---------------- Ejercicios (modo práctica) ----------------
+// Pantalla: las 6 tarjetas de módulo, igual que en Lecciones
+function renderPracticeList() {
+  const list = document.getElementById("practica-list");
+  list.innerHTML = "";
+
+  getModules().forEach(mod => {
+    const card = document.createElement("button");
+    card.className = `module-card module-${mod.color}`;
+    card.type = "button";
+    card.innerHTML = `
+      <span class="module-icon"><i data-lucide="${mod.icon}"></i></span>
+      <span class="module-body">
+        <span class="module-title-row">
+          <span class="module-badge">${mod.number}</span>
+          <strong>${mod.title}</strong>
+        </span>
+        <small class="module-meta">${mod.lessons.length} lecciones · ${mod.sublevel}</small>
+        <small class="module-desc">${mod.desc}</small>
+      </span>
+      <span class="module-chev">&rsaquo;</span>
+    `;
+    card.addEventListener("click", () => openPracticeModule(mod.number));
+    list.appendChild(card);
+  });
+
+  if (window.lucide) lucide.createIcons();
+}
+
+// Pantalla: lecciones de un módulo; al tocar una, va DIRECTO a sus ejercicios
+function openPracticeModule(moduleNumber) {
+  const mod = getModules().find(m => m.number === moduleNumber);
+  if (!mod) return;
+
+  document.getElementById("practica-modulo-titulo").textContent = mod.title;
+
+  const header = document.getElementById("practica-modulo-header");
+  header.className = `module-hero module-${mod.color}`;
+  header.style.backgroundImage = `url('/static/img/modules/${mod.image}')`;
+  header.innerHTML = `
+    <div class="module-hero-overlay">
+      <span class="module-icon"><i data-lucide="${mod.icon}"></i></span>
+      <div class="module-hero-text">
+        <small>Módulo ${mod.number}</small>
+        <strong>${mod.title}</strong>
+        <small>${mod.lessons.length} lecciones · ${mod.sublevel}</small>
+      </div>
+    </div>
+  `;
+
+  const wrap = document.getElementById("practica-modulo-lecciones");
+  wrap.innerHTML = "";
+  mod.lessons.forEach(lesson => {
+    const item = document.createElement("div");
+    item.className = "lesson-item available";
+    item.innerHTML = `
+      <div class="lesson-num">${lesson.number}</div>
+      <div class="lesson-text"><strong>${lesson.title}</strong><small>${lesson.subtitle || ""}</small></div>
+      <div class="lesson-status">&rsaquo;</div>
+    `;
+    item.addEventListener("click", () => startPracticeExercises(lesson, moduleNumber));
+    wrap.appendChild(item);
+  });
+
+  if (window.lucide) lucide.createIcons();
+  goTo("practica-modulo");
+}
+
+async function startPracticeExercises(lesson, moduleNumber) {
+  const res = await fetch(`/api/exercises/${lesson.id}`);
+  const exercises = await res.json();
+  if (exercises.length === 0) return; // esta lección no tiene ejercicios propios
+  exerciseOrigin = "practica";
+  practiceModuleNumber = moduleNumber;
+  startExercises(exercises);
+}
+
 // ---------------- Detalle de lección ----------------
 function openLesson(id) {
   currentLessonId = id;
@@ -321,7 +414,7 @@ document.getElementById("btn-exercise-siguiente").addEventListener("click", asyn
     state.stats.exercisesCompleted += currentExerciseList.length;
     state.stats.studyMinutes += 5;
     await saveState();
-    goTo("lecciones");
+    exitExercises();
   } else {
     renderExercise();
   }
@@ -330,7 +423,7 @@ document.getElementById("btn-exercise-siguiente").addEventListener("click", asyn
 document.getElementById("btn-exercise-saltar").addEventListener("click", () => {
   currentExerciseIndex++;
   if (currentExerciseIndex >= currentExerciseList.length) {
-    goTo("lecciones");
+    exitExercises();
   } else {
     renderExercise();
   }

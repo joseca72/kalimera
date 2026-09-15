@@ -50,7 +50,7 @@
         <strong>Vocabulario</strong>
         <small>Palabras y frases</small>
       </button>
-      <button class="tile" data-nav="lecciones">
+      <button class="tile" data-nav="practica">
         <span class="tile-icon tile-icon-yellow"><i data-lucide="target"></i></span>
         <strong>Ejercicios</strong>
         <small>Pon a prueba lo aprendido</small>
@@ -102,7 +102,7 @@
   <!-- ===================== EJERCICIO ===================== -->
   <section class="screen" id="screen-ejercicio">
     <header class="topbar">
-      <button class="icon-btn back-btn" data-nav="lecciones">&#8592;</button>
+      <button class="icon-btn back-btn" id="btn-ejercicio-back">&#8592;</button>
       <h2 id="ejercicio-titulo">Ejercicio 1 de 10</h2>
       <span class="topbar-spacer"></span>
     </header>
@@ -114,6 +114,29 @@
     </div>
     <button class="btn-primary sticky-btn" id="btn-exercise-siguiente">Siguiente</button>
     <button class="link-btn" id="btn-exercise-saltar">Saltar</button>
+  </section>
+
+
+  <!-- ===================== EJERCICIOS (modo práctica) ===================== -->
+  <section class="screen" id="screen-practica">
+    <header class="topbar">
+      <button class="icon-btn back-btn" data-nav="inicio">&#8592;</button>
+      <h2>Ejercicios</h2>
+      <span class="topbar-spacer"></span>
+    </header>
+    <p class="modulo-desc">Elige un módulo y practica directamente sus ejercicios, sin repasar la teoría antes.</p>
+    <div class="lesson-list" id="practica-list"></div>
+  </section>
+
+  <!-- ===================== EJERCICIOS: LECCIONES DE UN MÓDULO ===================== -->
+  <section class="screen" id="screen-practica-modulo">
+    <header class="topbar">
+      <button class="icon-btn back-btn" data-nav="practica"><i data-lucide="arrow-left"></i></button>
+      <h2 id="practica-modulo-titulo">Módulo</h2>
+      <span class="topbar-spacer"></span>
+    </header>
+    <div id="practica-modulo-header"></div>
+    <div class="lesson-list" id="practica-modulo-lecciones"></div>
   </section>
 
   <!-- ===================== VOCABULARIO ===================== -->
