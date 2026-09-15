@@ -642,6 +642,35 @@ function emptyMessage() {
   return empty;
 }
 
+function vocabRow(w) {
+  const row = document.createElement("div");
+  row.className = "vocab-item";
+  const isFav = state.favorites.includes(w.greek);
+  row.innerHTML = `
+    <div class="vocab-word">
+      <strong>${w.greek}</strong>
+      <span class="pron">(${w.pron})</span>
+      <span class="es">${w.es}</span>
+    </div>
+    <div class="vocab-actions">
+      <button class="fav-btn ${isFav ? "active" : ""}">&#9829;</button>
+    </div>
+  `;
+  row.querySelector(".fav-btn").addEventListener("click", async () => {
+    if (state.favorites.includes(w.greek)) {
+      state.favorites = state.favorites.filter(g => g !== w.greek);
+    } else {
+      state.favorites.push(w.greek);
+      if (!state.stats.wordsLearned || state.stats.wordsLearned < state.favorites.length) {
+        state.stats.wordsLearned = Math.max(state.stats.wordsLearned, state.favorites.length);
+      }
+    }
+    await saveState();
+    renderVocab();
+  });
+  return row;
+}
+
 // ---------------- Progreso ----------------
 function renderProgress() {
   const percent = Math.round((state.completedLessons.length / TOTAL_LESSONS) * 100);
