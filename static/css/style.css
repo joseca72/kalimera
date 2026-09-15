@@ -610,9 +610,32 @@ body{
   padding: 10px 0 max(10px, env(safe-area-inset-bottom));
 }
 .nav-item{
-  background:none; border:none; color: var(--text-faint);
-  display:flex; flex-direction:column; align-items:center; gap:3px;
-  font-family:inherit; font-size:.68rem; cursor:pointer;
+  background:none;
+  border:none;
+  outline:none;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  color: var(--text-faint);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:3px;
+  font-family:inherit;
+  font-size:.68rem;
+  cursor:pointer;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.nav-item:focus,
+.nav-item:focus-visible,
+.nav-item:active{
+  outline: none;
+  box-shadow: none;
+}
+
+.nav-item:active{
+  transform: scale(0.92);
+  opacity: 0.8;
 }
 .nav-item i{ width:22px; height:22px; stroke-width:2; }
 .nav-item.active{ color: var(--blue); }
