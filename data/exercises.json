@@ -146,7 +146,191 @@
       "correct": 0
     }
   ],
-  "sustantivos": [
+  "pronunciacion": [
+    {
+      "prompt": "¿Cómo suena el diptongo 'ου'?",
+      "phrase": "",
+      "options": [
+        "Como 'u'",
+        "Como 'o'",
+        "Como 'au'",
+        "Como 'ef'"
+      ],
+      "correct": 0
+    },
+    {
+      "prompt": "¿Por qué es importante el τόνος (tónos)?",
+      "phrase": "",
+      "options": [
+        "Es decorativo, no cambia nada",
+        "Marca la sílaba tónica y puede cambiar el significado",
+        "Solo se usa en mayúsculas",
+        "Indica el género de la palabra"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo suena 'μπ' al principio de una palabra?",
+      "phrase": "",
+      "options": [
+        "Como 'mp'",
+        "Como 'b'",
+        "Como 'p'",
+        "Como 'm'"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "'πότε' y 'ποτέ' se diferencian por...",
+      "phrase": "",
+      "options": [
+        "el número de letras",
+        "dónde está la tilde",
+        "el género",
+        "no se diferencian, son iguales"
+      ],
+      "correct": 1
+    }
+  ],
+  "presentarse": [
+    {
+      "prompt": "¿Cómo se pregunta '¿de dónde eres?'?",
+      "phrase": "",
+      "options": [
+        "Πώς σε λένε;",
+        "Από πού είσαι;",
+        "Πόσα χρόνων είσαι;",
+        "Τι κάνεις;"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo se dice 'Soy de España'?",
+      "phrase": "",
+      "options": [
+        "Είμαι από την Ισπανία",
+        "Με λένε Ισπανία",
+        "Πάω στην Ισπανία",
+        "Χάρηκα Ισπανία"
+      ],
+      "correct": 0
+    },
+    {
+      "prompt": "¿Cómo se dice 'Mucho gusto'?",
+      "phrase": "",
+      "options": [
+        "Χαίρω πολύ",
+        "Καληνύχτα",
+        "Τα λέμε",
+        "Παρακαλώ"
+      ],
+      "correct": 0
+    },
+    {
+      "prompt": "¿Cómo se responde a '¿Cuántos años tienes?'?",
+      "phrase": "",
+      "options": [
+        "Είμαι από την Ισπανία",
+        "Με λένε Κάρλος",
+        "Είμαι είκοσι πέντε χρονών",
+        "Χάρηκα πολύ"
+      ],
+      "correct": 2
+    }
+  ],
+  "preguntas_basicas": [
+    {
+      "prompt": "¿Cómo se dice '¿Por qué?'?",
+      "phrase": "",
+      "options": [
+        "Πώς;",
+        "Γιατί;",
+        "Πότε;",
+        "Ποιος;"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Qué significa 'Πού;'?",
+      "phrase": "",
+      "options": [
+        "¿Cuándo?",
+        "¿Cómo?",
+        "¿Dónde?",
+        "¿Quién?"
+      ],
+      "correct": 2
+    },
+    {
+      "prompt": "¿Cómo se dice '¿Cuál?'?",
+      "phrase": "",
+      "options": [
+        "Ποιο;",
+        "Πόσο;",
+        "Τι;",
+        "Πώς;"
+      ],
+      "correct": 0
+    },
+    {
+      "prompt": "¿Qué significa 'Ποιος;'?",
+      "phrase": "",
+      "options": [
+        "¿Qué?",
+        "¿Quién?",
+        "¿Cuándo?",
+        "¿Cuánto?"
+      ],
+      "correct": 1
+    }
+  ],
+  "numeros": [
+    {
+      "prompt": "¿Cómo se dice '20' en griego?",
+      "phrase": "",
+      "options": [
+        "δέκα",
+        "είκοσι",
+        "δώδεκα",
+        "εκατό"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo se pregunta '¿Cuánto cuesta?'?",
+      "phrase": "",
+      "options": [
+        "Πόσα χρόνων είσαι;",
+        "Πόσο κάνει;",
+        "Τι ώρα είναι;",
+        "Πού είναι;"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cuál es la forma femenina de 'uno'?",
+      "phrase": "",
+      "options": [
+        "ένας",
+        "μία",
+        "ένα",
+        "δύο"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo se dice '100' en griego?",
+      "phrase": "",
+      "options": [
+        "δέκα",
+        "χίλια",
+        "εκατό",
+        "είκοσι"
+      ],
+      "correct": 2
+    }
+  ],
+  "genero_articulos": [
     {
       "prompt": "¿Qué artículo usa un sustantivo femenino?",
       "phrase": "",
@@ -155,6 +339,17 @@
         "η",
         "το",
         "οι"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cuántos géneros tiene el griego?",
+      "phrase": "",
+      "options": [
+        "Dos",
+        "Tres",
+        "Cuatro",
+        "Uno"
       ],
       "correct": 1
     },
@@ -179,83 +374,96 @@
         "Plural"
       ],
       "correct": 0
-    },
+    }
+  ],
+  "singular_plural": [
     {
-      "prompt": "¿Qué artículo corresponde a un sustantivo neutro?",
+      "prompt": "¿Cuál es el artículo plural para masculino y femenino?",
       "phrase": "",
       "options": [
-        "ο",
-        "η",
+        "τα",
+        "οι",
         "το",
-        "οι"
+        "ο"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
-      "prompt": "'η γυναίκα' significa...",
+      "prompt": "El plural de 'το παιδί' es...",
       "phrase": "",
       "options": [
-        "el hombre",
-        "la mujer",
-        "el niño",
-        "la casa"
+        "οι παιδιά",
+        "τα παιδιά",
+        "το παιδιά",
+        "τα παιδί"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "El plural de 'η γυναίκα' es...",
+      "phrase": "",
+      "options": [
+        "οι γυναίκες",
+        "τα γυναίκες",
+        "η γυναίκες",
+        "οι γυναίκα"
+      ],
+      "correct": 0
+    },
+    {
+      "prompt": "¿Qué artículo plural usa el neutro?",
+      "phrase": "",
+      "options": [
+        "οι",
+        "τα",
+        "το",
+        "της"
       ],
       "correct": 1
     }
   ],
-  "adjetivos": [
+  "pronombres": [
     {
-      "prompt": "¿Cuál es la forma femenina de 'καλός' (bueno)?",
+      "prompt": "¿Cómo se dice 'mi casa' en griego?",
       "phrase": "",
       "options": [
-        "καλή",
-        "καλό",
-        "καλούς",
-        "καλές"
-      ],
-      "correct": 0
-    },
-    {
-      "prompt": "'μεγάλο' concuerda con un sustantivo...",
-      "phrase": "",
-      "options": [
-        "masculino",
-        "femenino",
-        "neutro",
-        "plural"
-      ],
-      "correct": 2
-    },
-    {
-      "prompt": "Traduce: 'pequeño' (masculino)",
-      "phrase": "",
-      "options": [
-        "μικρός",
-        "μικρή",
-        "μικρό",
-        "μικρά"
-      ],
-      "correct": 0
-    },
-    {
-      "prompt": "¿Cuál es la forma neutra de 'μεγάλος' (grande)?",
-      "phrase": "",
-      "options": [
-        "μεγάλη",
-        "μεγάλο",
-        "μεγάλες",
-        "μεγάλοι"
+        "το σπίτι σου",
+        "το σπίτι μου",
+        "το σπίτι του",
+        "το σπίτι μας"
       ],
       "correct": 1
     },
     {
-      "prompt": "Traduce: 'bueno' (femenino)",
+      "prompt": "¿Dónde va el posesivo en griego?",
       "phrase": "",
       "options": [
-        "καλός",
-        "καλή",
-        "καλό",
-        "καλές"
+        "Delante del sustantivo",
+        "Detrás del sustantivo",
+        "Al final de la frase",
+        "Da igual"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Qué pronombre corresponde a 'nosotros'?",
+      "phrase": "",
+      "options": [
+        "εσείς",
+        "εμείς",
+        "αυτοί",
+        "εσύ"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo se dice 'su casa (de ella)'?",
+      "phrase": "",
+      "options": [
+        "το σπίτι του",
+        "το σπίτι της",
+        "το σπίτι τους",
+        "το σπίτι μας"
       ],
       "correct": 1
     }
@@ -271,17 +479,6 @@
         "Εσείς μιλάτε ελληνικά."
       ],
       "correct": 1
-    },
-    {
-      "prompt": "Traduce la frase al griego:",
-      "phrase": "Vosotros habláis griego.",
-      "options": [
-        "Εγώ μιλάω ελληνικά.",
-        "Αυτοί μιλάνε ελληνικά.",
-        "Εσείς μιλάτε ελληνικά.",
-        "Εσύ μιλάς ελληνικά."
-      ],
-      "correct": 2
     },
     {
       "prompt": "¿Cómo se dice 'ella habla' en griego?",
@@ -317,175 +514,326 @@
       "correct": 0
     }
   ],
-  "pronombres": [
+  "verbo_eimai": [
     {
-      "prompt": "¿Cómo se dice 'mi casa' en griego?",
+      "prompt": "¿Cómo se dice 'yo soy/estoy'?",
       "phrase": "",
       "options": [
-        "το σπίτι σου",
-        "το σπίτι μου",
-        "το σπίτι του",
-        "το σπίτι μας"
+        "είσαι",
+        "είμαι",
+        "είναι",
+        "είμαστε"
       ],
       "correct": 1
     },
     {
-      "prompt": "'τον εαυτό του' significa...",
+      "prompt": "'είναι' significa...",
       "phrase": "",
       "options": [
-        "a mí mismo",
-        "a ti mismo",
-        "a él mismo",
-        "a nosotros mismos"
+        "yo soy",
+        "tú eres",
+        "él/ella es",
+        "nosotros somos"
       ],
       "correct": 2
     },
     {
-      "prompt": "¿Qué pronombre corresponde a 'nosotros'?",
+      "prompt": "¿Cómo se dice 'nosotros somos'?",
       "phrase": "",
       "options": [
-        "εσείς",
-        "εμείς",
-        "αυτοί",
-        "εσύ"
+        "είμαστε",
+        "είστε",
+        "είναι",
+        "είμαι"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
-      "prompt": "¿Cómo se dice 'nuestra casa'?",
+      "prompt": "En griego, 'ser' y 'estar'...",
       "phrase": "",
       "options": [
-        "το σπίτι σου",
-        "το σπίτι μας",
-        "το σπίτι τους",
-        "το σπίτι της"
-      ],
-      "correct": 1
-    },
-    {
-      "prompt": "¿Qué pronombre corresponde a 'vosotros'?",
-      "phrase": "",
-      "options": [
-        "εμείς",
-        "εσείς",
-        "αυτοί",
-        "εγώ"
+        "Son dos verbos distintos",
+        "Son el mismo verbo: είμαι",
+        "No existen",
+        "Solo existe 'ser'"
       ],
       "correct": 1
     }
   ],
-  "pasado_futuro": [
+  "verbo_exo": [
     {
-      "prompt": "¿Cómo se dice 'yo resolví' (pasado) del verbo λύνω?",
+      "prompt": "¿Cómo se dice 'yo tengo'?",
       "phrase": "",
       "options": [
-        "λύνω",
-        "έλυσα",
-        "θα λύσω",
-        "λύσαμε"
+        "έχεις",
+        "έχω",
+        "έχει",
+        "έχουμε"
       ],
       "correct": 1
     },
     {
-      "prompt": "¿Qué partícula se usa para formar el futuro en griego?",
+      "prompt": "'έχουμε' significa...",
       "phrase": "",
       "options": [
-        "να",
-        "θα",
-        "που",
-        "δεν"
+        "yo tengo",
+        "tú tienes",
+        "nosotros tenemos",
+        "ellos tienen"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
-      "prompt": "¿Cómo se dice 'nosotros resolveremos'?",
+      "prompt": "¿Cómo se dice 'ellos tienen'?",
       "phrase": "",
       "options": [
-        "θα λύσουμε",
-        "λύσαμε",
-        "λύνουμε",
-        "θα λύσω"
-      ],
-      "correct": 0
-    },
-    {
-      "prompt": "¿Cómo se dice 'ellos resolvieron' (pasado)?",
-      "phrase": "",
-      "options": [
-        "έλυσαν",
-        "λύσαμε",
-        "θα λύσουν",
-        "λύνουν"
+        "έχουν",
+        "έχετε",
+        "έχει",
+        "έχω"
       ],
       "correct": 0
     },
     {
-      "prompt": "¿Cómo se dice 'tú resolverás' (futuro)?",
+      "prompt": "¿Cómo se dice 'tú tienes'?",
       "phrase": "",
       "options": [
-        "έλυσες",
-        "θα λύσεις",
-        "λύνεις",
-        "λύσατε"
+        "έχω",
+        "έχεις",
+        "έχει",
+        "έχετε"
       ],
       "correct": 1
     }
   ],
-  "frases_utiles": [
+  "negacion": [
     {
-      "prompt": "¿Cómo se pide la cuenta en griego?",
+      "prompt": "¿Qué palabra se usa para negar en indicativo?",
       "phrase": "",
       "options": [
-        "Πόσο κάνει;",
-        "Τον λογαριασμό, παρακαλώ",
-        "Πού είναι η τουαλέτα;",
-        "Καλή όρεξη"
+        "μην",
+        "δεν",
+        "όχι",
+        "να"
       ],
       "correct": 1
     },
     {
-      "prompt": "¿Qué significa 'Δεν καταλαβαίνω'?",
+      "prompt": "¿Cómo se dice 'No hablo inglés'?",
       "phrase": "",
       "options": [
-        "No entiendo",
-        "No quiero",
-        "No puedo",
-        "No sé"
+        "Μην μιλάω αγγλικά",
+        "Δεν μιλάω αγγλικά",
+        "Όχι μιλάω αγγλικά",
+        "Να μιλάω αγγλικά"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Qué palabra se usa para negar una orden?",
+      "phrase": "",
+      "options": [
+        "δεν",
+        "μην",
+        "όχι",
+        "και"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Dónde se coloca 'δεν' en la frase?",
+      "phrase": "",
+      "options": [
+        "Antes del verbo",
+        "Después del verbo",
+        "Al final",
+        "Al principio de todo"
+      ],
+      "correct": 0
+    }
+  ],
+  "acusativo": [
+    {
+      "prompt": "¿Para qué se usa el acusativo?",
+      "phrase": "",
+      "options": [
+        "Para el sujeto",
+        "Para el objeto directo",
+        "Para la posesión",
+        "Para el plural"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "El acusativo de 'ο άντρας' es...",
+      "phrase": "",
+      "options": [
+        "του άντρα",
+        "τον άντρα",
+        "ο άντρας",
+        "οι άντρες"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo se dice 'Veo al hombre'?",
+      "phrase": "",
+      "options": [
+        "Βλέπω ο άντρας",
+        "Βλέπω τον άντρα",
+        "Βλέπω του άντρα",
+        "Βλέπω άντρας"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "En acusativo, el neutro 'το παιδί'...",
+      "phrase": "",
+      "options": [
+        "cambia a 'τον παιδί'",
+        "no cambia",
+        "cambia a 'του παιδιού'",
+        "cambia a 'τα παιδιά'"
+      ],
+      "correct": 1
+    }
+  ],
+  "genitivo": [
+    {
+      "prompt": "¿Para qué se usa el genitivo?",
+      "phrase": "",
+      "options": [
+        "Para el objeto directo",
+        "Para indicar posesión",
+        "Para el sujeto",
+        "Para negar"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "El genitivo de 'η γυναίκα' es...",
+      "phrase": "",
+      "options": [
+        "τη γυναίκα",
+        "της γυναίκας",
+        "οι γυναίκες",
+        "η γυναίκα"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "El artículo genitivo masculino es...",
+      "phrase": "",
+      "options": [
+        "τον",
+        "του",
+        "ο",
+        "της"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "'το σπίτι του Γιώργου' significa...",
+      "phrase": "",
+      "options": [
+        "la casa para Yorgos",
+        "la casa de Yorgos",
+        "Yorgos está en casa",
+        "la casa con Yorgos"
+      ],
+      "correct": 1
+    }
+  ],
+  "adjetivos": [
+    {
+      "prompt": "¿Cuál es la forma femenina de 'καλός'?",
+      "phrase": "",
+      "options": [
+        "καλή",
+        "καλό",
+        "καλούς",
+        "καλές"
       ],
       "correct": 0
     },
     {
-      "prompt": "¿Cómo se dice '¡Ayuda!'?",
+      "prompt": "'μεγάλο' concuerda con un sustantivo...",
       "phrase": "",
       "options": [
-        "Βοήθεια!",
-        "Παρακαλώ!",
-        "Συγγνώμη!",
-        "Ευχαριστώ!"
+        "masculino",
+        "femenino",
+        "neutro",
+        "plural"
+      ],
+      "correct": 2
+    },
+    {
+      "prompt": "Traduce: 'pequeño' (masculino)",
+      "phrase": "",
+      "options": [
+        "μικρός",
+        "μικρή",
+        "μικρό",
+        "μικρά"
       ],
       "correct": 0
     },
     {
-      "prompt": "¿Cómo se pregunta si tienen wifi?",
+      "prompt": "¿Cuál es el patrón más común de los adjetivos?",
       "phrase": "",
       "options": [
-        "Έχετε wifi;",
-        "Πόσο κάνει;",
-        "Πού είναι;",
-        "Τι ώρα είναι;"
+        "-ος/-η/-ο",
+        "-ας/-ης/-ο",
+        "-ος/-ος/-ος",
+        "-η/-η/-η"
       ],
       "correct": 0
+    }
+  ],
+  "posesivos": [
+    {
+      "prompt": "¿Cómo se pregunta '¿De quién es esto?'?",
+      "phrase": "",
+      "options": [
+        "Τι είναι αυτό;",
+        "Ποιανού είναι αυτό;",
+        "Πού είναι αυτό;",
+        "Πόσο κάνει αυτό;"
+      ],
+      "correct": 1
     },
     {
-      "prompt": "¿Qué significa 'Μιλάτε αγγλικά;'?",
+      "prompt": "¿Cómo se dice 'Es mío'?",
       "phrase": "",
       "options": [
-        "¿Habla inglés?",
-        "¿Dónde está?",
-        "¿Cuánto cuesta?",
-        "¿Puede ayudarme?"
+        "Είναι δικό σου",
+        "Είναι δικό μου",
+        "Είναι δικό του",
+        "Είναι δικά μας"
       ],
-      "correct": 0
+      "correct": 1
+    },
+    {
+      "prompt": "'Είναι δικά μας' significa...",
+      "phrase": "",
+      "options": [
+        "Es mío",
+        "Son nuestros",
+        "Es tuyo",
+        "Son suyos"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo se dice 'Este es mi libro'?",
+      "phrase": "",
+      "options": [
+        "Αυτό είναι μου το βιβλίο",
+        "Αυτό είναι το βιβλίο μου",
+        "Το μου βιβλίο είναι αυτό",
+        "Αυτό το μου βιβλίο"
+      ],
+      "correct": 1
     }
   ],
   "preposiciones": [
@@ -523,15 +871,797 @@
       "correct": 1
     },
     {
-      "prompt": "¿Qué significa 'πάνω'?",
+      "prompt": "σε + το se combina en...",
       "phrase": "",
       "options": [
-        "debajo",
-        "encima",
-        "cerca",
-        "dentro"
+        "στο",
+        "στη",
+        "σου",
+        "τον"
+      ],
+      "correct": 0
+    }
+  ],
+  "hora_fechas": [
+    {
+      "prompt": "¿Cómo se pregunta '¿qué hora es?'?",
+      "phrase": "",
+      "options": [
+        "Πόσο κάνει;",
+        "Τι ώρα είναι;",
+        "Πότε είναι;",
+        "Πού είναι;"
       ],
       "correct": 1
+    },
+    {
+      "prompt": "¿Qué significa 'και μισή'?",
+      "phrase": "",
+      "options": [
+        "y cuarto",
+        "y media",
+        "menos cuarto",
+        "en punto"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "'Δευτέρα' es...",
+      "phrase": "",
+      "options": [
+        "Domingo",
+        "Lunes",
+        "Martes",
+        "Sábado"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo se dice 'viernes'?",
+      "phrase": "",
+      "options": [
+        "Πέμπτη",
+        "Παρασκευή",
+        "Τετάρτη",
+        "Σάββατο"
+      ],
+      "correct": 1
+    }
+  ],
+  "compras_dinero": [
+    {
+      "prompt": "¿Cómo se pregunta '¿Cuánto cuesta esto?'?",
+      "phrase": "",
+      "options": [
+        "Τι είναι αυτό;",
+        "Πόσο κάνει αυτό;",
+        "Πού είναι αυτό;",
+        "Ποιανού είναι;"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo se dice 'Me lo llevo'?",
+      "phrase": "",
+      "options": [
+        "Θα το πάρω",
+        "Είναι ακριβό",
+        "Δέχεστε κάρτα;",
+        "Μόνο μετρητά"
+      ],
+      "correct": 0
+    },
+    {
+      "prompt": "'Δέχεστε κάρτα;' significa...",
+      "phrase": "",
+      "options": [
+        "¿Tiene cambio?",
+        "¿Aceptan tarjeta?",
+        "¿Cuánto cuesta?",
+        "¿Puedo cambiarlo?"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo se dice 'Es muy caro'?",
+      "phrase": "",
+      "options": [
+        "Είναι πολύ φτηνό",
+        "Είναι πολύ ακριβό",
+        "Είναι πολύ καλό",
+        "Είναι πολύ μεγάλο"
+      ],
+      "correct": 1
+    }
+  ],
+  "restaurante_cafeteria": [
+    {
+      "prompt": "¿Cómo se pide la cuenta?",
+      "phrase": "",
+      "options": [
+        "Τον κατάλογο, παρακαλώ",
+        "Τον λογαριασμό, παρακαλώ",
+        "Καλή όρεξη",
+        "Τι μας προτείνετε;"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo se pide la carta?",
+      "phrase": "",
+      "options": [
+        "Τον κατάλογο, παρακαλώ",
+        "Τον λογαριασμό, παρακαλώ",
+        "Ένα τραπέζι",
+        "Θα ήθελα"
+      ],
+      "correct": 0
+    },
+    {
+      "prompt": "'Είμαι χορτοφάγος' significa...",
+      "phrase": "",
+      "options": [
+        "Tengo hambre",
+        "Soy vegetariano/a",
+        "Estoy lleno",
+        "Soy alérgico"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Qué se dice al brindar?",
+      "phrase": "",
+      "options": [
+        "Καλή όρεξη",
+        "Στην υγειά μας!",
+        "Ευχαριστώ",
+        "Ήταν νόστιμο"
+      ],
+      "correct": 1
+    }
+  ],
+  "casa": [
+    {
+      "prompt": "¿Cómo se dice 'la cocina'?",
+      "phrase": "",
+      "options": [
+        "το μπάνιο",
+        "η κουζίνα",
+        "το σαλόνι",
+        "το δωμάτιο"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "'το κρεβάτι' significa...",
+      "phrase": "",
+      "options": [
+        "la mesa",
+        "la silla",
+        "la cama",
+        "la puerta"
+      ],
+      "correct": 2
+    },
+    {
+      "prompt": "¿Cómo se dice 'la ventana'?",
+      "phrase": "",
+      "options": [
+        "η πόρτα",
+        "το παράθυρο",
+        "ο τοίχος",
+        "ο κήπος"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Qué artículo lleva 'σπίτι'?",
+      "phrase": "",
+      "options": [
+        "ο",
+        "η",
+        "το",
+        "οι"
+      ],
+      "correct": 2
+    }
+  ],
+  "familia": [
+    {
+      "prompt": "¿Cómo se dice 'mi madre'?",
+      "phrase": "",
+      "options": [
+        "η μητέρα μου",
+        "μου η μητέρα",
+        "η μου μητέρα",
+        "μητέρα μου η"
+      ],
+      "correct": 0
+    },
+    {
+      "prompt": "'ο αδερφός' significa...",
+      "phrase": "",
+      "options": [
+        "el padre",
+        "el hermano",
+        "el hijo",
+        "el abuelo"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo se dice 'la abuela'?",
+      "phrase": "",
+      "options": [
+        "η μητέρα",
+        "η γιαγιά",
+        "η κόρη",
+        "η αδερφή"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "'Έχεις αδέρφια;' significa...",
+      "phrase": "",
+      "options": [
+        "¿Tienes hijos?",
+        "¿Tienes hermanos?",
+        "¿Estás casado?",
+        "¿Tienes familia?"
+      ],
+      "correct": 1
+    }
+  ],
+  "ciudad": [
+    {
+      "prompt": "¿Cómo se dice 'la farmacia'?",
+      "phrase": "",
+      "options": [
+        "το νοσοκομείο",
+        "το φαρμακείο",
+        "το μουσείο",
+        "η τράπεζα"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "'η πλατεία' significa...",
+      "phrase": "",
+      "options": [
+        "la calle",
+        "la plaza",
+        "la playa",
+        "el parque"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo se dice 'el hotel'?",
+      "phrase": "",
+      "options": [
+        "το ξενοδοχείο",
+        "το νοσοκομείο",
+        "η εκκλησία",
+        "η αγορά"
+      ],
+      "correct": 0
+    },
+    {
+      "prompt": "La terminación -είο suele indicar...",
+      "phrase": "",
+      "options": [
+        "una persona",
+        "un lugar",
+        "un verbo",
+        "un adjetivo"
+      ],
+      "correct": 1
+    }
+  ],
+  "direcciones": [
+    {
+      "prompt": "¿Cómo se dice 'todo recto'?",
+      "phrase": "",
+      "options": [
+        "Δεξιά",
+        "Αριστερά",
+        "Ευθεία",
+        "Πίσω"
+      ],
+      "correct": 2
+    },
+    {
+      "prompt": "'Αριστερά' significa...",
+      "phrase": "",
+      "options": [
+        "a la derecha",
+        "a la izquierda",
+        "recto",
+        "detrás"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo se dice 'Me he perdido'?",
+      "phrase": "",
+      "options": [
+        "Χάθηκα",
+        "Είναι μακριά",
+        "Πού είναι;",
+        "Πώς πάω;"
+      ],
+      "correct": 0
+    },
+    {
+      "prompt": "¿Cómo se pregunta '¿Está lejos?'?",
+      "phrase": "",
+      "options": [
+        "Πού είναι;",
+        "Είναι μακριά;",
+        "Πώς πάω;",
+        "Τι ώρα είναι;"
+      ],
+      "correct": 1
+    }
+  ],
+  "transporte": [
+    {
+      "prompt": "¿Cómo se dice 'De ida y vuelta'?",
+      "phrase": "",
+      "options": [
+        "Ένα εισιτήριο",
+        "Με επιστροφή",
+        "Πού είναι η στάση;",
+        "Στο αεροδρόμιο"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "'το πλοίο' significa...",
+      "phrase": "",
+      "options": [
+        "el autobús",
+        "el tren",
+        "el barco",
+        "el avión"
+      ],
+      "correct": 2
+    },
+    {
+      "prompt": "¿Cómo se dice 'el autobús'?",
+      "phrase": "",
+      "options": [
+        "το λεωφορείο",
+        "το μετρό",
+        "το ταξί",
+        "το τρένο"
+      ],
+      "correct": 0
+    },
+    {
+      "prompt": "¿Cómo se pregunta dónde está la parada?",
+      "phrase": "",
+      "options": [
+        "Τι ώρα φεύγει;",
+        "Πού είναι η στάση;",
+        "Πόσο κάνει;",
+        "Με επιστροφή"
+      ],
+      "correct": 1
+    }
+  ],
+  "viajes": [
+    {
+      "prompt": "¿Cómo se dice 'Tengo una reserva'?",
+      "phrase": "",
+      "options": [
+        "Έχετε δωμάτια;",
+        "Έχω κάνει κράτηση",
+        "Για δύο νύχτες",
+        "Έχετε wifi;"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "'Συμπεριλαμβάνεται το πρωινό;' pregunta por...",
+      "phrase": "",
+      "options": [
+        "el precio",
+        "el desayuno",
+        "el wifi",
+        "la hora de salida"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo se dice 'Buen viaje'?",
+      "phrase": "",
+      "options": [
+        "Καλή τύχη",
+        "Καλό ταξίδι",
+        "Καλή όρεξη",
+        "Καληνύχτα"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo se pregunta '¿Puedo hacer una foto?'?",
+      "phrase": "",
+      "options": [
+        "Μπορώ να βγάλω φωτογραφία;",
+        "Πόσο κοστίζει;",
+        "Τι αξίζει να δω;",
+        "Έχετε δωμάτια;"
+      ],
+      "correct": 0
+    }
+  ],
+  "na_verbo": [
+    {
+      "prompt": "¿Cómo se dice 'Quiero ir'?",
+      "phrase": "",
+      "options": [
+        "Θέλω πάω",
+        "Θέλω να πάω",
+        "Θέλω πηγαίνω",
+        "Να θέλω πάω"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Por qué se usa 'να' entre dos verbos?",
+      "phrase": "",
+      "options": [
+        "Por educación",
+        "Porque el griego no tiene infinitivo",
+        "Para negar",
+        "Para el futuro"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "El segundo verbo tras 'να' va...",
+      "phrase": "",
+      "options": [
+        "en infinitivo",
+        "conjugado en la misma persona",
+        "siempre en 3ª persona",
+        "sin conjugar"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo se dice 'Tengo que irme'?",
+      "phrase": "",
+      "options": [
+        "Πρέπει φύγω",
+        "Πρέπει να φύγω",
+        "Θέλω φύγω",
+        "Μπορώ φύγω"
+      ],
+      "correct": 1
+    }
+  ],
+  "aoristo": [
+    {
+      "prompt": "¿Para qué se usa el aoristo?",
+      "phrase": "",
+      "options": [
+        "Acciones habituales del pasado",
+        "Acciones puntuales y terminadas",
+        "Acciones futuras",
+        "Órdenes"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "El aoristo de 'μιλάω' en 1ª persona es...",
+      "phrase": "",
+      "options": [
+        "μιλούσα",
+        "μίλησα",
+        "θα μιλήσω",
+        "μιλάω"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo se dice 'hablaron'?",
+      "phrase": "",
+      "options": [
+        "μίλησαν",
+        "μιλούσαν",
+        "μιλάνε",
+        "θα μιλήσουν"
+      ],
+      "correct": 0
+    },
+    {
+      "prompt": "El aumento 'έ-' aparece...",
+      "phrase": "",
+      "options": [
+        "en todas las personas",
+        "solo en singular",
+        "solo en plural",
+        "nunca"
+      ],
+      "correct": 1
+    }
+  ],
+  "imperfecto": [
+    {
+      "prompt": "¿Para qué se usa el imperfecto?",
+      "phrase": "",
+      "options": [
+        "Acciones puntuales",
+        "Acciones repetidas o duraderas",
+        "Acciones futuras",
+        "Órdenes"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "El imperfecto de 'μιλάω' en 1ª persona es...",
+      "phrase": "",
+      "options": [
+        "μίλησα",
+        "μιλούσα",
+        "μιλάω",
+        "θα μιλήσω"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "'μιλούσαμε' significa...",
+      "phrase": "",
+      "options": [
+        "hablamos (una vez)",
+        "hablábamos",
+        "hablaremos",
+        "hablad"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "El imperfecto se forma sobre la raíz del...",
+      "phrase": "",
+      "options": [
+        "presente",
+        "aoristo",
+        "futuro",
+        "imperativo"
+      ],
+      "correct": 0
+    }
+  ],
+  "aoristo_vs_imperfecto": [
+    {
+      "prompt": "'Ayer comí pescado' usa...",
+      "phrase": "",
+      "options": [
+        "aoristo",
+        "imperfecto",
+        "presente",
+        "futuro"
+      ],
+      "correct": 0
+    },
+    {
+      "prompt": "'De pequeño comía pescado todos los viernes' usa...",
+      "phrase": "",
+      "options": [
+        "aoristo",
+        "imperfecto",
+        "presente",
+        "futuro"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "'Διάβασα το βιβλίο' significa...",
+      "phrase": "",
+      "options": [
+        "Leía el libro",
+        "Leí el libro (lo terminé)",
+        "Leo el libro",
+        "Leeré el libro"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "'Πήγαινα στην Αθήνα' sugiere...",
+      "phrase": "",
+      "options": [
+        "un solo viaje",
+        "varios viajes / costumbre",
+        "un viaje futuro",
+        "una orden"
+      ],
+      "correct": 1
+    }
+  ],
+  "futuro": [
+    {
+      "prompt": "¿Qué partícula forma el futuro?",
+      "phrase": "",
+      "options": [
+        "να",
+        "θα",
+        "δεν",
+        "και"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo se dice 'hablaré'?",
+      "phrase": "",
+      "options": [
+        "μίλησα",
+        "θα μιλήσω",
+        "μιλούσα",
+        "μιλάω"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo se dice 'nosotros hablaremos'?",
+      "phrase": "",
+      "options": [
+        "θα μιλήσουμε",
+        "μιλήσαμε",
+        "μιλάμε",
+        "θα μιλήσω"
+      ],
+      "correct": 0
+    },
+    {
+      "prompt": "'θα' + presente expresa un futuro...",
+      "phrase": "",
+      "options": [
+        "puntual",
+        "continuo o repetido",
+        "pasado",
+        "imposible"
+      ],
+      "correct": 1
+    }
+  ],
+  "imperativo": [
+    {
+      "prompt": "¿Cómo se dice '¡Ven!' (a un amigo)?",
+      "phrase": "",
+      "options": [
+        "Ελάτε!",
+        "Έλα!",
+        "Έρχομαι!",
+        "Ήρθα!"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo se dice '¡Abrid!' (a varias personas)?",
+      "phrase": "",
+      "options": [
+        "Άνοιξε!",
+        "Ανοίξτε!",
+        "Ανοίγω!",
+        "Κλείστε!"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo se niega una orden?",
+      "phrase": "",
+      "options": [
+        "con δεν",
+        "con μην",
+        "con όχι",
+        "con να"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "La forma formal del imperativo suele terminar en...",
+      "phrase": "",
+      "options": [
+        "-α",
+        "-τε",
+        "-ω",
+        "-ει"
+      ],
+      "correct": 1
+    }
+  ],
+  "verbos_irregulares": [
+    {
+      "prompt": "El aoristo de 'πάω' (ir) es...",
+      "phrase": "",
+      "options": [
+        "πήγα",
+        "πήγαινα",
+        "θα πάω",
+        "πάμε"
+      ],
+      "correct": 0
+    },
+    {
+      "prompt": "El aoristo de 'τρώω' (comer) es...",
+      "phrase": "",
+      "options": [
+        "έτρωγα",
+        "έφαγα",
+        "τρώω",
+        "θα φάω"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "'είδα' es el pasado de...",
+      "phrase": "",
+      "options": [
+        "λέω",
+        "βλέπω",
+        "πίνω",
+        "δίνω"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "El aoristo de 'λέω' (decir) es...",
+      "phrase": "",
+      "options": [
+        "είπα",
+        "έλεγα",
+        "θα πω",
+        "λέμε"
+      ],
+      "correct": 0
+    }
+  ],
+  "conectores": [
+    {
+      "prompt": "¿Qué significa 'αλλά'?",
+      "phrase": "",
+      "options": [
+        "y",
+        "pero",
+        "o",
+        "porque"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cómo se dice 'porque'?",
+      "phrase": "",
+      "options": [
+        "όταν",
+        "γιατί",
+        "αν",
+        "όμως"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "'όταν' significa...",
+      "phrase": "",
+      "options": [
+        "si",
+        "cuando",
+        "pero",
+        "también"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Qué significa 'λοιπόν'?",
+      "phrase": "",
+      "options": [
+        "entonces / pues",
+        "es decir",
+        "sin embargo",
+        "antes de"
+      ],
+      "correct": 0
     }
   ],
   "comparativos": [
@@ -580,85 +1710,234 @@
       "correct": 1
     }
   ],
-  "imperativo": [
+  "conversacion_cotidiana": [
     {
-      "prompt": "¿Cómo se dice '¡Ven!' (informal, a un amigo)?",
+      "prompt": "¿Cómo pides que repitan algo?",
       "phrase": "",
       "options": [
-        "Ελάτε!",
-        "Έλα!",
-        "Έρχομαι!",
-        "Ήρθα!"
+        "Μπορείς να το επαναλάβεις;",
+        "Τι σημαίνει αυτό;",
+        "Πιο αργά, παρακαλώ",
+        "Δεν ξέρω"
+      ],
+      "correct": 0
+    },
+    {
+      "prompt": "'Τι σημαίνει αυτό;' significa...",
+      "phrase": "",
+      "options": [
+        "¿Puedes repetir?",
+        "¿Qué significa esto?",
+        "¿Cómo se dice?",
+        "No entiendo"
       ],
       "correct": 1
     },
     {
-      "prompt": "¿Cómo se dice '¡Abrid!' (a varias personas)?",
+      "prompt": "¿Cómo se dice 'Más despacio, por favor'?",
       "phrase": "",
       "options": [
-        "Άνοιξε!",
-        "Ανοίξτε!",
-        "Ανοίγω!",
-        "Κλείστε!"
+        "Σιγά σιγά",
+        "Πιο αργά, παρακαλώ",
+        "Δεν κατάλαβα",
+        "Ακριβώς"
       ],
       "correct": 1
     },
     {
-      "prompt": "¿Cómo se dice '¡Espera!' (a un amigo)?",
+      "prompt": "¿Qué significa 'Φυσικά'?",
       "phrase": "",
       "options": [
-        "Περιμένετε!",
-        "Περίμενε!",
-        "Περιμένω!",
-        "Περιμένεις!"
+        "No sé",
+        "Por supuesto",
+        "Exacto",
+        "Perdón"
       ],
       "correct": 1
     }
   ],
-  "numeros_cantidades": [
+  "expresiones_frecuentes": [
     {
-      "prompt": "¿Cómo se dice 'uno' cuando el sustantivo es femenino?",
+      "prompt": "¿Qué significa 'Εντάξει'?",
       "phrase": "",
       "options": [
-        "ένας",
-        "μία",
-        "ένα",
-        "δύο"
-      ],
-      "correct": 1
-    },
-    {
-      "prompt": "¿Cómo se pregunta '¿qué hora es?'?",
-      "phrase": "",
-      "options": [
-        "Πόσο κάνει;",
-        "Τι ώρα είναι;",
-        "Πόσα χρόνων είσαι;",
-        "Πού είναι;"
-      ],
-      "correct": 1
-    },
-    {
-      "prompt": "¿Qué significa 'δωδεκάδα'?",
-      "phrase": "",
-      "options": [
-        "par",
-        "docena",
-        "algunos",
-        "todos"
-      ],
-      "correct": 1
-    },
-    {
-      "prompt": "¿Cómo se dice 'cada' en griego?",
-      "phrase": "",
-      "options": [
-        "κάθε",
-        "όλα",
-        "λίγα",
-        "μερικά"
+        "Vale / de acuerdo",
+        "Vamos",
+        "Perdón",
+        "Gracias"
       ],
       "correct": 0
+    },
+    {
+      "prompt": "'Σιγά σιγά' significa...",
+      "phrase": "",
+      "options": [
+        "Rápido",
+        "Poco a poco / con calma",
+        "Otra vez",
+        "Nunca"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Qué se dice al contestar el teléfono en Grecia?",
+      "phrase": "",
+      "options": [
+        "Γεια!",
+        "Έλα!",
+        "Πάμε!",
+        "Ορίστε"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "'Δεν πειράζει' significa...",
+      "phrase": "",
+      "options": [
+        "No pasa nada",
+        "No sé",
+        "No quiero",
+        "No puedo"
+      ],
+      "correct": 0
+    }
+  ],
+  "griego_coloquial": [
+    {
+      "prompt": "¿Qué significa 'Τι γίνεται;'?",
+      "phrase": "",
+      "options": [
+        "¿Qué pasa? / ¿Qué tal?",
+        "¿Dónde estás?",
+        "¿Quién es?",
+        "¿Cuánto cuesta?"
+      ],
+      "correct": 0
+    },
+    {
+      "prompt": "'Μια χαρά' significa...",
+      "phrase": "",
+      "options": [
+        "Qué pena",
+        "Estupendo / genial",
+        "Poco a poco",
+        "En serio"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "'Ρε' es...",
+      "phrase": "",
+      "options": [
+        "un saludo formal",
+        "una muletilla tipo 'tío/oye'",
+        "una despedida",
+        "un número"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Qué significa 'Κρίμα'?",
+      "phrase": "",
+      "options": [
+        "Qué bien",
+        "Qué pena",
+        "Qué raro",
+        "Qué caro"
+      ],
+      "correct": 1
+    }
+  ],
+  "modismos": [
+    {
+      "prompt": "'Κάνει την πάπια' significa...",
+      "phrase": "",
+      "options": [
+        "Se hace el tonto",
+        "Está nervioso",
+        "Se lió parda",
+        "Es muy listo"
+      ],
+      "correct": 0
+    },
+    {
+      "prompt": "'Έχω νεύρα' significa...",
+      "phrase": "",
+      "options": [
+        "Tengo miedo",
+        "Estoy de mal humor",
+        "Tengo prisa",
+        "Estoy cansado"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "'Μου κόβει' se dice de alguien que...",
+      "phrase": "",
+      "options": [
+        "es listo/espabilado",
+        "está enfadado",
+        "está triste",
+        "tiene prisa"
+      ],
+      "correct": 0
+    },
+    {
+      "prompt": "'Σιγά τα λάχανα' se usa para...",
+      "phrase": "",
+      "options": [
+        "pedir calma",
+        "expresar ironía ('¡vaya cosa!')",
+        "dar las gracias",
+        "despedirse"
+      ],
+      "correct": 1
+    }
+  ],
+  "errores_tipicos": [
+    {
+      "prompt": "¿Cuál es correcto?",
+      "phrase": "",
+      "options": [
+        "Θέλω τρώω",
+        "Θέλω να φάω",
+        "Θέλω τρώγω",
+        "Να θέλω τρώω"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cuál es correcto?",
+      "phrase": "",
+      "options": [
+        "το μου σπίτι",
+        "το σπίτι μου",
+        "μου το σπίτι",
+        "σπίτι το μου"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "La letra β se pronuncia...",
+      "phrase": "",
+      "options": [
+        "como 'b'",
+        "como 'v'",
+        "como 'p'",
+        "como 'f'"
+      ],
+      "correct": 1
+    },
+    {
+      "prompt": "¿Cuál es correcto?",
+      "phrase": "",
+      "options": [
+        "Βλέπω ο άντρας",
+        "Βλέπω τον άντρα",
+        "Βλέπω του άντρα",
+        "Βλέπω άντρας"
+      ],
+      "correct": 1
     }
   ]
 }

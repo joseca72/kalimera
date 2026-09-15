@@ -1,6 +1,6 @@
 :root{
-  --bg: #040F20;
-  --bg-elev:#0D2142;
+  --bg: #0b1220;
+  --bg-elev: #131c30;
   --bg-elev-2: #1a2540;
   --border: #232f4d;
   --blue: #2f7bff;
@@ -119,7 +119,7 @@ body{
   content:'';
   position:absolute;
   inset:0;
-  background: linear-gradient(160deg, rgba(22, 36, 63, 0.25) 0%, rgba(23, 38, 68, 0.92) 80%);
+  background: linear-gradient(160deg, rgba(11,18,32,.25) 0%, rgba(11,18,32,.92) 80%);
   z-index:0;
 }
 /* Todo el contenido del hero por encima del degradado */
@@ -210,6 +210,87 @@ body{
   font-style:italic;
   font-size:.95rem;
   line-height:1.45;
+}
+
+
+/* ---------- Lecciones: niveles y módulos ---------- */
+.level-header{
+  font-size:.78rem;
+  color: var(--text-dim);
+  text-transform:uppercase;
+  letter-spacing:.06em;
+  font-weight:800;
+  margin: 18px 0 4px;
+}
+.level-header:first-child{ margin-top:4px; }
+
+.module-card{
+  background: var(--bg-elev);
+  border:1px solid var(--border);
+  border-radius: var(--radius);
+  overflow:hidden;
+}
+.module-head{
+  display:flex; align-items:center; gap:14px;
+  width:100%;
+  background:none;
+  border:none;
+  padding:16px;
+  cursor:pointer;
+  color: var(--text);
+  font-family:inherit;
+  text-align:left;
+}
+.module-num{
+  width:34px; height:34px; border-radius:10px;
+  background: var(--blue-dim);
+  color:#fff;
+  display:flex; align-items:center; justify-content:center;
+  font-weight:800; flex-shrink:0; font-size:.9rem;
+}
+.module-text{ display:flex; flex-direction:column; gap:2px; flex:1; }
+.module-text strong{ font-size:1rem; }
+.module-text small{ color: var(--text-dim); font-size:.78rem; }
+.module-chev{
+  font-size:1.5rem; color: var(--text-faint);
+  transition: transform .2s ease;
+}
+.module-card.open .module-chev{ transform: rotate(90deg); }
+
+.module-progress{
+  height:4px;
+  background: var(--bg-elev-2);
+  margin: 0 16px;
+  border-radius:99px;
+  overflow:hidden;
+}
+.module-progress-fill{
+  height:100%;
+  background: linear-gradient(90deg, var(--blue), #5ea0ff);
+  border-radius:99px;
+  transition: width .3s ease;
+}
+
+.module-lessons{
+  display:none;
+  flex-direction:column;
+  gap:8px;
+  padding: 14px 16px 16px;
+}
+.module-card.open .module-lessons{ display:flex; }
+
+.module-lessons .lesson-item{
+  background: var(--bg-elev-2);
+  border-color: transparent;
+  padding:12px 14px;
+}
+.module-lessons .lesson-item.current{
+  border-color: var(--blue);
+  background: var(--blue-dim);
+}
+.module-lessons .lesson-num{
+  width:30px; height:30px; font-size:.82rem;
+  background: var(--bg);
 }
 
 /* ---------- Lecciones ---------- */
@@ -475,32 +556,9 @@ body{
   padding: 10px 0 max(10px, env(safe-area-inset-bottom));
 }
 .nav-item{
-  background:none;
-  border:none;
-  outline:none;
-  -webkit-tap-highlight-color: transparent;
-  user-select: none;
-  color: var(--text-faint);
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  gap:3px;
-  font-family:inherit;
-  font-size:.68rem;
-  cursor:pointer;
-  transition: transform 0.15s ease, opacity 0.15s ease;
-}
-
-.nav-item:focus,
-.nav-item:focus-visible,
-.nav-item:active{
-  outline: none;
-  box-shadow: none;
-}
-
-.nav-item:active{
-  transform: scale(0.92);
-  opacity: 0.8;
+  background:none; border:none; color: var(--text-faint);
+  display:flex; flex-direction:column; align-items:center; gap:3px;
+  font-family:inherit; font-size:.68rem; cursor:pointer;
 }
 .nav-item i{ width:22px; height:22px; stroke-width:2; }
 .nav-item.active{ color: var(--blue); }
