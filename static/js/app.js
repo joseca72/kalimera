@@ -2,7 +2,7 @@
 // Kalimera - lógica de la app
 // ============================================================
 
-const TOTAL_LESSONS = 8;
+let TOTAL_LESSONS = 41; // se recalcula al cargar lessons.json
 
 let LESSONS = [];
 let VOCAB = [];
@@ -36,6 +36,7 @@ function goTo(screenName) {
   if (navBtn) navBtn.classList.add("active");
 
   if (screenName === "progreso") renderProgress();
+  if (screenName === "lecciones") renderLessonList();
   if (screenName === "vocabulario") renderVocab();
   if (screenName === "perfil") renderPerfil();
   if (screenName === "ajustes") renderAjustes();
@@ -54,6 +55,7 @@ async function loadData() {
   ]);
   LESSONS = (await lessonsRes.json()).lessons;
   VOCAB = (await vocabRes.json()).words;
+  TOTAL_LESSONS = LESSONS.length;
   renderHome();
   renderLessonList();
 }
@@ -89,10 +91,94 @@ function lessonStatus(lesson) {
   return "available";
 }
 
+function getModules() {
+  const modules = [];
+  const byNumber = {};
+  LESSONS.forEach(lesson => {
+    let mod = byNumber[lesson.module_number];
+    if (!mod) {
+      mod = {
+        number: lesson.module_number,
+        title: lesson.module_title,
+        desc: lesson.module_desc,
+        sublevel: lesson.module_sublevel,
+        icon: lesson.module_icon,
+        color: lesson.module_color,
+        image: lesson.module_image,
+        lessons: []
+      };
+      byNumber[lesson.module_number] = mod;
+      modules.push(mod);
+    }
+    mod.lessons.push(lesson);
+  });
+  return modules;
+}
+
+// Pantalla 1: las 6 tarjetas de módulo
 function renderLessonList() {
   const list = document.getElementById("lesson-list");
   list.innerHTML = "";
-  LESSONS.forEach(lesson => {
+
+  getModules().forEach(mod => {
+    const done = mod.lessons.filter(l => state.completedLessons.includes(l.id)).length;
+    const total = mod.lessons.length;
+
+    const card = document.createElement("button");
+    card.className = `module-card module-${mod.color}`;
+    card.type = "button";
+    card.innerHTML = `
+      <span class="module-icon"><i data-lucide="${mod.icon}"></i></span>
+      <span class="module-body">
+        <span class="module-title-row">
+          <span class="module-badge">${mod.number}</span>
+          <strong>${mod.title}</strong>
+        </span>
+        <small class="module-meta">${total} lecciones · ${mod.sublevel}</small>
+        <small class="module-desc">${mod.desc}</small>
+        <span class="module-progress"><span class="module-progress-fill" style="width:${Math.round((done/total)*100)}%"></span></span>
+      </span>
+      <span class="module-chev">&rsaquo;</span>
+    `;
+    card.addEventListener("click", () => openModule(mod.number));
+    list.appendChild(card);
+  });
+
+  if (window.lucide) lucide.createIcons();
+}
+
+// Pantalla 2: dentro de un módulo, con cabecera y sus lecciones
+function openModule(moduleNumber) {
+  const mod = getModules().find(m => m.number === moduleNumber);
+  if (!mod) return;
+
+  document.getElementById("modulo-titulo").textContent = mod.title;
+
+  const done = mod.lessons.filter(l => state.completedLessons.includes(l.id)).length;
+  const total = mod.lessons.length;
+
+  const header = document.getElementById("modulo-header");
+  header.className = `module-hero module-${mod.color}`;
+  header.style.backgroundImage =
+    `url('/static/img/modules/${mod.image}')`;
+  header.innerHTML = `
+    <div class="module-hero-overlay">
+      <span class="module-icon"><i data-lucide="${mod.icon}"></i></span>
+      <div class="module-hero-text">
+        <small>Módulo ${mod.number}</small>
+        <strong>${mod.title}</strong>
+        <small>${total} lecciones · ${mod.sublevel}</small>
+      </div>
+    </div>
+  `;
+
+  document.getElementById("modulo-desc").textContent = mod.desc;
+  document.getElementById("modulo-progress-fill").style.width =
+    Math.round((done / total) * 100) + "%";
+
+  const wrap = document.getElementById("modulo-lecciones");
+  wrap.innerHTML = "";
+  mod.lessons.forEach(lesson => {
     const status = lessonStatus(lesson);
     const item = document.createElement("div");
     item.className = `lesson-item ${status}`;
@@ -103,8 +189,11 @@ function renderLessonList() {
       <div class="lesson-status">${icon}</div>
     `;
     item.addEventListener("click", () => openLesson(lesson.id));
-    list.appendChild(item);
+    wrap.appendChild(item);
   });
+
+  if (window.lucide) lucide.createIcons();
+  goTo("modulo");
 }
 
 // ---------------- Detalle de lección ----------------

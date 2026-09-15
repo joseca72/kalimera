@@ -213,85 +213,96 @@ body{
 }
 
 
-/* ---------- Lecciones: niveles y módulos ---------- */
-.level-header{
-  font-size:.78rem;
-  color: var(--text-dim);
-  text-transform:uppercase;
-  letter-spacing:.06em;
-  font-weight:800;
-  margin: 18px 0 4px;
-}
-.level-header:first-child{ margin-top:4px; }
+/* ---------- Lecciones: tarjetas de módulo ---------- */
+#lesson-list{ display:flex; flex-direction:column; gap:12px; }
 
 .module-card{
+  display:flex; align-items:flex-start; gap:14px;
+  width:100%;
   background: var(--bg-elev);
   border:1px solid var(--border);
+  border-left-width:4px;
   border-radius: var(--radius);
-  overflow:hidden;
-}
-.module-head{
-  display:flex; align-items:center; gap:14px;
-  width:100%;
-  background:none;
-  border:none;
   padding:16px;
   cursor:pointer;
   color: var(--text);
   font-family:inherit;
   text-align:left;
 }
-.module-num{
-  width:34px; height:34px; border-radius:10px;
-  background: var(--blue-dim);
-  color:#fff;
+
+/* color de acento por módulo */
+.module-green  { border-left-color:#35c46b; }
+.module-blue   { border-left-color:#2f7bff; }
+.module-purple { border-left-color:#8b6bf0; }
+.module-orange { border-left-color:#e8883c; }
+.module-red    { border-left-color:#e0475c; }
+.module-yellow { border-left-color:#f0b23c; }
+
+.module-icon{
+  width:44px; height:44px; border-radius:14px;
   display:flex; align-items:center; justify-content:center;
-  font-weight:800; flex-shrink:0; font-size:.9rem;
+  flex-shrink:0;
 }
-.module-text{ display:flex; flex-direction:column; gap:2px; flex:1; }
-.module-text strong{ font-size:1rem; }
-.module-text small{ color: var(--text-dim); font-size:.78rem; }
-.module-chev{
-  font-size:1.5rem; color: var(--text-faint);
-  transition: transform .2s ease;
+.module-icon i{ width:22px; height:22px; color:#fff; stroke-width:2.2; }
+.module-green  .module-icon{ background:#12502c; }
+.module-blue   .module-icon{ background: var(--blue-dim); }
+.module-purple .module-icon{ background:#2c2456; }
+.module-orange .module-icon{ background:#52320f; }
+.module-red    .module-icon{ background:#4d1822; }
+.module-yellow .module-icon{ background:#4a3a12; }
+
+.module-body{ display:flex; flex-direction:column; gap:4px; flex:1; min-width:0; }
+.module-title-row{ display:flex; align-items:center; gap:8px; }
+.module-title-row strong{ font-size:1rem; }
+.module-badge{
+  width:22px; height:22px; border-radius:50%;
+  background: var(--bg-elev-2);
+  display:flex; align-items:center; justify-content:center;
+  font-size:.72rem; font-weight:800; flex-shrink:0;
 }
-.module-card.open .module-chev{ transform: rotate(90deg); }
+.module-meta{ color: var(--text-dim); font-size:.78rem; }
+.module-desc{ color: var(--text-faint); font-size:.76rem; line-height:1.4; }
 
 .module-progress{
-  height:4px;
+  display:block;
+  height:4px; margin-top:8px;
   background: var(--bg-elev-2);
-  margin: 0 16px;
   border-radius:99px;
   overflow:hidden;
 }
 .module-progress-fill{
-  height:100%;
+  display:block; height:100%;
   background: linear-gradient(90deg, var(--blue), #5ea0ff);
   border-radius:99px;
   transition: width .3s ease;
 }
+.module-chev{ font-size:1.5rem; color: var(--text-faint); align-self:center; }
 
-.module-lessons{
-  display:none;
-  flex-direction:column;
-  gap:8px;
-  padding: 14px 16px 16px;
+/* ---------- Pantalla de detalle de módulo ---------- */
+.module-hero{
+  background-size:cover;
+  background-position:center;
+  border-radius: var(--radius);
+  overflow:hidden;
+  margin-bottom:14px;
 }
-.module-card.open .module-lessons{ display:flex; }
+.module-hero-overlay{
+  display:flex; align-items:center; gap:14px;
+  padding:18px;
+  background: linear-gradient(100deg, rgba(11,18,32,.95) 40%, rgba(11,18,32,.45) 100%);
+}
+.module-hero-text{ display:flex; flex-direction:column; gap:2px; }
+.module-hero-text strong{ font-size:1.3rem; font-weight:800; }
+.module-hero-text small{ color:#c7d4f2; font-size:.78rem; }
 
-.module-lessons .lesson-item{
-  background: var(--bg-elev-2);
-  border-color: transparent;
-  padding:12px 14px;
+.modulo-desc{
+  color: var(--text-dim);
+  font-size:.86rem;
+  line-height:1.5;
+  margin-bottom:14px;
 }
-.module-lessons .lesson-item.current{
-  border-color: var(--blue);
-  background: var(--blue-dim);
-}
-.module-lessons .lesson-num{
-  width:30px; height:30px; font-size:.82rem;
-  background: var(--bg);
-}
+
+#modulo-lecciones .lesson-item{ background: var(--bg-elev); }
 
 /* ---------- Lecciones ---------- */
 .lesson-list{ display:flex; flex-direction:column; gap:12px; }

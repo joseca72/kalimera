@@ -157,7 +157,12 @@
           "sound_es": "o",
           "example": "ώρα (óra) = hora"
         }
-      ]
+      ],
+      "module_sublevel": "A1.1",
+      "module_icon": "book-open",
+      "module_color": "green",
+      "module_image": "modulo-1.webp",
+      "module_desc": "Alfabeto, pronunciación y primeras frases"
     },
     {
       "id": "pronunciacion",
@@ -243,7 +248,12 @@
             ]
           ]
         }
-      ]
+      ],
+      "module_sublevel": "A1.1",
+      "module_icon": "book-open",
+      "module_color": "green",
+      "module_image": "modulo-1.webp",
+      "module_desc": "Alfabeto, pronunciación y primeras frases"
     },
     {
       "id": "saludos",
@@ -303,7 +313,12 @@
           "pron": "Adío",
           "es": "Adiós"
         }
-      ]
+      ],
+      "module_sublevel": "A1.1",
+      "module_icon": "book-open",
+      "module_color": "green",
+      "module_image": "modulo-1.webp",
+      "module_desc": "Alfabeto, pronunciación y primeras frases"
     },
     {
       "id": "presentarse",
@@ -358,7 +373,12 @@
           "pron": "Jéro polí",
           "es": "Mucho gusto"
         }
-      ]
+      ],
+      "module_sublevel": "A1.1",
+      "module_icon": "book-open",
+      "module_color": "green",
+      "module_image": "modulo-1.webp",
+      "module_desc": "Alfabeto, pronunciación y primeras frases"
     },
     {
       "id": "preguntas_basicas",
@@ -421,7 +441,12 @@
             "¿Cuál?"
           ]
         ]
-      }
+      },
+      "module_sublevel": "A1.1",
+      "module_icon": "book-open",
+      "module_color": "green",
+      "module_image": "modulo-1.webp",
+      "module_desc": "Alfabeto, pronunciación y primeras frases"
     },
     {
       "id": "numeros",
@@ -572,7 +597,12 @@
             ]
           ]
         }
-      ]
+      ],
+      "module_sublevel": "A1.1",
+      "module_icon": "book-open",
+      "module_color": "green",
+      "module_image": "modulo-1.webp",
+      "module_desc": "Alfabeto, pronunciación y primeras frases"
     },
     {
       "id": "genero_articulos",
@@ -610,7 +640,12 @@
             "το παιδί (to pedí) = el/la niño/a"
           ]
         ]
-      }
+      },
+      "module_sublevel": "A1.1",
+      "module_icon": "message-circle",
+      "module_color": "blue",
+      "module_image": "modulo-2.webp",
+      "module_desc": "Artículos, género, presente y negación"
     },
     {
       "id": "singular_plural",
@@ -653,7 +688,12 @@
             "τα σπίτια (las casas)"
           ]
         ]
-      }
+      },
+      "module_sublevel": "A1.1",
+      "module_icon": "message-circle",
+      "module_color": "blue",
+      "module_image": "modulo-2.webp",
+      "module_desc": "Artículos, género, presente y negación"
     },
     {
       "id": "pronombres",
@@ -747,7 +787,12 @@
             ]
           ]
         }
-      ]
+      ],
+      "module_sublevel": "A1.1",
+      "module_icon": "message-circle",
+      "module_color": "blue",
+      "module_image": "modulo-2.webp",
+      "module_desc": "Artículos, género, presente y negación"
     },
     {
       "id": "presente",
@@ -793,7 +838,12 @@
             "μιλάνε (ellos/ellas hablan)"
           ]
         ]
-      }
+      },
+      "module_sublevel": "A1.1",
+      "module_icon": "message-circle",
+      "module_color": "blue",
+      "module_image": "modulo-2.webp",
+      "module_desc": "Artículos, género, presente y negación"
     },
     {
       "id": "verbo_eimai",
@@ -839,7 +889,12 @@
             "είναι (íne) = ellos/ellas son/están"
           ]
         ]
-      }
+      },
+      "module_sublevel": "A1.1",
+      "module_icon": "message-circle",
+      "module_color": "blue",
+      "module_image": "modulo-2.webp",
+      "module_desc": "Artículos, género, presente y negación"
     },
     {
       "id": "verbo_exo",
@@ -885,7 +940,12 @@
             "έχουν (éjun) = ellos/ellas tienen"
           ]
         ]
-      }
+      },
+      "module_sublevel": "A1.1",
+      "module_icon": "message-circle",
+      "module_color": "blue",
+      "module_image": "modulo-2.webp",
+      "module_desc": "Artículos, género, presente y negación"
     },
     {
       "id": "negacion",
@@ -928,7 +988,12 @@
             "Όχι, ευχαριστώ (óji, efjaristó) = No, gracias"
           ]
         ]
-      }
+      },
+      "module_sublevel": "A1.1",
+      "module_icon": "message-circle",
+      "module_color": "blue",
+      "module_image": "modulo-2.webp",
+      "module_desc": "Artículos, género, presente y negación"
     },
     {
       "id": "acusativo",
@@ -966,7 +1031,12 @@
             "το παιδί (igual)"
           ]
         ]
-      }
+      },
+      "module_sublevel": "A1.2",
+      "module_icon": "calendar",
+      "module_color": "purple",
+      "module_image": "modulo-3.webp",
+      "module_desc": "Casos, hora, compras y vida diaria"
     },
     {
       "id": "genitivo",
@@ -1004,7 +1074,12 @@
             "του παιδιού"
           ]
         ]
-      }
+      },
+      "module_sublevel": "A1.2",
+      "module_icon": "calendar",
+      "module_color": "purple",
+      "module_image": "modulo-3.webp",
+      "module_desc": "Casos, hora, compras y vida diaria"
     },
     {
       "id": "adjetivos",
@@ -1052,7 +1127,12 @@
             "guapo/a, bonito/a"
           ]
         ]
-      }
+      },
+      "module_sublevel": "A1.2",
+      "module_icon": "calendar",
+      "module_color": "purple",
+      "module_image": "modulo-3.webp",
+      "module_desc": "Casos, hora, compras y vida diaria"
     },
     {
       "id": "posesivos",
@@ -1097,7 +1177,12 @@
           "pron": "Íne diká mas",
           "es": "Son nuestros"
         }
-      ]
+      ],
+      "module_sublevel": "A1.2",
+      "module_icon": "calendar",
+      "module_color": "purple",
+      "module_image": "modulo-3.webp",
+      "module_desc": "Casos, hora, compras y vida diaria"
     },
     {
       "id": "preposiciones",
@@ -1170,7 +1255,12 @@
             "en casa"
           ]
         ]
-      }
+      },
+      "module_sublevel": "A1.2",
+      "module_icon": "calendar",
+      "module_color": "purple",
+      "module_image": "modulo-3.webp",
+      "module_desc": "Casos, hora, compras y vida diaria"
     },
     {
       "id": "hora_fechas",
@@ -1271,7 +1361,12 @@
             ]
           ]
         }
-      ]
+      ],
+      "module_sublevel": "A1.2",
+      "module_icon": "calendar",
+      "module_color": "purple",
+      "module_image": "modulo-3.webp",
+      "module_desc": "Casos, hora, compras y vida diaria"
     },
     {
       "id": "compras_dinero",
@@ -1326,7 +1421,12 @@
           "pron": "I apódiksi, parakaló",
           "es": "El recibo, por favor"
         }
-      ]
+      ],
+      "module_sublevel": "A1.2",
+      "module_icon": "calendar",
+      "module_color": "purple",
+      "module_image": "modulo-3.webp",
+      "module_desc": "Casos, hora, compras y vida diaria"
     },
     {
       "id": "restaurante_cafeteria",
@@ -1396,7 +1496,12 @@
           "pron": "Stin iyá mas!",
           "es": "¡Salud! (brindis)"
         }
-      ]
+      ],
+      "module_sublevel": "A2.1",
+      "module_icon": "map-pin",
+      "module_color": "orange",
+      "module_image": "modulo-4.webp",
+      "module_desc": "Restaurante, casa, ciudad, transporte y viajes"
     },
     {
       "id": "casa",
@@ -1479,7 +1584,12 @@
             "el jardín"
           ]
         ]
-      }
+      },
+      "module_sublevel": "A2.1",
+      "module_icon": "map-pin",
+      "module_color": "orange",
+      "module_image": "modulo-4.webp",
+      "module_desc": "Restaurante, casa, ciudad, transporte y viajes"
     },
     {
       "id": "familia",
@@ -1590,7 +1700,12 @@
             ]
           ]
         }
-      ]
+      ],
+      "module_sublevel": "A2.1",
+      "module_icon": "map-pin",
+      "module_color": "orange",
+      "module_image": "modulo-4.webp",
+      "module_desc": "Restaurante, casa, ciudad, transporte y viajes"
     },
     {
       "id": "ciudad",
@@ -1673,7 +1788,12 @@
             "la playa"
           ]
         ]
-      }
+      },
+      "module_sublevel": "A2.1",
+      "module_icon": "map-pin",
+      "module_color": "orange",
+      "module_image": "modulo-4.webp",
+      "module_desc": "Restaurante, casa, ciudad, transporte y viajes"
     },
     {
       "id": "direcciones",
@@ -1738,7 +1858,12 @@
           "pron": "Boríte na mu díksete ston járti?",
           "es": "¿Puede enseñármelo en el mapa?"
         }
-      ]
+      ],
+      "module_sublevel": "A2.1",
+      "module_icon": "map-pin",
+      "module_color": "orange",
+      "module_image": "modulo-4.webp",
+      "module_desc": "Restaurante, casa, ciudad, transporte y viajes"
     },
     {
       "id": "transporte",
@@ -1803,7 +1928,12 @@
           "pron": "Sto aerodrómio, parakaló",
           "es": "Al aeropuerto, por favor"
         }
-      ]
+      ],
+      "module_sublevel": "A2.1",
+      "module_icon": "map-pin",
+      "module_color": "orange",
+      "module_image": "modulo-4.webp",
+      "module_desc": "Restaurante, casa, ciudad, transporte y viajes"
     },
     {
       "id": "viajes",
@@ -1863,7 +1993,12 @@
           "pron": "Kaló taxídi",
           "es": "Buen viaje"
         }
-      ]
+      ],
+      "module_sublevel": "A2.1",
+      "module_icon": "map-pin",
+      "module_color": "orange",
+      "module_image": "modulo-4.webp",
+      "module_desc": "Restaurante, casa, ciudad, transporte y viajes"
     },
     {
       "id": "na_verbo",
@@ -1916,7 +2051,12 @@
             "Voy a ver"
           ]
         ]
-      }
+      },
+      "module_sublevel": "A2.1",
+      "module_icon": "hourglass",
+      "module_color": "red",
+      "module_image": "modulo-5.webp",
+      "module_desc": "Aoristo, imperfecto, να, θα e imperativo"
     },
     {
       "id": "aoristo",
@@ -1969,7 +2109,12 @@
             "hablaron"
           ]
         ]
-      }
+      },
+      "module_sublevel": "A2.1",
+      "module_icon": "hourglass",
+      "module_color": "red",
+      "module_image": "modulo-5.webp",
+      "module_desc": "Aoristo, imperfecto, να, θα e imperativo"
     },
     {
       "id": "imperfecto",
@@ -2022,7 +2167,12 @@
             "hablaban"
           ]
         ]
-      }
+      },
+      "module_sublevel": "A2.1",
+      "module_icon": "hourglass",
+      "module_color": "red",
+      "module_image": "modulo-5.webp",
+      "module_desc": "Aoristo, imperfecto, να, θα e imperativo"
     },
     {
       "id": "aoristo_vs_imperfecto",
@@ -2065,7 +2215,12 @@
             "un encuentro / lo veía a menudo"
           ]
         ]
-      }
+      },
+      "module_sublevel": "A2.1",
+      "module_icon": "hourglass",
+      "module_color": "red",
+      "module_image": "modulo-5.webp",
+      "module_desc": "Aoristo, imperfecto, να, θα e imperativo"
     },
     {
       "id": "futuro",
@@ -2118,7 +2273,12 @@
             "hablarán"
           ]
         ]
-      }
+      },
+      "module_sublevel": "A2.1",
+      "module_icon": "hourglass",
+      "module_color": "red",
+      "module_image": "modulo-5.webp",
+      "module_desc": "Aoristo, imperfecto, να, θα e imperativo"
     },
     {
       "id": "imperativo",
@@ -2176,7 +2336,12 @@
             "περιμένετε (periménete)"
           ]
         ]
-      }
+      },
+      "module_sublevel": "A2.1",
+      "module_icon": "hourglass",
+      "module_color": "red",
+      "module_image": "modulo-5.webp",
+      "module_desc": "Aoristo, imperfecto, να, θα e imperativo"
     },
     {
       "id": "verbos_irregulares",
@@ -2239,7 +2404,12 @@
             "dar → di"
           ]
         ]
-      }
+      },
+      "module_sublevel": "A2.1",
+      "module_icon": "hourglass",
+      "module_color": "red",
+      "module_image": "modulo-5.webp",
+      "module_desc": "Aoristo, imperfecto, να, θα e imperativo"
     },
     {
       "id": "conectores",
@@ -2327,7 +2497,12 @@
             "después de"
           ]
         ]
-      }
+      },
+      "module_sublevel": "A2.2",
+      "module_icon": "message-square",
+      "module_color": "yellow",
+      "module_image": "modulo-6.webp",
+      "module_desc": "Conversación, expresiones coloquiales y modismos"
     },
     {
       "id": "comparativos",
@@ -2380,7 +2555,12 @@
             "peor"
           ]
         ]
-      }
+      },
+      "module_sublevel": "A2.2",
+      "module_icon": "message-square",
+      "module_color": "yellow",
+      "module_image": "modulo-6.webp",
+      "module_desc": "Conversación, expresiones coloquiales y modismos"
     },
     {
       "id": "conversacion_cotidiana",
@@ -2445,7 +2625,12 @@
           "pron": "Fisiká",
           "es": "Por supuesto"
         }
-      ]
+      ],
+      "module_sublevel": "A2.2",
+      "module_icon": "message-square",
+      "module_color": "yellow",
+      "module_image": "modulo-6.webp",
+      "module_desc": "Conversación, expresiones coloquiales y modismos"
     },
     {
       "id": "expresiones_frecuentes",
@@ -2510,7 +2695,12 @@
           "pron": "Den pirázi",
           "es": "No pasa nada"
         }
-      ]
+      ],
+      "module_sublevel": "A2.2",
+      "module_icon": "message-square",
+      "module_color": "yellow",
+      "module_image": "modulo-6.webp",
+      "module_desc": "Conversación, expresiones coloquiales y modismos"
     },
     {
       "id": "griego_coloquial",
@@ -2575,7 +2765,12 @@
           "pron": "Ánde!",
           "es": "¡Venga ya! / ¡Anda!"
         }
-      ]
+      ],
+      "module_sublevel": "A2.2",
+      "module_icon": "message-square",
+      "module_color": "yellow",
+      "module_image": "modulo-6.webp",
+      "module_desc": "Conversación, expresiones coloquiales y modismos"
     },
     {
       "id": "modismos",
@@ -2638,7 +2833,12 @@
             "se hace el tonto"
           ]
         ]
-      }
+      },
+      "module_sublevel": "A2.2",
+      "module_icon": "message-square",
+      "module_color": "yellow",
+      "module_image": "modulo-6.webp",
+      "module_desc": "Conversación, expresiones coloquiales y modismos"
     },
     {
       "id": "errores_tipicos",
@@ -2701,7 +2901,12 @@
             "Suena como la jota española"
           ]
         ]
-      }
+      },
+      "module_sublevel": "A2.2",
+      "module_icon": "message-square",
+      "module_color": "yellow",
+      "module_image": "modulo-6.webp",
+      "module_desc": "Conversación, expresiones coloquiales y modismos"
     }
   ]
 }
