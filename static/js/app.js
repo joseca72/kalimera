@@ -50,7 +50,15 @@ document.addEventListener("click", (e) => {
   const backBtn = e.target.closest("#btn-ejercicio-back");
   if (backBtn) { exitExercises(); return; }
   const navEl = e.target.closest("[data-nav]");
-  if (navEl) goTo(navEl.dataset.nav);
+  if (!navEl) return;
+  if (navEl.dataset.cat === "viaje") {
+    pendingVocabCats = ["transporte", "lugares"];
+    vocabFilter = "temas";
+    document.querySelectorAll("#vocab-tabs .tab").forEach(t => t.classList.remove("active"));
+    document.querySelector('#vocab-tabs .tab[data-filter="temas"]').classList.add("active");
+    document.getElementById("vocab-search").value = "";
+  }
+  goTo(navEl.dataset.nav);
 });
 
 // ---------------- Carga de datos estáticos ----------------
@@ -430,6 +438,108 @@ document.getElementById("btn-exercise-saltar").addEventListener("click", () => {
 });
 
 // ---------------- Vocabulario ----------------
+const CATEGORY_META = {
+  "saludos": {
+    "label": "Saludos",
+    "icon": "hand"
+  },
+  "basico": {
+    "label": "Básico",
+    "icon": "circle-help"
+  },
+  "numeros": {
+    "label": "Números",
+    "icon": "hash"
+  },
+  "colores": {
+    "label": "Colores",
+    "icon": "palette"
+  },
+  "dias": {
+    "label": "Días",
+    "icon": "calendar-days"
+  },
+  "meses": {
+    "label": "Meses",
+    "icon": "calendar"
+  },
+  "familia": {
+    "label": "Familia",
+    "icon": "users"
+  },
+  "comida": {
+    "label": "Comida",
+    "icon": "utensils"
+  },
+  "bebidas": {
+    "label": "Bebidas",
+    "icon": "coffee"
+  },
+  "casa": {
+    "label": "Casa",
+    "icon": "home"
+  },
+  "cuerpo": {
+    "label": "Cuerpo",
+    "icon": "user"
+  },
+  "ropa": {
+    "label": "Ropa",
+    "icon": "shirt"
+  },
+  "animales": {
+    "label": "Animales",
+    "icon": "paw-print"
+  },
+  "transporte": {
+    "label": "Transporte",
+    "icon": "bus"
+  },
+  "lugares": {
+    "label": "Lugares",
+    "icon": "map-pin"
+  },
+  "clima": {
+    "label": "Clima",
+    "icon": "cloud-sun"
+  },
+  "adjetivos": {
+    "label": "Adjetivos",
+    "icon": "sparkles"
+  },
+  "verbos": {
+    "label": "Verbos",
+    "icon": "zap"
+  },
+  "emociones": {
+    "label": "Emociones",
+    "icon": "heart"
+  },
+  "trabajo": {
+    "label": "Trabajo",
+    "icon": "briefcase"
+  },
+  "tiempo": {
+    "label": "Tiempo",
+    "icon": "clock"
+  },
+  "deportes": {
+    "label": "Deportes",
+    "icon": "trophy"
+  },
+  "tecnologia": {
+    "label": "Tecnología",
+    "icon": "smartphone"
+  },
+  "naturaleza": {
+    "label": "Naturaleza",
+    "icon": "trees"
+  }
+};
+
+let openCategories = new Set();     // categorías desplegadas en "Por temas"
+let pendingVocabCats = null;        // categorías a abrir al entrar (ej. desde "Viaje")
+
 document.getElementById("vocab-tabs").addEventListener("click", (e) => {
   const btn = e.target.closest(".tab");
   if (!btn) return;
@@ -443,71 +553,93 @@ document.getElementById("vocab-search").addEventListener("input", renderVocab);
 
 function renderVocab() {
   const query = document.getElementById("vocab-search").value.trim().toLowerCase();
-  let words = VOCAB.filter(w =>
-    w.greek.toLowerCase().includes(query) ||
-    w.es.toLowerCase().includes(query) ||
-    w.pron.toLowerCase().includes(query)
-  );
-  if (vocabFilter === "favoritos") {
-    words = words.filter(w => state.favorites.includes(w.greek));
-  }
-
   const list = document.getElementById("vocab-list");
   list.innerHTML = "";
 
-  if (vocabFilter === "temas") {
-    const byCat = {};
-    words.forEach(w => { (byCat[w.category] ||= []).push(w); });
-    Object.entries(byCat).forEach(([cat, items]) => {
-      const header = document.createElement("small");
-      header.style.color = "var(--text-dim)";
-      header.style.textTransform = "capitalize";
-      header.style.margin = "6px 0";
-      header.textContent = cat;
-      list.appendChild(header);
-      items.forEach(w => list.appendChild(vocabRow(w)));
-    });
-  } else {
-    words.forEach(w => list.appendChild(vocabRow(w)));
+  // Si hay una categoría pendiente por abrir (llegamos desde "Viaje"), la aplicamos una vez
+  if (pendingVocabCats) {
+    openCategories = new Set(pendingVocabCats);
+    pendingVocabCats = null;
   }
 
-  if (words.length === 0) {
-    const empty = document.createElement("p");
-    empty.style.color = "var(--text-dim)";
-    empty.style.textAlign = "center";
-    empty.style.marginTop = "24px";
-    empty.textContent = "No se encontraron palabras.";
-    list.appendChild(empty);
+  const matches = (w) =>
+    w.greek.toLowerCase().includes(query) ||
+    w.es.toLowerCase().includes(query) ||
+    w.pron.toLowerCase().includes(query);
+
+  // La búsqueda manda siempre: en cuanto hay texto, se acaban las tarjetas
+  // y se muestra un listado plano de resultados, sea cual sea la pestaña.
+  if (query) {
+    let words = VOCAB.filter(matches);
+    if (vocabFilter === "favoritos") {
+      words = words.filter(w => state.favorites.includes(w.greek));
+    }
+    words.forEach(w => list.appendChild(vocabRow(w)));
+    if (words.length === 0) list.appendChild(emptyMessage());
+    return;
   }
+
+  if (vocabFilter === "favoritos") {
+    const words = VOCAB.filter(w => state.favorites.includes(w.greek));
+    words.forEach(w => list.appendChild(vocabRow(w)));
+    if (words.length === 0) list.appendChild(emptyMessage());
+    return;
+  }
+
+  if (vocabFilter === "temas") {
+    renderCategoryCards(list);
+    return;
+  }
+
+  // "Todos"
+  VOCAB.forEach(w => list.appendChild(vocabRow(w)));
 }
 
-function vocabRow(w) {
-  const row = document.createElement("div");
-  row.className = "vocab-item";
-  const isFav = state.favorites.includes(w.greek);
-  row.innerHTML = `
-    <div class="vocab-word">
-      <strong>${w.greek}</strong>
-      <span class="pron">(${w.pron})</span>
-      <span class="es">${w.es}</span>
-    </div>
-    <div class="vocab-actions">
-      <button class="fav-btn ${isFav ? "active" : ""}">&#9829;</button>
-    </div>
-  `;
-  row.querySelector(".fav-btn").addEventListener("click", async () => {
-    if (state.favorites.includes(w.greek)) {
-      state.favorites = state.favorites.filter(g => g !== w.greek);
-    } else {
-      state.favorites.push(w.greek);
-      if (!state.stats.wordsLearned || state.stats.wordsLearned < state.favorites.length) {
-        state.stats.wordsLearned = Math.max(state.stats.wordsLearned, state.favorites.length);
-      }
-    }
-    await saveState();
-    renderVocab();
+function renderCategoryCards(list) {
+  const byCat = {};
+  VOCAB.forEach(w => { (byCat[w.category] ||= []).push(w); });
+
+  Object.keys(CATEGORY_META).forEach(cat => {
+    const items = byCat[cat] || [];
+    if (items.length === 0) return;
+    const meta = CATEGORY_META[cat];
+    const isOpen = openCategories.has(cat);
+
+    const card = document.createElement("div");
+    card.className = "vocab-cat-card" + (isOpen ? " open" : "");
+    card.innerHTML = `
+      <button class="vocab-cat-head" type="button">
+        <span class="vocab-cat-icon"><i data-lucide="${meta.icon}"></i></span>
+        <span class="vocab-cat-text">
+          <strong>${meta.label}</strong>
+          <small>${items.length} palabras</small>
+        </span>
+        <span class="vocab-cat-chev">&rsaquo;</span>
+      </button>
+      <div class="vocab-cat-body"></div>
+    `;
+    const body = card.querySelector(".vocab-cat-body");
+    items.forEach(w => body.appendChild(vocabRow(w)));
+
+    card.querySelector(".vocab-cat-head").addEventListener("click", () => {
+      card.classList.toggle("open");
+      if (card.classList.contains("open")) openCategories.add(cat);
+      else openCategories.delete(cat);
+    });
+
+    list.appendChild(card);
   });
-  return row;
+
+  if (window.lucide) lucide.createIcons();
+}
+
+function emptyMessage() {
+  const empty = document.createElement("p");
+  empty.style.color = "var(--text-dim)";
+  empty.style.textAlign = "center";
+  empty.style.marginTop = "24px";
+  empty.textContent = "No se encontraron palabras.";
+  return empty;
 }
 
 // ---------------- Progreso ----------------

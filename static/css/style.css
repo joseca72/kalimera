@@ -435,6 +435,49 @@ body{
 .fav-btn{ background:none; border:none; font-size:1.1rem; cursor:pointer; color: var(--text-faint); }
 .fav-btn.active{ color:#ff5d7a; }
 
+/* ---------- Vocabulario: tarjetas por categoría ---------- */
+.vocab-cat-card{
+  background: var(--bg-elev);
+  border:1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow:hidden;
+}
+.vocab-cat-head{
+  display:flex; align-items:center; gap:12px;
+  width:100%;
+  background:none;
+  border:none;
+  padding:14px 16px;
+  cursor:pointer;
+  color: var(--text);
+  font-family:inherit;
+  text-align:left;
+}
+.vocab-cat-icon{
+  width:36px; height:36px; border-radius:10px;
+  background: var(--blue-dim);
+  display:flex; align-items:center; justify-content:center;
+  flex-shrink:0;
+}
+.vocab-cat-icon i{ width:18px; height:18px; color:#fff; stroke-width:2.2; }
+.vocab-cat-text{ display:flex; flex-direction:column; gap:1px; flex:1; }
+.vocab-cat-text strong{ font-size:.95rem; }
+.vocab-cat-text small{ color: var(--text-dim); font-size:.78rem; }
+.vocab-cat-chev{
+  font-size:1.3rem; color: var(--text-faint);
+  transition: transform .2s ease;
+}
+.vocab-cat-card.open .vocab-cat-chev{ transform: rotate(90deg); }
+
+.vocab-cat-body{
+  display:none;
+  flex-direction:column;
+  gap:8px;
+  padding: 0 14px 14px;
+}
+.vocab-cat-card.open .vocab-cat-body{ display:flex; }
+.vocab-cat-body .vocab-item{ background: var(--bg-elev-2); }
+
 /* ---------- Progreso ---------- */
 .progress-ring-card{
   background: var(--bg-elev);
