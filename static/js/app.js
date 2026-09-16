@@ -6,13 +6,17 @@ let TOTAL_LESSONS = 41; // se recalcula al cargar lessons.json
 
 let LESSONS = [];
 let VOCAB = [];
+let TRAVEL = [];
+let currentTravelCategory = null;
+let currentTravelPhraseIndex = null;
 
 function defaultState() {
   return {
     completedLessons: [],
     favorites: [],
     stats: { wordsLearned: 0, exercisesCompleted: 0, studyMinutes: 0 },
-    streak: { activeDates: [] }
+    streak: { activeDates: [] },
+    travelMastered: []
   };
 }
 
@@ -41,6 +45,7 @@ function goTo(screenName) {
   if (screenName === "lecciones") renderLessonList();
   if (screenName === "practica") renderPracticeList();
   if (screenName === "vocabulario") renderVocab();
+  if (screenName === "viajes") renderViajesHome();
   if (screenName === "perfil") renderPerfil();
   if (screenName === "ajustes") renderAjustes();
   window.scrollTo(0, 0);
@@ -51,13 +56,6 @@ document.addEventListener("click", (e) => {
   if (backBtn) { exitExercises(); return; }
   const navEl = e.target.closest("[data-nav]");
   if (!navEl) return;
-  if (navEl.dataset.cat === "viaje") {
-    pendingVocabCats = ["viaje"];
-    vocabFilter = "temas";
-    document.querySelectorAll("#vocab-tabs .tab").forEach(t => t.classList.remove("active"));
-    document.querySelector('#vocab-tabs .tab[data-filter="temas"]').classList.add("active");
-    document.getElementById("vocab-search").value = "";
-  }
   goTo(navEl.dataset.nav);
 });
 
@@ -428,9 +426,11 @@ document.getElementById("btn-exercise-siguiente").addEventListener("click", asyn
   }
 });
 
-document.getElementById("btn-exercise-saltar").addEventListener("click", () => {
+document.getElementById("btn-exercise-saltar").addEventListener("click", async () => {
   currentExerciseIndex++;
   if (currentExerciseIndex >= currentExerciseList.length) {
+    state.stats.studyMinutes += 5;
+    await saveState();
     exitExercises();
   } else {
     renderExercise();
@@ -675,20 +675,181 @@ function vocabRow(w) {
   return row;
 }
 
+// ---------------- Viajes ----------------
+function speakGreek(text) {
+  if (!("speechSynthesis" in window)) {
+    alert("Tu navegador no permite reproducir voz. Prueba desde Chrome o Edge.");
+    return;
+  }
+  window.speechSynthesis.cancel();
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.lang = "el-GR";
+  utter.rate = 0.9;
+  window.speechSynthesis.speak(utter);
+}
+
+function travelKey(catId, phrase) {
+  return `${catId}::${phrase.greek}`;
+}
+
+function totalTravelPhrases() {
+  return TRAVEL.reduce((sum, cat) => sum + cat.phrases.length, 0);
+}
+
+async function ensureTravelLoaded() {
+  if (TRAVEL.length > 0) return;
+  const res = await fetch("/api/travel");
+  TRAVEL = (await res.json()).categories;
+}
+
+async function renderViajesHome() {
+  await ensureTravelLoaded();
+
+  const total = totalTravelPhrases();
+  const mastered = state.travelMastered.length;
+  document.getElementById("viajes-progress-count").textContent =
+    `${mastered} / ${total} frases dominadas`;
+  document.getElementById("viajes-progress-fill").style.width =
+    total ? Math.round((mastered / total) * 100) + "%" : "0%";
+
+  const grid = document.getElementById("viajes-grid");
+  grid.innerHTML = "";
+  TRAVEL.forEach(cat => {
+    const tile = document.createElement("button");
+    tile.className = "tile viajes-cat-tile";
+    tile.type = "button";
+    tile.innerHTML = `
+      <span class="tile-icon tile-icon-blue"><i data-lucide="${cat.icon}"></i></span>
+      <strong>${cat.title}</strong>
+    `;
+    tile.addEventListener("click", () => openViajesCategory(cat.id));
+    grid.appendChild(tile);
+  });
+
+  // Frase del día: siempre la misma durante el mismo día, cambia cada 24h
+  const dayIndex = Math.floor(Date.now() / 86400000);
+  const flat = TRAVEL.flatMap(cat => cat.phrases.map(p => ({ cat, p })));
+  if (flat.length > 0) {
+    const pick = flat[dayIndex % flat.length];
+    document.getElementById("viajes-daily-greek").textContent = pick.p.greek;
+    document.getElementById("viajes-daily-es").textContent = pick.p.es;
+    document.getElementById("viajes-daily-card").onclick = () => {
+      const idx = pick.cat.phrases.indexOf(pick.p);
+      openViajesFrase(pick.cat.id, idx);
+    };
+  }
+
+  if (window.lucide) lucide.createIcons();
+}
+
+function openViajesCategory(catId) {
+  const cat = TRAVEL.find(c => c.id === catId);
+  if (!cat) return;
+  currentTravelCategory = catId;
+
+  document.getElementById("viajes-cat-titulo").textContent = cat.title;
+  document.getElementById("viajes-cat-subtitulo").textContent = cat.subtitle || "";
+
+  const list = document.getElementById("viajes-cat-lista");
+  list.innerHTML = "";
+  cat.phrases.forEach((p, i) => {
+    const isMastered = state.travelMastered.includes(travelKey(cat.id, p));
+    const row = document.createElement("div");
+    row.className = "vocab-item viajes-phrase-row";
+    row.innerHTML = `
+      <div class="vocab-word">
+        <strong>${p.greek}</strong>
+        <span class="pron">(${p.pron})</span>
+        <span class="es">${p.es}</span>
+      </div>
+      <div class="vocab-actions">
+        ${isMastered ? '<i data-lucide="check-circle" class="viajes-mastered-check"></i>' : ""}
+        <span class="chev">&rsaquo;</span>
+      </div>
+    `;
+    row.addEventListener("click", () => openViajesFrase(catId, i));
+    list.appendChild(row);
+  });
+
+  if (window.lucide) lucide.createIcons();
+  goTo("viajes-categoria");
+}
+
+function openViajesFrase(catId, index) {
+  const cat = TRAVEL.find(c => c.id === catId);
+  if (!cat) return;
+  const phrase = cat.phrases[index];
+  currentTravelCategory = catId;
+  currentTravelPhraseIndex = index;
+
+  document.getElementById("viajes-frase-greek").textContent = phrase.greek;
+  document.getElementById("viajes-frase-pron").textContent = phrase.pron;
+  document.getElementById("viajes-frase-es").textContent = phrase.es;
+  updateMarcarButton();
+
+  goTo("viajes-frase");
+}
+
+function updateMarcarButton() {
+  const cat = TRAVEL.find(c => c.id === currentTravelCategory);
+  const phrase = cat.phrases[currentTravelPhraseIndex];
+  const isMastered = state.travelMastered.includes(travelKey(cat.id, phrase));
+  document.getElementById("viajes-marcar-label").textContent =
+    isMastered ? "Dominada" : "Marcar";
+  document.getElementById("btn-viajes-marcar").classList.toggle("active", isMastered);
+}
+
+document.getElementById("btn-viajes-escuchar").addEventListener("click", () => {
+  speakGreek(document.getElementById("viajes-frase-greek").textContent);
+});
+document.getElementById("btn-viajes-escuchar-2").addEventListener("click", () => {
+  speakGreek(document.getElementById("viajes-frase-greek").textContent);
+});
+
+document.getElementById("btn-viajes-marcar").addEventListener("click", async () => {
+  const cat = TRAVEL.find(c => c.id === currentTravelCategory);
+  const phrase = cat.phrases[currentTravelPhraseIndex];
+  const key = travelKey(cat.id, phrase);
+  if (state.travelMastered.includes(key)) {
+    state.travelMastered = state.travelMastered.filter(k => k !== key);
+  } else {
+    state.travelMastered.push(key);
+  }
+  await saveState();
+  updateMarcarButton();
+});
+
+document.getElementById("btn-viajes-frase-back").addEventListener("click", () => {
+  if (currentTravelCategory) {
+    openViajesCategory(currentTravelCategory);
+  } else {
+    goTo("viajes");
+  }
+});
+
 // ---------------- Progreso ----------------
+function levelTag(percent) {
+  if (percent >= 90) return "Experto";
+  if (percent >= 60) return "Avanzado";
+  if (percent >= 25) return "Intermedio";
+  return "Principiante";
+}
+
 function renderProgress() {
   const percent = Math.round((state.completedLessons.length / TOTAL_LESSONS) * 100);
   document.getElementById("ring-percent").textContent = percent + "%";
-  document.getElementById("ring-level").textContent = "Nivel A1";
-  document.getElementById("ring-sub").textContent =
-    `${state.completedLessons.length} de ${TOTAL_LESSONS} lecciones completadas`;
+
+  const nl = nextLesson();
+  const currentSublevel = nl ? nl.module_sublevel : (LESSONS[LESSONS.length - 1]?.module_sublevel || "A1.1");
+  document.getElementById("ring-level").textContent = currentSublevel;
+  document.getElementById("level-tag").textContent = levelTag(percent);
 
   const circumference = 326.7;
   const offset = circumference * (1 - percent / 100);
   document.getElementById("progress-ring-fill").style.strokeDashoffset = offset;
 
   const { streakCount, weekMap } = computeStreak();
-  document.getElementById("streak-count").textContent = `${streakCount} día${streakCount === 1 ? "" : "s"}`;
+  document.getElementById("streak-count").textContent = streakCount;
 
   const dayLabels = ["L", "M", "X", "J", "V", "S", "D"];
   const row = document.getElementById("streak-row");
@@ -700,11 +861,41 @@ function renderProgress() {
     row.appendChild(el);
   });
 
+  document.getElementById("stat-lessons").textContent = state.completedLessons.length;
   document.getElementById("stat-words").textContent = state.favorites.length;
   document.getElementById("stat-exercises").textContent = state.stats.exercisesCompleted;
   const mins = state.stats.studyMinutes;
   document.getElementById("stat-time").textContent =
     mins >= 60 ? `${Math.floor(mins / 60)}h ${mins % 60}min` : `${mins} min`;
+
+  renderModuleProgressList();
+  if (window.lucide) lucide.createIcons();
+}
+
+function renderModuleProgressList() {
+  const wrap = document.getElementById("module-progress-list");
+  wrap.innerHTML = "";
+  getModules().forEach(mod => {
+    const done = mod.lessons.filter(l => state.completedLessons.includes(l.id)).length;
+    const total = mod.lessons.length;
+    const percent = Math.round((done / total) * 100);
+
+    const row = document.createElement("button");
+    row.type = "button";
+    row.className = `module-progress-row module-${mod.color}`;
+    row.innerHTML = `
+      <span class="module-progress-icon"><i data-lucide="${mod.icon}"></i></span>
+      <span class="module-progress-text">
+        <span class="module-progress-title">
+          <strong>${mod.number}. ${mod.title}</strong>
+          <small>${done}/${total}</small>
+        </span>
+        <span class="module-progress-bar"><span class="module-progress-bar-fill" style="width:${percent}%"></span></span>
+      </span>
+    `;
+    row.addEventListener("click", () => openModule(mod.number));
+    wrap.appendChild(row);
+  });
 }
 
 function markActiveToday() {

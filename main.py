@@ -42,6 +42,11 @@ def api_vocabulary():
     return jsonify(load_json("vocabulary.json"))
 
 
+@app.route("/api/travel")
+def api_travel():
+    return jsonify(load_json("travel.json"))
+
+
 @app.route("/api/exercises/<lesson_id>")
 def api_exercises(lesson_id):
     exercises = load_json("exercises.json")

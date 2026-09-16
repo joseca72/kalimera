@@ -55,8 +55,8 @@
         <strong>Ejercicios</strong>
         <small>Pon a prueba lo aprendido</small>
       </button>
-      <button class="tile" data-nav="vocabulario" data-cat="viaje">
-        <span class="tile-icon tile-icon-green"><i data-lucide="briefcase"></i></span>
+      <button class="tile" data-nav="viajes">
+        <span class="tile-icon tile-icon-green"><i data-lucide="plane"></i></span>
         <strong>Viaje</strong>
         <small>Frases útiles</small>
       </button>
@@ -139,6 +139,78 @@
     <div class="lesson-list" id="practica-modulo-lecciones"></div>
   </section>
 
+
+  <!-- ===================== VIAJES: INICIO ===================== -->
+  <section class="screen" id="screen-viajes">
+    <header class="topbar">
+      <button class="icon-btn back-btn" data-nav="inicio">&#8592;</button>
+      <h2>Viajes</h2>
+      <span class="topbar-spacer"></span>
+    </header>
+
+    <div class="viajes-hero" style="background-image: url('/static/img/viaje-santorini.webp');">
+      <div class="viajes-hero-overlay">
+        <span class="viajes-hero-icon"><i data-lucide="plane"></i></span>
+        <strong>Viajes</strong>
+        <small>Frases útiles para moverte por Grecia y disfrutar sin límites</small>
+      </div>
+    </div>
+
+    <div class="viajes-progress-card">
+      <span class="viajes-progress-icon"><i data-lucide="award"></i></span>
+      <div class="viajes-progress-text">
+        <strong id="viajes-progress-count">0 / 50 frases dominadas</strong>
+        <span class="progress-bar thin" style="margin:6px 0 0;">
+          <span class="progress-bar-fill" id="viajes-progress-fill"></span>
+        </span>
+      </div>
+    </div>
+
+    <div class="viajes-grid" id="viajes-grid"></div>
+
+    <div class="viajes-daily-card" id="viajes-daily-card">
+      <small>Frase del día</small>
+      <strong id="viajes-daily-greek">&nbsp;</strong>
+      <small id="viajes-daily-es">&nbsp;</small>
+    </div>
+  </section>
+
+  <!-- ===================== VIAJES: CATEGORÍA ===================== -->
+  <section class="screen" id="screen-viajes-categoria">
+    <header class="topbar">
+      <button class="icon-btn back-btn" data-nav="viajes"><i data-lucide="arrow-left"></i></button>
+      <h2 id="viajes-cat-titulo">Categoría</h2>
+      <span class="topbar-spacer"></span>
+    </header>
+    <p class="modulo-desc" id="viajes-cat-subtitulo"></p>
+    <div class="viajes-phrase-list" id="viajes-cat-lista"></div>
+  </section>
+
+  <!-- ===================== VIAJES: DETALLE DE FRASE ===================== -->
+  <section class="screen" id="screen-viajes-frase">
+    <header class="topbar">
+      <button class="icon-btn back-btn" id="btn-viajes-frase-back"><i data-lucide="arrow-left"></i></button>
+      <h2>Frase</h2>
+      <span class="topbar-spacer"></span>
+    </header>
+    <div class="phrase-detail-card">
+      <button class="phrase-speak-circle" id="btn-viajes-escuchar" aria-label="Escuchar">
+        <i data-lucide="volume-2"></i>
+      </button>
+      <strong class="phrase-detail-greek" id="viajes-frase-greek">&nbsp;</strong>
+      <span class="phrase-detail-pron" id="viajes-frase-pron">&nbsp;</span>
+      <span class="phrase-detail-es" id="viajes-frase-es">&nbsp;</span>
+    </div>
+    <div class="phrase-detail-actions">
+      <button class="phrase-action-btn" id="btn-viajes-escuchar-2">
+        <i data-lucide="volume-2"></i><small>Escuchar</small>
+      </button>
+      <button class="phrase-action-btn" id="btn-viajes-marcar">
+        <i data-lucide="check-circle"></i><small id="viajes-marcar-label">Marcar</small>
+      </button>
+    </div>
+  </section>
+
   <!-- ===================== VOCABULARIO ===================== -->
   <section class="screen" id="screen-vocabulario">
     <header class="topbar">
@@ -176,23 +248,43 @@
         <strong id="ring-percent">0%</strong>
       </div>
       <div class="ring-desc">
-        <strong id="ring-level">Nivel A1</strong>
-        <small id="ring-sub">0 de 0 lecciones completadas</small>
+        <small class="ring-desc-label">Nivel actual</small>
+        <span class="ring-level-row">
+          <strong id="ring-level">A1.1</strong>
+          <span class="ring-chev">&rsaquo;</span>
+        </span>
+        <span class="level-tag" id="level-tag">Principiante</span>
       </div>
     </div>
 
-    <div class="streak-card">
-      <div class="streak-head">&#128293; Tu racha</div>
-      <div class="streak-days" id="streak-days">
-        <strong id="streak-count">0 días</strong>
-        <small>¡Sigue así!</small>
+    <div class="stats-row">
+      <div class="stat-card">
+        <span class="stat-card-icon"><i data-lucide="book-open"></i></span>
+        <strong id="stat-lessons">0</strong>
+        <small>lecciones completadas</small>
       </div>
+      <div class="stat-card">
+        <span class="stat-card-icon"><i data-lucide="type"></i></span>
+        <strong id="stat-words">0</strong>
+        <small>palabras aprendidas</small>
+      </div>
+      <div class="stat-card">
+        <span class="stat-card-icon"><i data-lucide="flame"></i></span>
+        <strong id="streak-count">0</strong>
+        <small>días de racha</small>
+      </div>
+    </div>
+
+    <h3 class="section-title">Tu progreso por módulos</h3>
+    <div class="module-progress-list" id="module-progress-list"></div>
+
+    <div class="streak-card">
+      <div class="streak-head">&#128293; Racha semanal</div>
       <div class="streak-row" id="streak-row"></div>
     </div>
 
     <div class="stats-card">
-      <h3>Estadísticas</h3>
-      <div class="stat-row"><span>&#128214; Palabras aprendidas</span><strong id="stat-words">0</strong></div>
+      <h3>Más estadísticas</h3>
       <div class="stat-row"><span>&#9989; Ejercicios completados</span><strong id="stat-exercises">0</strong></div>
       <div class="stat-row"><span>&#9201; Tiempo de estudio</span><strong id="stat-time">0 min</strong></div>
     </div>
