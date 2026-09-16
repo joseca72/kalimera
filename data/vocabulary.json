@@ -2543,6 +2543,204 @@
       "pron": "uranós",
       "es": "Cielo",
       "category": "naturaleza"
+    },
+    {
+      "greek": "Ένα τραπέζι για δύο, παρακαλώ",
+      "pron": "Éna trapézi ya dío, parakaló",
+      "es": "Una mesa para dos, por favor",
+      "category": "viaje"
+    },
+    {
+      "greek": "Τον κατάλογο, παρακαλώ",
+      "pron": "Ton katálogo, parakaló",
+      "es": "La carta, por favor",
+      "category": "viaje"
+    },
+    {
+      "greek": "Θα ήθελα...",
+      "pron": "Za íthela...",
+      "es": "Me gustaría...",
+      "category": "viaje"
+    },
+    {
+      "greek": "Είμαι χορτοφάγος",
+      "pron": "Íme jortofágos",
+      "es": "Soy vegetariano/a",
+      "category": "viaje"
+    },
+    {
+      "greek": "Τον λογαριασμό, παρακαλώ",
+      "pron": "Ton logariazmó, parakaló",
+      "es": "La cuenta, por favor",
+      "category": "viaje"
+    },
+    {
+      "greek": "Καλή όρεξη",
+      "pron": "Kalí órexi",
+      "es": "Buen provecho",
+      "category": "viaje"
+    },
+    {
+      "greek": "Στην υγειά μας!",
+      "pron": "Stin iyá mas!",
+      "es": "¡Salud! (brindis)",
+      "category": "viaje"
+    },
+    {
+      "greek": "Πού είναι...;",
+      "pron": "Pu íne...?",
+      "es": "¿Dónde está...?",
+      "category": "viaje"
+    },
+    {
+      "greek": "Πώς πάω στο κέντρο;",
+      "pron": "Pos páo sto kéndro?",
+      "es": "¿Cómo voy al centro?",
+      "category": "viaje"
+    },
+    {
+      "greek": "Ευθεία",
+      "pron": "Efzía",
+      "es": "Todo recto",
+      "category": "viaje"
+    },
+    {
+      "greek": "Δεξιά",
+      "pron": "Deksiá",
+      "es": "A la derecha",
+      "category": "viaje"
+    },
+    {
+      "greek": "Αριστερά",
+      "pron": "Aristerá",
+      "es": "A la izquierda",
+      "category": "viaje"
+    },
+    {
+      "greek": "Χάθηκα",
+      "pron": "Játhika",
+      "es": "Me he perdido",
+      "category": "viaje"
+    },
+    {
+      "greek": "Ένα εισιτήριο, παρακαλώ",
+      "pron": "Éna isitírio, parakaló",
+      "es": "Un billete, por favor",
+      "category": "viaje"
+    },
+    {
+      "greek": "Με επιστροφή",
+      "pron": "Me epistrofí",
+      "es": "De ida y vuelta",
+      "category": "viaje"
+    },
+    {
+      "greek": "Πού είναι η στάση;",
+      "pron": "Pu íne i stási?",
+      "es": "¿Dónde está la parada?",
+      "category": "viaje"
+    },
+    {
+      "greek": "Τι ώρα φεύγει το τρένο;",
+      "pron": "Ti óra févyi to tréno?",
+      "es": "¿A qué hora sale el tren?",
+      "category": "viaje"
+    },
+    {
+      "greek": "Στο αεροδρόμιο, παρακαλώ",
+      "pron": "Sto aerodrómio, parakaló",
+      "es": "Al aeropuerto, por favor",
+      "category": "viaje"
+    },
+    {
+      "greek": "Έχετε δωμάτια;",
+      "pron": "Éjete domátia?",
+      "es": "¿Tienen habitaciones?",
+      "category": "viaje"
+    },
+    {
+      "greek": "Έχω κάνει κράτηση",
+      "pron": "Éjo káni krátisi",
+      "es": "Tengo una reserva",
+      "category": "viaje"
+    },
+    {
+      "greek": "Συμπεριλαμβάνεται το πρωινό;",
+      "pron": "Simberilamvánete to proinó?",
+      "es": "¿Incluye el desayuno?",
+      "category": "viaje"
+    },
+    {
+      "greek": "Έχετε wifi;",
+      "pron": "Éjete wifi?",
+      "es": "¿Tienen wifi?",
+      "category": "viaje"
+    },
+    {
+      "greek": "Τι αξίζει να δω εδώ;",
+      "pron": "Ti axízi na do edó?",
+      "es": "¿Qué merece la pena ver aquí?",
+      "category": "viaje"
+    },
+    {
+      "greek": "Μπορώ να βγάλω φωτογραφία;",
+      "pron": "Boró na vgálo fotografía?",
+      "es": "¿Puedo hacer una foto?",
+      "category": "viaje"
+    },
+    {
+      "greek": "Καλό ταξίδι",
+      "pron": "Kaló taxídi",
+      "es": "Buen viaje",
+      "category": "viaje"
+    },
+    {
+      "greek": "Πόσο κάνει αυτό;",
+      "pron": "Póso káni aftó?",
+      "es": "¿Cuánto cuesta esto?",
+      "category": "viaje"
+    },
+    {
+      "greek": "Δέχεστε κάρτα;",
+      "pron": "Déjeste kárta?",
+      "es": "¿Aceptan tarjeta?",
+      "category": "viaje"
+    },
+    {
+      "greek": "Πού είναι η τουαλέτα;",
+      "pron": "Pu íne i tualéta?",
+      "es": "¿Dónde está el baño?",
+      "category": "viaje"
+    },
+    {
+      "greek": "Μπορείτε να με βοηθήσετε;",
+      "pron": "Boríte na me voizísete?",
+      "es": "¿Puede ayudarme?",
+      "category": "viaje"
+    },
+    {
+      "greek": "Δεν καταλαβαίνω",
+      "pron": "Den katalavéno",
+      "es": "No entiendo",
+      "category": "viaje"
+    },
+    {
+      "greek": "Μιλάτε αγγλικά;",
+      "pron": "Miláte angliká?",
+      "es": "¿Habla inglés?",
+      "category": "viaje"
+    },
+    {
+      "greek": "Βοήθεια!",
+      "pron": "Voízia!",
+      "es": "¡Ayuda!",
+      "category": "viaje"
+    },
+    {
+      "greek": "Πού είναι ο σταθμός;",
+      "pron": "Pu íne o stazmós?",
+      "es": "¿Dónde está la estación?",
+      "category": "viaje"
     }
   ]
 }

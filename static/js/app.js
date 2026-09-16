@@ -52,7 +52,7 @@ document.addEventListener("click", (e) => {
   const navEl = e.target.closest("[data-nav]");
   if (!navEl) return;
   if (navEl.dataset.cat === "viaje") {
-    pendingVocabCats = ["transporte", "lugares"];
+    pendingVocabCats = ["viaje"];
     vocabFilter = "temas";
     document.querySelectorAll("#vocab-tabs .tab").forEach(t => t.classList.remove("active"));
     document.querySelector('#vocab-tabs .tab[data-filter="temas"]').classList.add("active");
@@ -442,6 +442,10 @@ const CATEGORY_META = {
   "saludos": {
     "label": "Saludos",
     "icon": "hand"
+  },
+  "viaje": {
+    "label": "Viaje",
+    "icon": "plane"
   },
   "basico": {
     "label": "Básico",

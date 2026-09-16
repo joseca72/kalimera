@@ -42,6 +42,26 @@ body{
   overflow-x:hidden;
 }
 
+/* ---------- Quitar el resaltado táctil feo y poner un efecto sutil ---------- */
+*{
+  -webkit-tap-highlight-color: transparent;
+}
+button{ outline: none; }
+button:focus-visible{
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+.nav-item, .tile, .module-card, .lesson-item, .vocab-cat-head,
+.continue-card, .icon-btn, .tab, .exercise-option, .settings-item-btn{
+  transition: transform .12s ease;
+}
+.nav-item:active, .tile:active, .module-card:active, .lesson-item:active,
+.vocab-cat-head:active, .continue-card:active, .icon-btn:active,
+.tab:active, .exercise-option:active, .settings-item-btn:active{
+  transform: scale(0.96);
+}
+
 /* ---------- shared ---------- */
 .screen{ display:none; padding: 0 20px 20px; animation: fadeIn .18s ease; }
 .screen.active{ display:block; }
@@ -610,32 +630,9 @@ body{
   padding: 10px 0 max(10px, env(safe-area-inset-bottom));
 }
 .nav-item{
-  background:none;
-  border:none;
-  outline:none;
-  -webkit-tap-highlight-color: transparent;
-  user-select: none;
-  color: var(--text-faint);
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  gap:3px;
-  font-family:inherit;
-  font-size:.68rem;
-  cursor:pointer;
-  transition: transform 0.15s ease, opacity 0.15s ease;
-}
-
-.nav-item:focus,
-.nav-item:focus-visible,
-.nav-item:active{
-  outline: none;
-  box-shadow: none;
-}
-
-.nav-item:active{
-  transform: scale(0.92);
-  opacity: 0.8;
+  background:none; border:none; color: var(--text-faint);
+  display:flex; flex-direction:column; align-items:center; gap:3px;
+  font-family:inherit; font-size:.68rem; cursor:pointer;
 }
 .nav-item i{ width:22px; height:22px; stroke-width:2; }
 .nav-item.active{ color: var(--blue); }
