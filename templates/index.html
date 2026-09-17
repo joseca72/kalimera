@@ -201,13 +201,23 @@
       <span class="phrase-detail-pron" id="viajes-frase-pron">&nbsp;</span>
       <span class="phrase-detail-es" id="viajes-frase-es">&nbsp;</span>
     </div>
-    <div class="phrase-detail-actions">
+    <div class="phrase-detail-actions phrase-detail-actions-3">
       <button class="phrase-action-btn" id="btn-viajes-escuchar-2">
         <i data-lucide="volume-2"></i><small>Escuchar</small>
+      </button>
+      <button class="phrase-action-btn" id="btn-viajes-pronunciar">
+        <i data-lucide="mic"></i><small id="viajes-pronunciar-label">Pronunciar</small>
       </button>
       <button class="phrase-action-btn" id="btn-viajes-marcar">
         <i data-lucide="check-circle"></i><small id="viajes-marcar-label">Marcar</small>
       </button>
+    </div>
+    <p class="pronun-hint">Disponible en Chrome/Edge (ordenador o Android)</p>
+
+    <div class="pronun-result" id="pronun-result" hidden>
+      <strong id="pronun-result-title">&nbsp;</strong>
+      <p class="pronun-result-detail" id="pronun-result-detail"></p>
+      <button class="btn-primary" id="btn-pronun-retry">Intentar de nuevo</button>
     </div>
   </section>
 

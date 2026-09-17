@@ -786,6 +786,7 @@ function openViajesFrase(catId, index) {
   document.getElementById("viajes-frase-pron").textContent = phrase.pron;
   document.getElementById("viajes-frase-es").textContent = phrase.es;
   updateMarcarButton();
+  hidePronunResult();
 
   goTo("viajes-frase");
 }
@@ -817,6 +818,140 @@ document.getElementById("btn-viajes-marcar").addEventListener("click", async () 
   }
   await saveState();
   updateMarcarButton();
+});
+
+// ---------------- Pronunciación (transcripción + comparación de texto) ----------------
+// No usa Azure Pronunciation Assessment: el griego (el-GR) no está confirmado como
+// soportado por esa función en concreto. En su lugar, transcribimos lo que dice el
+// usuario con el reconocimiento de voz del propio navegador y comparamos el texto
+// con la frase esperada. Es una comprobación aproximada de las palabras, no una
+// puntuación fonética real — y así lo decimos en la interfaz, sin dar una falsa
+// sensación de precisión.
+const PRONUNCIATION_THRESHOLDS = { excellent: 0.8, good: 0.55 };
+
+function normalizeGreek(text) {
+  return text
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")   // quita tildes/diacríticos
+    .replace(/[^\u03b1-\u03c9\s]/g, "") // solo letras griegas y espacios
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function levenshtein(a, b) {
+  const dp = [];
+  for (let i = 0; i <= a.length; i++) dp.push([i]);
+  for (let j = 1; j <= b.length; j++) dp[0][j] = j;
+  for (let i = 1; i <= a.length; i++) {
+    for (let j = 1; j <= b.length; j++) {
+      dp[i][j] = a[i - 1] === b[j - 1]
+        ? dp[i - 1][j - 1]
+        : 1 + Math.min(dp[i - 1][j], dp[i][j - 1], dp[i - 1][j - 1]);
+    }
+  }
+  return dp[a.length][b.length];
+}
+
+function textSimilarity(a, b) {
+  const maxLen = Math.max(a.length, b.length);
+  if (maxLen === 0) return 1;
+  return 1 - levenshtein(a, b) / maxLen;
+}
+
+function getSpeechRecognition() {
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SR) return null;
+  const rec = new SR();
+  rec.lang = "el-GR";
+  rec.interimResults = false;
+  rec.maxAlternatives = 1;
+  return rec;
+}
+
+function showPronunResult(kind, title, detail) {
+  const box = document.getElementById("pronun-result");
+  box.hidden = false;
+  box.className = "pronun-result pronun-" + kind;
+  document.getElementById("pronun-result-title").textContent = title;
+  document.getElementById("pronun-result-detail").textContent = detail;
+}
+
+function hidePronunResult() {
+  document.getElementById("pronun-result").hidden = true;
+}
+
+function evaluatePronunciation(heard, expected) {
+  const a = normalizeGreek(heard);
+  const b = normalizeGreek(expected);
+  if (!a) {
+    showPronunResult("bad", "No he podido entenderte",
+      "Inténtalo otra vez, hablando un poco más alto y claro.");
+    return;
+  }
+  const score = textSimilarity(a, b);
+  if (score >= PRONUNCIATION_THRESHOLDS.excellent) {
+    showPronunResult("good", "🟢 ¡Muy bien!", `Has dicho: "${heard}"`);
+  } else if (score >= PRONUNCIATION_THRESHOLDS.good) {
+    showPronunResult("ok", "🟡 Casi",
+      `Has dicho: "${heard}" — la frase es "${expected}"`);
+  } else {
+    showPronunResult("bad", "🔴 Inténtalo de nuevo",
+      `Has dicho: "${heard}" — no se parece mucho a "${expected}"`);
+  }
+}
+
+document.getElementById("btn-viajes-pronunciar").addEventListener("click", () => {
+  const btn = document.getElementById("btn-viajes-pronunciar");
+  const label = document.getElementById("viajes-pronunciar-label");
+  const rec = getSpeechRecognition();
+
+  if (!rec) {
+    showPronunResult("bad", "No disponible",
+      "Tu navegador no admite reconocimiento de voz. Prueba desde Chrome o Edge, en ordenador o Android.");
+    return;
+  }
+
+  hidePronunResult();
+  btn.disabled = true;
+  label.textContent = "Escuchando…";
+
+  const expected = document.getElementById("viajes-frase-greek").textContent;
+  let done = false;
+  const safety = setTimeout(() => { if (!done) rec.stop(); }, 8000);
+
+  rec.onresult = (e) => {
+    done = true;
+    clearTimeout(safety);
+    evaluatePronunciation(e.results[0][0].transcript, expected);
+  };
+  rec.onerror = (e) => {
+    done = true;
+    clearTimeout(safety);
+    const messages = {
+      "not-allowed": "Necesitamos acceso al micrófono para practicar la pronunciación.",
+      "service-not-allowed": "Necesitamos acceso al micrófono para practicar la pronunciación.",
+      "no-speech": "No he podido entenderte. Inténtalo otra vez.",
+      "audio-capture": "No se ha detectado ningún micrófono.",
+      "network": "Fallo de red. Comprueba tu conexión e inténtalo de nuevo."
+    };
+    showPronunResult("bad", "Vaya…", messages[e.error] || "Ha ocurrido un error. Inténtalo de nuevo.");
+  };
+  rec.onend = () => {
+    label.textContent = "Pronunciar";
+    btn.disabled = false;
+  };
+
+  try {
+    rec.start();
+  } catch (err) {
+    label.textContent = "Pronunciar";
+    btn.disabled = false;
+  }
+});
+
+document.getElementById("btn-pronun-retry").addEventListener("click", () => {
+  document.getElementById("btn-viajes-pronunciar").click();
 });
 
 document.getElementById("btn-viajes-frase-back").addEventListener("click", () => {

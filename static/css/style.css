@@ -520,6 +520,39 @@ button:focus-visible{
 .phrase-action-btn.active i{ color: var(--success); }
 .phrase-action-btn.active small{ color: var(--success); }
 
+/* ---------- Viajes: pronunciación ---------- */
+.phrase-detail-actions-3{ grid-template-columns: 1fr 1fr 1fr; }
+.pronun-hint{
+  text-align:center;
+  color: var(--text-faint);
+  font-size:.74rem;
+  margin-top:8px;
+}
+
+.pronun-result{
+  margin-top:16px;
+  background: var(--bg-elev);
+  border:1px solid var(--border);
+  border-radius: var(--radius);
+  padding:18px;
+  text-align:center;
+  display:flex; flex-direction:column; align-items:center; gap:10px;
+}
+.pronun-result strong{ font-size:1.15rem; }
+.pronun-result-detail{
+  color: var(--text-dim);
+  font-size:.88rem;
+  line-height:1.5;
+}
+.pronun-result .btn-primary{ margin-top:4px; }
+
+.pronun-good{ border-color: var(--success); background: var(--success-bg); }
+.pronun-good strong{ color: var(--success); }
+.pronun-ok{ border-color: #f0b23c; background: #3a2f12; }
+.pronun-ok strong{ color: #f0b23c; }
+.pronun-bad{ border-color:#e0475c; background:#3a1620; }
+.pronun-bad strong{ color:#ff8a97; }
+
 /* ---------- Vocabulario ---------- */
 .tabs{ display:flex; gap:8px; margin-bottom:14px; }
 .tab{
