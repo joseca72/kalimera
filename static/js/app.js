@@ -378,6 +378,15 @@ function startExercises(exercises) {
   goTo("ejercicio");
 }
 
+function shuffle(array) {
+  const a = array.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
 function renderExercise() {
   const total = currentExerciseList.length;
   const ex = currentExerciseList[currentExerciseIndex];
@@ -393,20 +402,28 @@ function renderExercise() {
   const nextBtn = document.getElementById("btn-exercise-siguiente");
   nextBtn.disabled = true;
 
-  ex.options.forEach((opt, i) => {
+  // Barajamos las opciones cada vez que se abre el ejercicio, para que la
+  // posición de la respuesta correcta no sea siempre la misma y no se
+  // pueda memorizar por sitio en vez de por contenido.
+  const shuffled = shuffle(
+    ex.options.map((opt, i) => ({ text: opt, correct: i === ex.correct }))
+  );
+
+  shuffled.forEach((item) => {
     const btn = document.createElement("button");
     btn.className = "exercise-option";
-    btn.textContent = opt;
+    btn.textContent = item.text;
     btn.addEventListener("click", () => {
       if (btn.classList.contains("locked-choice")) return;
       document.querySelectorAll(".exercise-option").forEach(b => {
         b.classList.add("locked-choice");
       });
-      if (i === ex.correct) {
+      if (item.correct) {
         btn.classList.add("correct");
       } else {
         btn.classList.add("wrong");
-        optsWrap.children[ex.correct].classList.add("correct");
+        const correctIndex = shuffled.findIndex(it => it.correct);
+        optsWrap.children[correctIndex].classList.add("correct");
       }
       nextBtn.disabled = false;
     });
