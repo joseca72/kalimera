@@ -541,10 +541,20 @@ button:focus-visible{
   padding:16px;
   display:flex; flex-direction:column; gap:4px;
   cursor:pointer;
+  position:relative;
+  overflow:hidden;
 }
 .viajes-daily-card small:first-child{ color:#9db8e8; font-size:.72rem; text-transform:uppercase; letter-spacing:.04em; }
-.viajes-daily-card strong{ font-size:1.05rem; }
+.viajes-daily-card strong{ font-size:1.05rem; padding-right:56px; }
 .viajes-daily-card small:last-child{ color:#dbe6ff; }
+.mati-charm{
+  position:absolute;
+  top:10px; right:10px;
+  width:46px; height:46px;
+  border-radius:50%;
+  box-shadow:0 2px 8px rgba(0,0,0,.4);
+  pointer-events:none;
+}
 
 .viajes-phrase-list{ display:flex; flex-direction:column; gap:10px; }
 .viajes-phrase-row{ cursor:pointer; }
