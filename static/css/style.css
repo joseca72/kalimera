@@ -393,6 +393,76 @@ button:focus-visible{
 .phrase-pron{ color: var(--blue); font-size:.8rem; }
 .phrase-es{ color: var(--text-dim); font-size:.82rem; }
 
+/* ---------- Ejercicios: escucha, traducir, ordenar ---------- */
+.exercise-listen-circle{
+  width:64px; height:64px; border-radius:50%;
+  background: var(--blue);
+  border:none;
+  display:flex; align-items:center; justify-content:center;
+  cursor:pointer;
+  margin: 8px auto 24px;
+}
+.exercise-listen-circle i{ width:28px; height:28px; color:#fff; }
+
+.exercise-translate-source{
+  font-size:1.3rem;
+  font-weight:700;
+  margin-bottom:16px;
+}
+.exercise-translate-input{
+  width:100%;
+  background: var(--bg-elev);
+  border:2px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding:14px 16px;
+  color: var(--text);
+  font-family:inherit;
+  font-size:1rem;
+  outline:none;
+  margin-bottom:14px;
+}
+.exercise-translate-input:focus{ border-color: var(--blue); }
+.exercise-translate-input.correct{ border-color: var(--success); background: var(--success-bg); }
+.exercise-translate-input.wrong{ border-color:#e0475c; background:#3a1620; }
+
+.exercise-check-btn{ width:100%; }
+.exercise-translate-feedback{
+  margin-top:12px;
+  font-size:.9rem;
+  min-height:1.3em;
+}
+.exercise-translate-feedback.good{ color: var(--success); }
+.exercise-translate-feedback.bad{ color:#ff8a97; }
+
+.arrange-answer-strip{
+  display:flex; flex-wrap:wrap; gap:8px;
+  min-height:48px;
+  background: var(--bg-elev);
+  border:2px dashed var(--border);
+  border-radius: var(--radius-sm);
+  padding:10px;
+  margin-bottom:14px;
+}
+.arrange-answer-strip.correct{ border-color: var(--success); border-style:solid; }
+.arrange-answer-strip.wrong{ border-color:#e0475c; border-style:solid; }
+
+.arrange-word-bank{
+  display:flex; flex-wrap:wrap; gap:8px;
+  margin-bottom:16px;
+}
+.arrange-tile{
+  background: var(--bg-elev-2);
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:10px 14px;
+  color: var(--text);
+  font-family:inherit;
+  font-size:.95rem;
+  cursor:pointer;
+}
+.arrange-tile.placed{ background: var(--blue-dim); border-color: var(--blue); }
+.arrange-tile:disabled{ opacity:.7; cursor:default; }
+
 /* ---------- Ejercicio ---------- */
 .exercise-prompt{ color: var(--text-dim); font-size:.9rem; margin-bottom:6px; }
 .exercise-phrase{ font-size:1.3rem; font-weight:700; margin-bottom:20px; }

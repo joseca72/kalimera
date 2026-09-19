@@ -144,6 +144,57 @@
         "Αντίο"
       ],
       "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Καλησπέρα",
+      "options": [
+        "Buenas tardes",
+        "Hola (formal / a varias personas)",
+        "Buenas noches",
+        "¿Qué tal? / ¿Cómo estás?"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Καλά, εσύ;",
+      "options": [
+        "Bien, ¿y tú?",
+        "¿Qué tal? / ¿Cómo estás?",
+        "Hola (formal / a varias personas)",
+        "Buenas noches"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "Καλησπέρα",
+      "direction": "el_to_es",
+      "accepted": [
+        "Buenas tardes"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "Bien, ¿y tú?",
+      "direction": "es_to_el",
+      "accepted": [
+        "Καλά, εσύ;"
+      ]
+    },
+    {
+      "type": "arrange",
+      "prompt": "Ordena la frase:",
+      "translation": "Bien, ¿y tú?",
+      "words": [
+        "Καλά,",
+        "εσύ;"
+      ]
     }
   ],
   "pronunciacion": [
@@ -236,6 +287,58 @@
         "Χάρηκα πολύ"
       ],
       "correct": 2
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Πόσα χρόνων είσαι;",
+      "options": [
+        "¿Cuántos años tienes?",
+        "Mucho gusto",
+        "Me llamo...",
+        "Encantado/a"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Με λένε...",
+      "options": [
+        "Me llamo...",
+        "Soy de España",
+        "Mucho gusto",
+        "Tengo ... años"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "Πόσα χρόνων είσαι;",
+      "direction": "el_to_es",
+      "accepted": [
+        "¿Cuántos años tienes?"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "Me llamo...",
+      "direction": "es_to_el",
+      "accepted": [
+        "Με λένε..."
+      ]
+    },
+    {
+      "type": "arrange",
+      "prompt": "Ordena la frase:",
+      "translation": "¿Cuántos años tienes?",
+      "words": [
+        "Πόσα",
+        "χρόνων",
+        "είσαι;"
+      ]
     }
   ],
   "preguntas_basicas": [
@@ -282,6 +385,48 @@
         "¿Cuánto?"
       ],
       "correct": 1
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Πότε;",
+      "options": [
+        "¿Cuándo?",
+        "¿Dónde?",
+        "¿Cuánto?",
+        "¿Cómo?"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Πόσο;",
+      "options": [
+        "¿Cuánto?",
+        "¿Cuál?",
+        "¿Por qué?",
+        "¿Cómo?"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "Πότε;",
+      "direction": "el_to_es",
+      "accepted": [
+        "¿Cuándo?"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "¿Cuánto?",
+      "direction": "es_to_el",
+      "accepted": [
+        "Πόσο;"
+      ]
     }
   ],
   "numeros": [
@@ -328,6 +473,58 @@
         "είκοσι"
       ],
       "correct": 2
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Πόσα χρόνων είσαι;",
+      "options": [
+        "¿Cuántos años tienes?",
+        "Tengo veinticinco años",
+        "Cuesta diez euros",
+        "¿Cuánto cuesta?"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Είμαι είκοσι πέντε χρονών",
+      "options": [
+        "Tengo veinticinco años",
+        "¿Cuántos años tienes?",
+        "¿Cuánto cuesta?",
+        "Cuesta diez euros"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "Πόσα χρόνων είσαι;",
+      "direction": "el_to_es",
+      "accepted": [
+        "¿Cuántos años tienes?"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "Tengo veinticinco años",
+      "direction": "es_to_el",
+      "accepted": [
+        "Είμαι είκοσι πέντε χρονών"
+      ]
+    },
+    {
+      "type": "arrange",
+      "prompt": "Ordena la frase:",
+      "translation": "¿Cuántos años tienes?",
+      "words": [
+        "Πόσα",
+        "χρόνων",
+        "είσαι;"
+      ]
     }
   ],
   "genero_articulos": [
@@ -466,6 +663,57 @@
         "το σπίτι μας"
       ],
       "correct": 1
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "εμείς (emís)",
+      "options": [
+        "nosotros",
+        "él / ella / ello",
+        "tú",
+        "vosotros"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "αυτοί/αυτές/αυτά (aftí/aftés/aftá)",
+      "options": [
+        "ellos / ellas",
+        "nosotros",
+        "vosotros",
+        "tú"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "εμείς (emís)",
+      "direction": "el_to_es",
+      "accepted": [
+        "nosotros"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "ellos / ellas",
+      "direction": "es_to_el",
+      "accepted": [
+        "αυτοί/αυτές/αυτά (aftí/aftés/aftá)"
+      ]
+    },
+    {
+      "type": "arrange",
+      "prompt": "Ordena la frase:",
+      "translation": "nosotros",
+      "words": [
+        "εμείς",
+        "(emís)"
+      ]
     }
   ],
   "presente": [
@@ -834,6 +1082,58 @@
         "Αυτό το μου βιβλίο"
       ],
       "correct": 1
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Ποιανού είναι αυτό;",
+      "options": [
+        "¿De quién es esto?",
+        "Es mío",
+        "Este es mi libro",
+        "Son nuestros"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Είναι δικό του/της",
+      "options": [
+        "Es de él/de ella",
+        "Es tuyo",
+        "Son nuestros",
+        "¿De quién es esto?"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "Ποιανού είναι αυτό;",
+      "direction": "el_to_es",
+      "accepted": [
+        "¿De quién es esto?"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "Es de él/de ella",
+      "direction": "es_to_el",
+      "accepted": [
+        "Είναι δικό του/της"
+      ]
+    },
+    {
+      "type": "arrange",
+      "prompt": "Ordena la frase:",
+      "translation": "¿De quién es esto?",
+      "words": [
+        "Ποιανού",
+        "είναι",
+        "αυτό;"
+      ]
     }
   ],
   "preposiciones": [
@@ -880,6 +1180,57 @@
         "τον"
       ],
       "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "πάνω",
+      "options": [
+        "encima / arriba",
+        "fuera",
+        "dentro",
+        "delante"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "έξω",
+      "options": [
+        "fuera",
+        "delante",
+        "al lado",
+        "encima / arriba"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "πάνω",
+      "direction": "el_to_es",
+      "accepted": [
+        "encima / arriba"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "fuera",
+      "direction": "es_to_el",
+      "accepted": [
+        "έξω"
+      ]
+    },
+    {
+      "type": "arrange",
+      "prompt": "Ordena la frase:",
+      "translation": "en casa",
+      "words": [
+        "στο",
+        "σπίτι"
+      ]
     }
   ],
   "hora_fechas": [
@@ -926,6 +1277,58 @@
         "Σάββατο"
       ],
       "correct": 1
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Τι ώρα είναι;",
+      "options": [
+        "¿Qué hora es?",
+        "y cuarto",
+        "Lunes",
+        "Viernes"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Τρίτη",
+      "options": [
+        "Martes",
+        "Domingo",
+        "y cuarto",
+        "y media"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "Τι ώρα είναι;",
+      "direction": "el_to_es",
+      "accepted": [
+        "¿Qué hora es?"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "Martes",
+      "direction": "es_to_el",
+      "accepted": [
+        "Τρίτη"
+      ]
+    },
+    {
+      "type": "arrange",
+      "prompt": "Ordena la frase:",
+      "translation": "¿Qué hora es?",
+      "words": [
+        "Τι",
+        "ώρα",
+        "είναι;"
+      ]
     }
   ],
   "compras_dinero": [
@@ -972,6 +1375,58 @@
         "Είναι πολύ μεγάλο"
       ],
       "correct": 1
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Θα το πάρω",
+      "options": [
+        "Me lo llevo",
+        "¿Cuánto cuesta esto?",
+        "¿Puedo cambiarlo?",
+        "¿Tiene algo más barato?"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Μόνο μετρητά",
+      "options": [
+        "Solo efectivo",
+        "Es muy caro",
+        "El recibo, por favor",
+        "¿Tiene algo más barato?"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "Θα το πάρω",
+      "direction": "el_to_es",
+      "accepted": [
+        "Me lo llevo"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "Solo efectivo",
+      "direction": "es_to_el",
+      "accepted": [
+        "Μόνο μετρητά"
+      ]
+    },
+    {
+      "type": "arrange",
+      "prompt": "Ordena la frase:",
+      "translation": "Me lo llevo",
+      "words": [
+        "Θα",
+        "το",
+        "πάρω"
+      ]
     }
   ],
   "restaurante_cafeteria": [
@@ -1018,6 +1473,58 @@
         "Ήταν νόστιμο"
       ],
       "correct": 1
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Τον κατάλογο, παρακαλώ",
+      "options": [
+        "La carta, por favor",
+        "Una mesa para dos, por favor",
+        "Me gustaría...",
+        "La cuenta, por favor"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Είμαι χορτοφάγος",
+      "options": [
+        "Soy vegetariano/a",
+        "Sin azúcar",
+        "Me gustaría...",
+        "La cuenta, por favor"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "Τον κατάλογο, παρακαλώ",
+      "direction": "el_to_es",
+      "accepted": [
+        "La carta, por favor"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "Soy vegetariano/a",
+      "direction": "es_to_el",
+      "accepted": [
+        "Είμαι χορτοφάγος"
+      ]
+    },
+    {
+      "type": "arrange",
+      "prompt": "Ordena la frase:",
+      "translation": "La carta, por favor",
+      "words": [
+        "Τον",
+        "κατάλογο,",
+        "παρακαλώ"
+      ]
     }
   ],
   "casa": [
@@ -1064,6 +1571,57 @@
         "οι"
       ],
       "correct": 2
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "το μπάνιο",
+      "options": [
+        "el baño",
+        "la habitación",
+        "la ventana",
+        "el salón"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "το σαλόνι",
+      "options": [
+        "el salón",
+        "la mesa",
+        "la silla",
+        "la casa"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "το μπάνιο",
+      "direction": "el_to_es",
+      "accepted": [
+        "el baño"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "el salón",
+      "direction": "es_to_el",
+      "accepted": [
+        "το σαλόνι"
+      ]
+    },
+    {
+      "type": "arrange",
+      "prompt": "Ordena la frase:",
+      "translation": "el baño",
+      "words": [
+        "το",
+        "μπάνιο"
+      ]
     }
   ],
   "familia": [
@@ -1110,6 +1668,57 @@
         "¿Tienes familia?"
       ],
       "correct": 1
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Είσαι παντρεμένος;",
+      "options": [
+        "¿Estás casado?",
+        "el abuelo",
+        "el padre",
+        "la abuela"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "η οικογένεια",
+      "options": [
+        "la familia",
+        "mi mujer",
+        "la hermana",
+        "la abuela"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "Είσαι παντρεμένος;",
+      "direction": "el_to_es",
+      "accepted": [
+        "¿Estás casado?"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "la familia",
+      "direction": "es_to_el",
+      "accepted": [
+        "η οικογένεια"
+      ]
+    },
+    {
+      "type": "arrange",
+      "prompt": "Ordena la frase:",
+      "translation": "¿Estás casado?",
+      "words": [
+        "Είσαι",
+        "παντρεμένος;"
+      ]
     }
   ],
   "ciudad": [
@@ -1156,6 +1765,57 @@
         "un adjetivo"
       ],
       "correct": 1
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "το ξενοδοχείο",
+      "options": [
+        "el hotel",
+        "el museo",
+        "la farmacia",
+        "la iglesia"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "ο δρόμος",
+      "options": [
+        "la calle",
+        "la iglesia",
+        "el banco",
+        "el mercado"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "το ξενοδοχείο",
+      "direction": "el_to_es",
+      "accepted": [
+        "el hotel"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "la calle",
+      "direction": "es_to_el",
+      "accepted": [
+        "ο δρόμος"
+      ]
+    },
+    {
+      "type": "arrange",
+      "prompt": "Ordena la frase:",
+      "translation": "el hotel",
+      "words": [
+        "το",
+        "ξενοδοχείο"
+      ]
     }
   ],
   "direcciones": [
@@ -1202,6 +1862,57 @@
         "Τι ώρα είναι;"
       ],
       "correct": 1
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Πού είναι...;",
+      "options": [
+        "¿Dónde está...?",
+        "¿Está lejos?",
+        "A la izquierda",
+        "Todo recto"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Δεξιά",
+      "options": [
+        "A la derecha",
+        "A la izquierda",
+        "Me he perdido",
+        "¿Dónde está...?"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "Πού είναι...;",
+      "direction": "el_to_es",
+      "accepted": [
+        "¿Dónde está...?"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "A la derecha",
+      "direction": "es_to_el",
+      "accepted": [
+        "Δεξιά"
+      ]
+    },
+    {
+      "type": "arrange",
+      "prompt": "Ordena la frase:",
+      "translation": "¿Dónde está...?",
+      "words": [
+        "Πού",
+        "είναι...;"
+      ]
     }
   ],
   "transporte": [
@@ -1248,6 +1959,57 @@
         "Με επιστροφή"
       ],
       "correct": 1
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Το μετρό",
+      "options": [
+        "El metro",
+        "El taxi",
+        "¿Dónde está la parada?",
+        "El barco / ferry"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Με επιστροφή",
+      "options": [
+        "De ida y vuelta",
+        "El taxi",
+        "El metro",
+        "¿Dónde está la parada?"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "Το μετρό",
+      "direction": "el_to_es",
+      "accepted": [
+        "El metro"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "De ida y vuelta",
+      "direction": "es_to_el",
+      "accepted": [
+        "Με επιστροφή"
+      ]
+    },
+    {
+      "type": "arrange",
+      "prompt": "Ordena la frase:",
+      "translation": "El metro",
+      "words": [
+        "Το",
+        "μετρό"
+      ]
     }
   ],
   "viajes": [
@@ -1294,6 +2056,60 @@
         "Έχετε δωμάτια;"
       ],
       "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Τι αξίζει να δω εδώ;",
+      "options": [
+        "¿Qué merece la pena ver aquí?",
+        "¿Cuánto cuesta la entrada?",
+        "¿Incluye el desayuno?",
+        "¿Tienen wifi?"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Συμπεριλαμβάνεται το πρωινό;",
+      "options": [
+        "¿Incluye el desayuno?",
+        "¿Tienen wifi?",
+        "¿Tienen habitaciones?",
+        "Para dos noches"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "Τι αξίζει να δω εδώ;",
+      "direction": "el_to_es",
+      "accepted": [
+        "¿Qué merece la pena ver aquí?"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "¿Incluye el desayuno?",
+      "direction": "es_to_el",
+      "accepted": [
+        "Συμπεριλαμβάνεται το πρωινό;"
+      ]
+    },
+    {
+      "type": "arrange",
+      "prompt": "Ordena la frase:",
+      "translation": "¿Qué merece la pena ver aquí?",
+      "words": [
+        "Τι",
+        "αξίζει",
+        "να",
+        "δω",
+        "εδώ;"
+      ]
     }
   ],
   "na_verbo": [
@@ -1340,6 +2156,58 @@
         "Μπορώ φύγω"
       ],
       "correct": 1
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Πάω να δω",
+      "options": [
+        "Voy a ver",
+        "Sé cocinar",
+        "¿Quieres comer?",
+        "Tengo que irme"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Μπορώ να βοηθήσω",
+      "options": [
+        "Puedo ayudar",
+        "Tengo que irme",
+        "Sé cocinar",
+        "¿Quieres comer?"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "Πάω να δω",
+      "direction": "el_to_es",
+      "accepted": [
+        "Voy a ver"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "Puedo ayudar",
+      "direction": "es_to_el",
+      "accepted": [
+        "Μπορώ να βοηθήσω"
+      ]
+    },
+    {
+      "type": "arrange",
+      "prompt": "Ordena la frase:",
+      "translation": "Voy a ver",
+      "words": [
+        "Πάω",
+        "να",
+        "δω"
+      ]
     }
   ],
   "aoristo": [
@@ -1662,6 +2530,48 @@
         "antes de"
       ],
       "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "όταν",
+      "options": [
+        "cuando",
+        "es decir",
+        "antes de",
+        "después de"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "αν",
+      "options": [
+        "si (condicional)",
+        "sin embargo",
+        "entonces / pues",
+        "porque / dado que"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "όταν",
+      "direction": "el_to_es",
+      "accepted": [
+        "cuando"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "si (condicional)",
+      "direction": "es_to_el",
+      "accepted": [
+        "αν"
+      ]
     }
   ],
   "comparativos": [
@@ -1754,6 +2664,60 @@
         "Perdón"
       ],
       "correct": 1
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Ακριβώς",
+      "options": [
+        "Exacto",
+        "Perdón, no he entendido",
+        "No sé",
+        "¿Verdad? / ¿Correcto?"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Πώς το λες στα ελληνικά;",
+      "options": [
+        "¿Cómo se dice en griego?",
+        "¿Qué significa esto?",
+        "Por supuesto",
+        "No sé"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "Ακριβώς",
+      "direction": "el_to_es",
+      "accepted": [
+        "Exacto"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "¿Cómo se dice en griego?",
+      "direction": "es_to_el",
+      "accepted": [
+        "Πώς το λες στα ελληνικά;"
+      ]
+    },
+    {
+      "type": "arrange",
+      "prompt": "Ordena la frase:",
+      "translation": "¿Cómo se dice en griego?",
+      "words": [
+        "Πώς",
+        "το",
+        "λες",
+        "στα",
+        "ελληνικά;"
+      ]
     }
   ],
   "expresiones_frecuentes": [
@@ -1800,6 +2764,57 @@
         "No puedo"
       ],
       "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Καλή τύχη",
+      "options": [
+        "Buena suerte",
+        "¡Venga! / ¡Dime! (también al contestar el teléfono)",
+        "¿Qué dices? / ¿En serio?",
+        "Qué le vamos a hacer"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Έλα!",
+      "options": [
+        "¡Venga! / ¡Dime! (también al contestar el teléfono)",
+        "Buena suerte",
+        "Vale / de acuerdo",
+        "Qué le vamos a hacer"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "Καλή τύχη",
+      "direction": "el_to_es",
+      "accepted": [
+        "Buena suerte"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "¡Venga! / ¡Dime! (también al contestar el teléfono)",
+      "direction": "es_to_el",
+      "accepted": [
+        "Έλα!"
+      ]
+    },
+    {
+      "type": "arrange",
+      "prompt": "Ordena la frase:",
+      "translation": "Buena suerte",
+      "words": [
+        "Καλή",
+        "τύχη"
+      ]
     }
   ],
   "griego_coloquial": [
@@ -1846,6 +2861,57 @@
         "Qué caro"
       ],
       "correct": 1
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Σοβαρά;",
+      "options": [
+        "¿En serio?",
+        "¡Venga ya! / ¡Anda!",
+        "¡Perfecto! / ¡Genial!",
+        "Estupendo / genial"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Τέλεια!",
+      "options": [
+        "¡Perfecto! / ¡Genial!",
+        "Bien hecho",
+        "¿Qué pasa? / ¿Qué tal?",
+        "¿En serio?"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "Σοβαρά;",
+      "direction": "el_to_es",
+      "accepted": [
+        "¿En serio?"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "¡Perfecto! / ¡Genial!",
+      "direction": "es_to_el",
+      "accepted": [
+        "Τέλεια!"
+      ]
+    },
+    {
+      "type": "arrange",
+      "prompt": "Ordena la frase:",
+      "translation": "Estupendo / genial",
+      "words": [
+        "Μια",
+        "χαρά"
+      ]
     }
   ],
   "modismos": [
@@ -1892,6 +2958,58 @@
         "despedirse"
       ],
       "correct": 1
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Κάνει την πάπια",
+      "options": [
+        "se hace el tonto",
+        "me quedé de piedra",
+        "estoy de mal humor",
+        "se lió parda"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Τρώει τα νύχια του",
+      "options": [
+        "está impaciente/nervioso",
+        "me quedé de piedra",
+        "se hace el tonto",
+        "se lió parda"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "Κάνει την πάπια",
+      "direction": "el_to_es",
+      "accepted": [
+        "se hace el tonto"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "está impaciente/nervioso",
+      "direction": "es_to_el",
+      "accepted": [
+        "Τρώει τα νύχια του"
+      ]
+    },
+    {
+      "type": "arrange",
+      "prompt": "Ordena la frase:",
+      "translation": "se hace el tonto",
+      "words": [
+        "Κάνει",
+        "την",
+        "πάπια"
+      ]
     }
   ],
   "errores_tipicos": [

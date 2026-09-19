@@ -397,14 +397,26 @@ function renderExercise() {
   document.getElementById("exercise-prompt").textContent = ex.prompt;
   document.getElementById("exercise-phrase").textContent = ex.phrase || "";
 
-  const optsWrap = document.getElementById("exercise-options");
-  optsWrap.innerHTML = "";
+  const content = document.getElementById("exercise-content");
+  content.innerHTML = "";
   const nextBtn = document.getElementById("btn-exercise-siguiente");
   nextBtn.disabled = true;
 
-  // Barajamos las opciones cada vez que se abre el ejercicio, para que la
-  // posición de la respuesta correcta no sea siempre la misma y no se
-  // pueda memorizar por sitio en vez de por contenido.
+  const type = ex.type || "multiple_choice";
+  if (type === "listening") renderListeningExercise(ex, content, nextBtn);
+  else if (type === "translate") renderTranslateExercise(ex, content, nextBtn);
+  else if (type === "arrange") renderArrangeExercise(ex, content, nextBtn);
+  else renderMultipleChoiceExercise(ex, content, nextBtn);
+}
+
+// ---- Tipo 1: opción múltiple (el de siempre) ----
+function renderMultipleChoiceExercise(ex, content, nextBtn) {
+  const optsWrap = document.createElement("div");
+  optsWrap.className = "exercise-options";
+  content.appendChild(optsWrap);
+
+  // Barajamos las opciones cada vez, para que la posición correcta no sea
+  // siempre la misma y no se pueda memorizar por sitio en vez de contenido.
   const shuffled = shuffle(
     ex.options.map((opt, i) => ({ text: opt, correct: i === ex.correct }))
   );
@@ -415,7 +427,7 @@ function renderExercise() {
     btn.textContent = item.text;
     btn.addEventListener("click", () => {
       if (btn.classList.contains("locked-choice")) return;
-      document.querySelectorAll(".exercise-option").forEach(b => {
+      optsWrap.querySelectorAll(".exercise-option").forEach(b => {
         b.classList.add("locked-choice");
       });
       if (item.correct) {
@@ -428,6 +440,165 @@ function renderExercise() {
       nextBtn.disabled = false;
     });
     optsWrap.appendChild(btn);
+  });
+}
+
+// ---- Tipo 2: escucha (audio + opción múltiple) ----
+function renderListeningExercise(ex, content, nextBtn) {
+  const circle = document.createElement("button");
+  circle.type = "button";
+  circle.className = "exercise-listen-circle";
+  circle.innerHTML = '<i data-lucide="volume-2"></i>';
+  circle.addEventListener("click", () => speakGreek(ex.audio));
+  content.appendChild(circle);
+
+  renderMultipleChoiceExercise(ex, content, nextBtn);
+  if (window.lucide) lucide.createIcons();
+
+  // Se reproduce sola la primera vez, para no obligar a pulsar dos veces
+  speakGreek(ex.audio);
+}
+
+// ---- Tipo 3: escribir la traducción ----
+function renderTranslateExercise(ex, content, nextBtn) {
+  const sourceEl = document.createElement("p");
+  sourceEl.className = "exercise-translate-source";
+  sourceEl.textContent = ex.source;
+  content.appendChild(sourceEl);
+
+  const input = document.createElement("input");
+  input.type = "text";
+  input.className = "exercise-translate-input";
+  input.placeholder = ex.direction === "es_to_el" ? "Escribe en griego…" : "Escribe en español…";
+  input.autocomplete = "off";
+  input.autocapitalize = "off";
+  content.appendChild(input);
+
+  const checkBtn = document.createElement("button");
+  checkBtn.type = "button";
+  checkBtn.className = "btn-primary exercise-check-btn";
+  checkBtn.textContent = "Comprobar";
+  content.appendChild(checkBtn);
+
+  const feedback = document.createElement("p");
+  feedback.className = "exercise-translate-feedback";
+  content.appendChild(feedback);
+
+  const doCheck = () => {
+    if (input.disabled) return;
+    const norm = ex.direction === "es_to_el" ? normalizeGreek : normalizeSpanish;
+    const userN = norm(input.value);
+    const best = Math.max(
+      0,
+      ...ex.accepted.map(acc => textSimilarity(userN, norm(acc)))
+    );
+    const isCorrect = userN.length > 0 && best >= 0.82;
+
+    input.disabled = true;
+    checkBtn.disabled = true;
+    if (isCorrect) {
+      input.classList.add("correct");
+      feedback.textContent = "¡Correcto!";
+      feedback.classList.add("good");
+    } else {
+      input.classList.add("wrong");
+      feedback.textContent = `La respuesta es: ${ex.accepted[0]}`;
+      feedback.classList.add("bad");
+    }
+    nextBtn.disabled = false;
+  };
+
+  checkBtn.addEventListener("click", doCheck);
+  input.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") doCheck();
+  });
+}
+
+// ---- Tipo 4: ordenar la frase ----
+function renderArrangeExercise(ex, content, nextBtn) {
+  const hint = document.createElement("p");
+  hint.className = "exercise-translate-source";
+  hint.textContent = ex.translation;
+  content.appendChild(hint);
+
+  const answerStrip = document.createElement("div");
+  answerStrip.className = "arrange-answer-strip";
+  content.appendChild(answerStrip);
+
+  const bank = document.createElement("div");
+  bank.className = "arrange-word-bank";
+  content.appendChild(bank);
+
+  const checkBtn = document.createElement("button");
+  checkBtn.type = "button";
+  checkBtn.className = "btn-primary exercise-check-btn";
+  checkBtn.textContent = "Comprobar";
+  content.appendChild(checkBtn);
+
+  const feedback = document.createElement("p");
+  feedback.className = "exercise-translate-feedback";
+  content.appendChild(feedback);
+
+  const placed = [];
+  const shuffledWords = shuffle(ex.words.map((w, i) => ({ text: w, id: i })));
+
+  function renderTiles() {
+    bank.innerHTML = "";
+    shuffledWords
+      .filter(w => !placed.includes(w.id))
+      .forEach(w => {
+        const tile = document.createElement("button");
+        tile.type = "button";
+        tile.className = "arrange-tile";
+        tile.textContent = w.text;
+        tile.addEventListener("click", () => {
+          placed.push(w.id);
+          renderTiles();
+          renderStrip();
+        });
+        bank.appendChild(tile);
+      });
+  }
+
+  function renderStrip() {
+    answerStrip.innerHTML = "";
+    placed.forEach(id => {
+      const word = shuffledWords.find(w => w.id === id);
+      const tile = document.createElement("button");
+      tile.type = "button";
+      tile.className = "arrange-tile placed";
+      tile.textContent = word.text;
+      tile.addEventListener("click", () => {
+        placed.splice(placed.indexOf(id), 1);
+        renderTiles();
+        renderStrip();
+      });
+      answerStrip.appendChild(tile);
+    });
+  }
+
+  renderTiles();
+  renderStrip();
+
+  checkBtn.addEventListener("click", () => {
+    if (checkBtn.disabled) return;
+    const userOrder = placed.map(id => shuffledWords.find(w => w.id === id).text);
+    const isCorrect = JSON.stringify(userOrder) === JSON.stringify(ex.words);
+
+    checkBtn.disabled = true;
+    bank.querySelectorAll(".arrange-tile").forEach(t => t.disabled = true);
+    answerStrip.querySelectorAll(".arrange-tile").forEach(t => t.disabled = true);
+
+    if (isCorrect) {
+      answerStrip.classList.add("correct");
+      feedback.textContent = "¡Correcto!";
+      feedback.classList.add("good");
+    } else {
+      answerStrip.classList.add("wrong");
+      feedback.textContent = `El orden correcto es: ${ex.words.join(" ")}`;
+      feedback.classList.add("bad");
+    }
+    nextBtn.disabled = false;
   });
 }
 
@@ -852,6 +1023,16 @@ function normalizeGreek(text) {
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")   // quita tildes/diacríticos
     .replace(/[^\u03b1-\u03c9\s]/g, "") // solo letras griegas y espacios
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function normalizeSpanish(text) {
+  return text
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "") // quita tildes
+    .replace(/[^a-z0-9\s]/g, "")     // solo letras/números latinos y espacios
     .replace(/\s+/g, " ")
     .trim();
 }
