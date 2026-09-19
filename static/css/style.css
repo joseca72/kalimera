@@ -546,6 +546,7 @@ button:focus-visible{
 }
 .viajes-daily-card small:first-child{ color:#9db8e8; font-size:.72rem; text-transform:uppercase; letter-spacing:.04em; }
 .viajes-daily-card strong{ font-size:1.05rem; padding-right:56px; }
+.viajes-daily-pron{ color:#7fb3ff !important; font-style:italic; }
 .viajes-daily-card small:last-child{ color:#dbe6ff; }
 .mati-charm{
   position:absolute;

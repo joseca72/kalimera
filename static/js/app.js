@@ -920,6 +920,7 @@ async function renderViajesHome() {
   if (flat.length > 0) {
     const pick = flat[dayIndex % flat.length];
     document.getElementById("viajes-daily-greek").textContent = pick.p.greek;
+    document.getElementById("viajes-daily-pron").textContent = pick.p.pron;
     document.getElementById("viajes-daily-es").textContent = pick.p.es;
     document.getElementById("viajes-daily-card").onclick = () => {
       const idx = pick.cat.phrases.indexOf(pick.p);
