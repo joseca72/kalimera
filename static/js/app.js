@@ -871,6 +871,23 @@ function pickGreekVoice() {
   return voices.find(v => v.lang && v.lang.toLowerCase().startsWith("el"));
 }
 
+function showToast(message) {
+  const existing = document.getElementById("app-toast");
+  if (existing) existing.remove();
+
+  const toast = document.createElement("div");
+  toast.id = "app-toast";
+  toast.className = "app-toast";
+  toast.textContent = message;
+  document.querySelector(".phone").appendChild(toast);
+
+  requestAnimationFrame(() => toast.classList.add("show"));
+  setTimeout(() => {
+    toast.classList.remove("show");
+    setTimeout(() => toast.remove(), 300);
+  }, 4000);
+}
+
 function speakGreek(text) {
   if (!("speechSynthesis" in window)) {
     alert("Tu navegador no permite reproducir voz. Prueba desde Chrome o Edge.");
@@ -890,6 +907,7 @@ function speakGreek(text) {
       // Solo avisamos la primera vez, para no ser pesados
       greekVoiceChecked = true;
       console.warn("No se encontró ninguna voz griega instalada en este dispositivo.");
+      showToast("Este dispositivo no tiene una voz griega instalada, así que \"Escuchar\" no puede sonar aquí.");
     }
     window.speechSynthesis.speak(utter);
   };

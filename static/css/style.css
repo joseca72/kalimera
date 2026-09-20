@@ -930,6 +930,33 @@ button:focus-visible{
 .lang-btn.active{ background: var(--blue); color:#fff; border-color: var(--blue); }
 .lang-btn:disabled{ opacity:.4; cursor:not-allowed; }
 
+/* ---------- Aviso flotante (toast) ---------- */
+.app-toast{
+  position:fixed;
+  left:50%;
+  bottom:90px;
+  transform: translateX(-50%) translateY(20px);
+  max-width: calc(430px - 40px);
+  width: calc(100% - 40px);
+  background: var(--bg-elev);
+  border:1px solid var(--border);
+  border-left:4px solid #f0b23c;
+  border-radius: var(--radius-sm);
+  padding:14px 16px;
+  color: var(--text);
+  font-size:.86rem;
+  line-height:1.4;
+  box-shadow:0 10px 30px rgba(0,0,0,.4);
+  opacity:0;
+  transition: opacity .25s ease, transform .25s ease;
+  z-index:999;
+  pointer-events:none;
+}
+.app-toast.show{
+  opacity:1;
+  transform: translateX(-50%) translateY(0);
+}
+
 /* ---------- Nav inferior ---------- */
 .bottom-nav{
   position:fixed; bottom:0; left:50%; transform:translateX(-50%);
