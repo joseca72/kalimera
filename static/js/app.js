@@ -864,16 +864,55 @@ function vocabRow(w) {
 }
 
 // ---------------- Viajes ----------------
+let greekVoiceChecked = false;
+
+function pickGreekVoice() {
+  const voices = window.speechSynthesis.getVoices();
+  return voices.find(v => v.lang && v.lang.toLowerCase().startsWith("el"));
+}
+
 function speakGreek(text) {
   if (!("speechSynthesis" in window)) {
     alert("Tu navegador no permite reproducir voz. Prueba desde Chrome o Edge.");
     return;
   }
-  window.speechSynthesis.cancel();
-  const utter = new SpeechSynthesisUtterance(text);
-  utter.lang = "el-GR";
-  utter.rate = 0.9;
-  window.speechSynthesis.speak(utter);
+
+  const trySpeak = () => {
+    window.speechSynthesis.cancel();
+    const utter = new SpeechSynthesisUtterance(text);
+    utter.lang = "el-GR";
+    utter.rate = 0.9;
+
+    const voice = pickGreekVoice();
+    if (voice) {
+      utter.voice = voice;
+    } else if (!greekVoiceChecked) {
+      // Solo avisamos la primera vez, para no ser pesados
+      greekVoiceChecked = true;
+      console.warn("No se encontró ninguna voz griega instalada en este dispositivo.");
+    }
+    window.speechSynthesis.speak(utter);
+  };
+
+  // En algunos navegadores (sobre todo de escritorio) la lista de voces se
+  // carga de forma asíncrona: si aún está vacía la primera vez, esperamos
+  // a que termine de cargar antes de intentar hablar.
+  if (window.speechSynthesis.getVoices().length === 0) {
+    let spoken = false;
+    const speakOnce = () => {
+      if (spoken) return;
+      spoken = true;
+      trySpeak();
+    };
+    window.speechSynthesis.onvoiceschanged = () => {
+      window.speechSynthesis.onvoiceschanged = null;
+      speakOnce();
+    };
+    // pequeño margen por si el navegador nunca dispara el evento
+    setTimeout(speakOnce, 300);
+  } else {
+    trySpeak();
+  }
 }
 
 function travelKey(catId, phrase) {
