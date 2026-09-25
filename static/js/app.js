@@ -406,6 +406,7 @@ function renderExercise() {
   if (type === "listening") renderListeningExercise(ex, content, nextBtn);
   else if (type === "translate") renderTranslateExercise(ex, content, nextBtn);
   else if (type === "arrange") renderArrangeExercise(ex, content, nextBtn);
+  else if (type === "matching") renderMatchingExercise(ex, content, nextBtn);
   else renderMultipleChoiceExercise(ex, content, nextBtn);
 }
 
@@ -469,7 +470,7 @@ function renderTranslateExercise(ex, content, nextBtn) {
   const input = document.createElement("input");
   input.type = "text";
   input.className = "exercise-translate-input";
-  input.placeholder = ex.direction === "es_to_el" ? "Escribe en griego…" : "Escribe en español…";
+  input.placeholder = ex.direction === "el_to_es" ? "Escribe en español…" : "Escribe en griego…";
   input.autocomplete = "off";
   input.autocapitalize = "off";
   content.appendChild(input);
@@ -486,7 +487,7 @@ function renderTranslateExercise(ex, content, nextBtn) {
 
   const doCheck = () => {
     if (input.disabled) return;
-    const norm = ex.direction === "es_to_el" ? normalizeGreek : normalizeSpanish;
+    const norm = ex.direction === "el_to_es" ? normalizeSpanish : normalizeGreek;
     const userN = norm(input.value);
     const best = Math.max(
       0,
@@ -599,6 +600,88 @@ function renderArrangeExercise(ex, content, nextBtn) {
       feedback.classList.add("bad");
     }
     nextBtn.disabled = false;
+  });
+}
+
+// ---- Tipo 5: emparejar palabras ----
+function renderMatchingExercise(ex, content, nextBtn) {
+  const grid = document.createElement("div");
+  grid.className = "match-grid";
+  content.appendChild(grid);
+
+  const leftCol = document.createElement("div");
+  leftCol.className = "match-col";
+  const rightCol = document.createElement("div");
+  rightCol.className = "match-col";
+  grid.appendChild(leftCol);
+  grid.appendChild(rightCol);
+
+  const leftItems = shuffle(ex.pairs.map((p, i) => ({ text: p.greek, pairId: i })));
+  const rightItems = shuffle(ex.pairs.map((p, i) => ({ text: p.es, pairId: i })));
+
+  let selectedLeft = null;
+  let selectedRight = null;
+  let matchedCount = 0;
+
+  function makeTile(item) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "match-tile";
+    btn.textContent = item.text;
+    btn.dataset.pairId = item.pairId;
+    return btn;
+  }
+
+  function checkMatch() {
+    const isMatch = selectedLeft.dataset.pairId === selectedRight.dataset.pairId;
+    const l = selectedLeft, r = selectedRight;
+    if (isMatch) {
+      l.classList.remove("selected");
+      r.classList.remove("selected");
+      l.classList.add("matched");
+      r.classList.add("matched");
+      l.disabled = true;
+      r.disabled = true;
+      matchedCount++;
+      selectedLeft = null;
+      selectedRight = null;
+      if (matchedCount === ex.pairs.length) {
+        nextBtn.disabled = false;
+      }
+    } else {
+      l.classList.add("wrong");
+      r.classList.add("wrong");
+      setTimeout(() => {
+        l.classList.remove("selected", "wrong");
+        r.classList.remove("selected", "wrong");
+      }, 450);
+      selectedLeft = null;
+      selectedRight = null;
+    }
+  }
+
+  leftItems.forEach(item => {
+    const tile = makeTile(item);
+    tile.addEventListener("click", () => {
+      if (tile.disabled || tile.classList.contains("selected")) return;
+      if (selectedLeft) selectedLeft.classList.remove("selected");
+      selectedLeft = tile;
+      tile.classList.add("selected");
+      if (selectedLeft && selectedRight) checkMatch();
+    });
+    leftCol.appendChild(tile);
+  });
+
+  rightItems.forEach(item => {
+    const tile = makeTile(item);
+    tile.addEventListener("click", () => {
+      if (tile.disabled || tile.classList.contains("selected")) return;
+      if (selectedRight) selectedRight.classList.remove("selected");
+      selectedRight = tile;
+      tile.classList.add("selected");
+      if (selectedLeft && selectedRight) checkMatch();
+    });
+    rightCol.appendChild(tile);
   });
 }
 

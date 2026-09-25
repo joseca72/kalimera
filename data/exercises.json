@@ -76,6 +76,74 @@
         "Κ κ"
       ],
       "correct": 1
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "άνθρωπος",
+      "options": [
+        "persona",
+        "sol",
+        "sueño",
+        "pan"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "βιβλίο",
+      "options": [
+        "libro",
+        "esperanza",
+        "sol",
+        "ciudad"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "γάτα",
+      "direction": "el_to_es",
+      "accepted": [
+        "gato"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "calle",
+      "direction": "es_to_el",
+      "accepted": [
+        "δρόμος"
+      ]
+    },
+    {
+      "type": "matching",
+      "prompt": "Empareja cada palabra con su significado",
+      "pairs": [
+        {
+          "greek": "ελπίδα",
+          "es": "esperanza"
+        },
+        {
+          "greek": "ζωή",
+          "es": "vida"
+        },
+        {
+          "greek": "ήλιος",
+          "es": "sol"
+        },
+        {
+          "greek": "θάλασσα",
+          "es": "mar"
+        },
+        {
+          "greek": "ιδέα",
+          "es": "idea"
+        }
+      ]
     }
   ],
   "saludos": [
@@ -241,6 +309,74 @@
         "no se diferencian, son iguales"
       ],
       "correct": 1
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "και",
+      "options": [
+        "y",
+        "té",
+        "gracias",
+        "él"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "είναι",
+      "options": [
+        "es/está",
+        "y",
+        "tomate",
+        "dónde"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "πού",
+      "direction": "el_to_es",
+      "accepted": [
+        "dónde"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "él",
+      "direction": "es_to_el",
+      "accepted": [
+        "αυτός"
+      ]
+    },
+    {
+      "type": "matching",
+      "prompt": "Empareja cada palabra con su significado",
+      "pairs": [
+        {
+          "greek": "ευχαριστώ",
+          "es": "gracias"
+        },
+        {
+          "greek": "μπάνιο",
+          "es": "baño"
+        },
+        {
+          "greek": "ντομάτα",
+          "es": "tomate"
+        },
+        {
+          "greek": "γκάζι",
+          "es": "acelerador"
+        },
+        {
+          "greek": "τσάι",
+          "es": "té"
+        }
+      ]
     }
   ],
   "presentarse": [
@@ -571,6 +707,54 @@
         "Plural"
       ],
       "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "ο άντρας",
+      "options": [
+        "el hombre",
+        "el/la niño/a",
+        "la mujer",
+        "Viejo"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "η γυναίκα",
+      "direction": "el_to_es",
+      "accepted": [
+        "la mujer"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "el/la niño/a",
+      "direction": "es_to_el",
+      "accepted": [
+        "το παιδί"
+      ]
+    },
+    {
+      "type": "matching",
+      "prompt": "Empareja cada palabra con su significado",
+      "pairs": [
+        {
+          "greek": "ο άντρας",
+          "es": "el hombre"
+        },
+        {
+          "greek": "η γυναίκα",
+          "es": "la mujer"
+        },
+        {
+          "greek": "το παιδί",
+          "es": "el/la niño/a"
+        }
+      ]
     }
   ],
   "singular_plural": [
@@ -617,6 +801,86 @@
         "της"
       ],
       "correct": 1
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "ο άντρας",
+      "options": [
+        "el hombre",
+        "los hombres",
+        "las mujeres",
+        "la casa"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "οι άντρες",
+      "options": [
+        "los hombres",
+        "las casas",
+        "el hombre",
+        "la mujer"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "η γυναίκα",
+      "direction": "el_to_es",
+      "accepted": [
+        "la mujer"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "las mujeres",
+      "direction": "es_to_el",
+      "accepted": [
+        "οι γυναίκες"
+      ]
+    },
+    {
+      "type": "matching",
+      "prompt": "Empareja cada palabra con su significado",
+      "pairs": [
+        {
+          "greek": "ο άντρας",
+          "es": "el hombre"
+        },
+        {
+          "greek": "η γυναίκα",
+          "es": "la mujer"
+        },
+        {
+          "greek": "το παιδί",
+          "es": "el/la niño/a"
+        },
+        {
+          "greek": "το σπίτι",
+          "es": "la casa"
+        },
+        {
+          "greek": "οι άντρες",
+          "es": "los hombres"
+        },
+        {
+          "greek": "οι γυναίκες",
+          "es": "las mujeres"
+        },
+        {
+          "greek": "τα παιδιά",
+          "es": "los/las niños/as"
+        },
+        {
+          "greek": "τα σπίτια",
+          "es": "las casas"
+        }
+      ]
     }
   ],
   "pronombres": [
@@ -760,6 +1024,78 @@
         "Εσύ μιλάει."
       ],
       "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "μιλάω",
+      "options": [
+        "yo hablo",
+        "nosotros hablamos",
+        "él/ella habla",
+        "ellos/ellas hablan"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "μιλάς",
+      "options": [
+        "tú hablas",
+        "nosotros hablamos",
+        "yo hablo",
+        "ellos/ellas hablan"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "μιλάει",
+      "direction": "el_to_es",
+      "accepted": [
+        "él/ella habla"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "nosotros hablamos",
+      "direction": "es_to_el",
+      "accepted": [
+        "μιλάμε"
+      ]
+    },
+    {
+      "type": "matching",
+      "prompt": "Empareja cada palabra con su significado",
+      "pairs": [
+        {
+          "greek": "μιλάω",
+          "es": "yo hablo"
+        },
+        {
+          "greek": "μιλάς",
+          "es": "tú hablas"
+        },
+        {
+          "greek": "μιλάει",
+          "es": "él/ella habla"
+        },
+        {
+          "greek": "μιλάμε",
+          "es": "nosotros hablamos"
+        },
+        {
+          "greek": "μιλάτε",
+          "es": "vosotros habláis"
+        },
+        {
+          "greek": "μιλάνε",
+          "es": "ellos/ellas hablan"
+        }
+      ]
     }
   ],
   "verbo_eimai": [
@@ -806,6 +1142,78 @@
         "Solo existe 'ser'"
       ],
       "correct": 1
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "είμαι",
+      "options": [
+        "yo soy/estoy",
+        "ellos/ellas son/están",
+        "vosotros sois/estáis",
+        "él/ella es/está"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "είσαι",
+      "options": [
+        "tú eres/estás",
+        "yo soy/estoy",
+        "él/ella es/está",
+        "nosotros somos/estamos"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "είναι",
+      "direction": "el_to_es",
+      "accepted": [
+        "él/ella es/está"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "nosotros somos/estamos",
+      "direction": "es_to_el",
+      "accepted": [
+        "είμαστε"
+      ]
+    },
+    {
+      "type": "matching",
+      "prompt": "Empareja cada palabra con su significado",
+      "pairs": [
+        {
+          "greek": "είμαι",
+          "es": "yo soy/estoy"
+        },
+        {
+          "greek": "είσαι",
+          "es": "tú eres/estás"
+        },
+        {
+          "greek": "είναι",
+          "es": "él/ella es/está"
+        },
+        {
+          "greek": "είμαστε",
+          "es": "nosotros somos/estamos"
+        },
+        {
+          "greek": "είστε",
+          "es": "vosotros sois/estáis"
+        },
+        {
+          "greek": "είναι",
+          "es": "ellos/ellas son/están"
+        }
+      ]
     }
   ],
   "verbo_exo": [
@@ -852,6 +1260,78 @@
         "έχετε"
       ],
       "correct": 1
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "έχω",
+      "options": [
+        "yo tengo",
+        "vosotros tenéis",
+        "nosotros tenemos",
+        "él/ella tiene"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "έχεις",
+      "options": [
+        "tú tienes",
+        "vosotros tenéis",
+        "él/ella tiene",
+        "nosotros tenemos"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "έχει",
+      "direction": "el_to_es",
+      "accepted": [
+        "él/ella tiene"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "nosotros tenemos",
+      "direction": "es_to_el",
+      "accepted": [
+        "έχουμε"
+      ]
+    },
+    {
+      "type": "matching",
+      "prompt": "Empareja cada palabra con su significado",
+      "pairs": [
+        {
+          "greek": "έχω",
+          "es": "yo tengo"
+        },
+        {
+          "greek": "έχεις",
+          "es": "tú tienes"
+        },
+        {
+          "greek": "έχει",
+          "es": "él/ella tiene"
+        },
+        {
+          "greek": "έχουμε",
+          "es": "nosotros tenemos"
+        },
+        {
+          "greek": "έχετε",
+          "es": "vosotros tenéis"
+        },
+        {
+          "greek": "έχουν",
+          "es": "ellos/ellas tienen"
+        }
+      ]
     }
   ],
   "negacion": [
@@ -898,6 +1378,68 @@
         "Al principio de todo"
       ],
       "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Δεν μιλάω αγγλικά",
+      "options": [
+        "No hablo inglés",
+        "No estoy cansado",
+        "No, gracias",
+        "No te preocupes"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "Δεν είμαι κουρασμένος",
+      "direction": "el_to_es",
+      "accepted": [
+        "No estoy cansado"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "No te preocupes",
+      "direction": "es_to_el",
+      "accepted": [
+        "Μην ανησυχείς"
+      ]
+    },
+    {
+      "type": "arrange",
+      "prompt": "Ordena la frase:",
+      "translation": "No hablo inglés",
+      "words": [
+        "Δεν",
+        "μιλάω",
+        "αγγλικά"
+      ]
+    },
+    {
+      "type": "matching",
+      "prompt": "Empareja cada palabra con su significado",
+      "pairs": [
+        {
+          "greek": "Δεν μιλάω αγγλικά",
+          "es": "No hablo inglés"
+        },
+        {
+          "greek": "Δεν είμαι κουρασμένος",
+          "es": "No estoy cansado"
+        },
+        {
+          "greek": "Μην ανησυχείς",
+          "es": "No te preocupes"
+        },
+        {
+          "greek": "Όχι, ευχαριστώ",
+          "es": "No, gracias"
+        }
+      ]
     }
   ],
   "acusativo": [
@@ -944,6 +1486,42 @@
         "cambia a 'τα παιδιά'"
       ],
       "correct": 1
+    },
+    {
+      "type": "translate",
+      "prompt": "Escribe el acusativo de esta palabra:",
+      "source": "ο άντρας",
+      "direction": "el_to_el",
+      "accepted": [
+        "τον άντρα"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Escribe el acusativo de esta palabra:",
+      "source": "η γυναίκα",
+      "direction": "el_to_el",
+      "accepted": [
+        "τη(ν) γυναίκα"
+      ]
+    },
+    {
+      "type": "matching",
+      "prompt": "Empareja cada palabra con su significado",
+      "pairs": [
+        {
+          "greek": "ο άντρας",
+          "es": "τον άντρα"
+        },
+        {
+          "greek": "η γυναίκα",
+          "es": "τη(ν) γυναίκα"
+        },
+        {
+          "greek": "το παιδί",
+          "es": "το παιδί (igual)"
+        }
+      ]
     }
   ],
   "genitivo": [
@@ -990,6 +1568,42 @@
         "la casa con Yorgos"
       ],
       "correct": 1
+    },
+    {
+      "type": "translate",
+      "prompt": "Escribe el genitivo de esta palabra:",
+      "source": "ο άντρας",
+      "direction": "el_to_el",
+      "accepted": [
+        "του άντρα"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Escribe el genitivo de esta palabra:",
+      "source": "η γυναίκα",
+      "direction": "el_to_el",
+      "accepted": [
+        "της γυναίκας"
+      ]
+    },
+    {
+      "type": "matching",
+      "prompt": "Empareja cada palabra con su significado",
+      "pairs": [
+        {
+          "greek": "ο άντρας",
+          "es": "του άντρα"
+        },
+        {
+          "greek": "η γυναίκα",
+          "es": "της γυναίκας"
+        },
+        {
+          "greek": "το παιδί",
+          "es": "του παιδιού"
+        }
+      ]
     }
   ],
   "adjetivos": [
@@ -1036,6 +1650,58 @@
         "-η/-η/-η"
       ],
       "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "καλός",
+      "options": [
+        "bueno/a",
+        "guapo/a, bonito/a",
+        "pequeño/a",
+        "grande"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "μεγάλος",
+      "direction": "el_to_es",
+      "accepted": [
+        "grande"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "pequeño/a",
+      "direction": "es_to_el",
+      "accepted": [
+        "μικρός"
+      ]
+    },
+    {
+      "type": "matching",
+      "prompt": "Empareja cada palabra con su significado",
+      "pairs": [
+        {
+          "greek": "καλός",
+          "es": "bueno/a"
+        },
+        {
+          "greek": "μεγάλος",
+          "es": "grande"
+        },
+        {
+          "greek": "μικρός",
+          "es": "pequeño/a"
+        },
+        {
+          "greek": "όμορφος",
+          "es": "guapo/a, bonito/a"
+        }
+      ]
     }
   ],
   "posesivos": [
@@ -2254,6 +2920,78 @@
         "nunca"
       ],
       "correct": 1
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "μίλησα",
+      "options": [
+        "hablé",
+        "hablaste",
+        "hablamos",
+        "habló"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "μίλησες",
+      "options": [
+        "hablaste",
+        "hablasteis",
+        "hablaron",
+        "habló"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "μίλησε",
+      "direction": "el_to_es",
+      "accepted": [
+        "habló"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "hablamos",
+      "direction": "es_to_el",
+      "accepted": [
+        "μιλήσαμε"
+      ]
+    },
+    {
+      "type": "matching",
+      "prompt": "Empareja cada palabra con su significado",
+      "pairs": [
+        {
+          "greek": "μίλησα",
+          "es": "hablé"
+        },
+        {
+          "greek": "μίλησες",
+          "es": "hablaste"
+        },
+        {
+          "greek": "μίλησε",
+          "es": "habló"
+        },
+        {
+          "greek": "μιλήσαμε",
+          "es": "hablamos"
+        },
+        {
+          "greek": "μιλήσατε",
+          "es": "hablasteis"
+        },
+        {
+          "greek": "μίλησαν",
+          "es": "hablaron"
+        }
+      ]
     }
   ],
   "imperfecto": [
@@ -2300,6 +3038,78 @@
         "imperativo"
       ],
       "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "μιλούσα",
+      "options": [
+        "hablaba",
+        "hablaban",
+        "hablabas",
+        "hablabais"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "μιλούσες",
+      "options": [
+        "hablabas",
+        "hablábamos",
+        "hablaba",
+        "hablaban"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "μιλούσε",
+      "direction": "el_to_es",
+      "accepted": [
+        "hablaba"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "hablábamos",
+      "direction": "es_to_el",
+      "accepted": [
+        "μιλούσαμε"
+      ]
+    },
+    {
+      "type": "matching",
+      "prompt": "Empareja cada palabra con su significado",
+      "pairs": [
+        {
+          "greek": "μιλούσα",
+          "es": "hablaba"
+        },
+        {
+          "greek": "μιλούσες",
+          "es": "hablabas"
+        },
+        {
+          "greek": "μιλούσε",
+          "es": "hablaba"
+        },
+        {
+          "greek": "μιλούσαμε",
+          "es": "hablábamos"
+        },
+        {
+          "greek": "μιλούσατε",
+          "es": "hablabais"
+        },
+        {
+          "greek": "μιλούσαν",
+          "es": "hablaban"
+        }
+      ]
     }
   ],
   "aoristo_vs_imperfecto": [
@@ -2346,6 +3156,65 @@
         "una orden"
       ],
       "correct": 1
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Έφαγα ψάρι",
+      "options": [
+        "Comí pescado",
+        "Comía pescado",
+        "Vi a Yorgos",
+        "Fui a Atenas"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "Έτρωγα ψάρι",
+      "options": [
+        "Comía pescado",
+        "Leí el libro",
+        "Iba a Atenas",
+        "Leía el libro"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "Πήγα στην Αθήνα",
+      "direction": "el_to_es",
+      "accepted": [
+        "Fui a Atenas"
+      ]
+    },
+    {
+      "type": "matching",
+      "prompt": "Empareja cada palabra con su significado",
+      "pairs": [
+        {
+          "greek": "Έφαγα ψάρι",
+          "es": "Comí pescado"
+        },
+        {
+          "greek": "Έτρωγα ψάρι",
+          "es": "Comía pescado"
+        },
+        {
+          "greek": "Πήγα στην Αθήνα",
+          "es": "Fui a Atenas"
+        },
+        {
+          "greek": "Πήγαινα στην Αθήνα",
+          "es": "Iba a Atenas"
+        },
+        {
+          "greek": "Διάβασα το βιβλίο",
+          "es": "Leí el libro"
+        }
+      ]
     }
   ],
   "futuro": [
@@ -2392,6 +3261,78 @@
         "imposible"
       ],
       "correct": 1
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "θα μιλήσω",
+      "options": [
+        "hablaré",
+        "hablarás",
+        "hablaremos",
+        "hablaréis"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "θα μιλήσεις",
+      "options": [
+        "hablarás",
+        "hablaremos",
+        "hablará",
+        "hablarán"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "θα μιλήσει",
+      "direction": "el_to_es",
+      "accepted": [
+        "hablará"
+      ]
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "hablaremos",
+      "direction": "es_to_el",
+      "accepted": [
+        "θα μιλήσουμε"
+      ]
+    },
+    {
+      "type": "matching",
+      "prompt": "Empareja cada palabra con su significado",
+      "pairs": [
+        {
+          "greek": "θα μιλήσω",
+          "es": "hablaré"
+        },
+        {
+          "greek": "θα μιλήσεις",
+          "es": "hablarás"
+        },
+        {
+          "greek": "θα μιλήσει",
+          "es": "hablará"
+        },
+        {
+          "greek": "θα μιλήσουμε",
+          "es": "hablaremos"
+        },
+        {
+          "greek": "θα μιλήσετε",
+          "es": "hablaréis"
+        },
+        {
+          "greek": "θα μιλήσουν",
+          "es": "hablarán"
+        }
+      ]
     }
   ],
   "imperativo": [
@@ -2438,6 +3379,61 @@
         "-ει"
       ],
       "correct": 1
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "μιλάω",
+      "options": [
+        "hablar",
+        "ver/mirar",
+        "abrir",
+        "cerrar"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al griego:",
+      "source": "venir",
+      "direction": "es_to_el",
+      "accepted": [
+        "έρχομαι"
+      ]
+    },
+    {
+      "type": "matching",
+      "prompt": "Empareja cada palabra con su significado",
+      "pairs": [
+        {
+          "greek": "μιλάω",
+          "es": "hablar"
+        },
+        {
+          "greek": "έρχομαι",
+          "es": "venir"
+        },
+        {
+          "greek": "κάθομαι",
+          "es": "sentarse"
+        },
+        {
+          "greek": "βλέπω",
+          "es": "ver/mirar"
+        },
+        {
+          "greek": "ανοίγω",
+          "es": "abrir"
+        },
+        {
+          "greek": "κλείνω",
+          "es": "cerrar"
+        },
+        {
+          "greek": "περιμένω",
+          "es": "esperar"
+        }
+      ]
     }
   ],
   "verbos_irregulares": [
@@ -2484,6 +3480,77 @@
         "λέμε"
       ],
       "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "είμαι",
+      "options": [
+        "ser/estar → era/estuve",
+        "decir → dije",
+        "beber → bebí",
+        "ver → vi"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "έχω",
+      "options": [
+        "tener → tenía/tuve",
+        "ver → vi",
+        "ser/estar → era/estuve",
+        "beber → bebí"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "πάω",
+      "direction": "el_to_es",
+      "accepted": [
+        "ir → fui"
+      ]
+    },
+    {
+      "type": "matching",
+      "prompt": "Empareja cada palabra con su significado",
+      "pairs": [
+        {
+          "greek": "είμαι",
+          "es": "ser/estar → era/estuve"
+        },
+        {
+          "greek": "έχω",
+          "es": "tener → tenía/tuve"
+        },
+        {
+          "greek": "πάω",
+          "es": "ir → fui"
+        },
+        {
+          "greek": "τρώω",
+          "es": "comer → comí"
+        },
+        {
+          "greek": "βλέπω",
+          "es": "ver → vi"
+        },
+        {
+          "greek": "λέω",
+          "es": "decir → dije"
+        },
+        {
+          "greek": "πίνω",
+          "es": "beber → bebí"
+        },
+        {
+          "greek": "δίνω",
+          "es": "dar → di"
+        }
+      ]
     }
   ],
   "conectores": [
@@ -2618,6 +3685,57 @@
         "ο πιο καλός"
       ],
       "correct": 1
+    },
+    {
+      "type": "listening",
+      "prompt": "Escucha y elige qué significa",
+      "audio": "πιο μεγάλος από",
+      "options": [
+        "más grande que",
+        "menos caro que",
+        "el más alto",
+        "tan bueno como"
+      ],
+      "correct": 0
+    },
+    {
+      "type": "translate",
+      "prompt": "Traduce al español:",
+      "source": "λιγότερο ακριβό από",
+      "direction": "el_to_es",
+      "accepted": [
+        "menos caro que"
+      ]
+    },
+    {
+      "type": "matching",
+      "prompt": "Empareja cada palabra con su significado",
+      "pairs": [
+        {
+          "greek": "πιο μεγάλος από",
+          "es": "más grande que"
+        },
+        {
+          "greek": "λιγότερο ακριβό από",
+          "es": "menos caro que"
+        },
+        {
+          "greek": "τόσο καλός όσο",
+          "es": "tan bueno como"
+        },
+        {
+          "greek": "ο πιο ψηλός",
+          "es": "el más alto"
+        },
+        {
+          "greek": "καλύτερος",
+          "es": "mejor"
+        },
+        {
+          "greek": "χειρότερος",
+          "es": "peor"
+        }
+      ]
     }
   ],
   "conversacion_cotidiana": [

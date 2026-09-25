@@ -393,6 +393,28 @@ button:focus-visible{
 .phrase-pron{ color: var(--blue); font-size:.8rem; }
 .phrase-es{ color: var(--text-dim); font-size:.82rem; }
 
+/* ---------- Ejercicios: emparejar palabras ---------- */
+.match-grid{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:12px;
+}
+.match-col{ display:flex; flex-direction:column; gap:8px; }
+.match-tile{
+  background: var(--bg-elev);
+  border:1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding:12px 10px;
+  color: var(--text);
+  font-family:inherit;
+  font-size:.88rem;
+  text-align:center;
+  cursor:pointer;
+}
+.match-tile.selected{ border-color: var(--blue); background: var(--blue-dim); }
+.match-tile.matched{ border-color: var(--success); background: var(--success-bg); color: var(--success); cursor:default; }
+.match-tile.wrong{ border-color:#e0475c; background:#3a1620; color:#ff8a97; }
+
 /* ---------- Ejercicios: escucha, traducir, ordenar ---------- */
 .exercise-listen-circle{
   width:64px; height:64px; border-radius:50%;
