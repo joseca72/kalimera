@@ -1,0 +1,28 @@
+{
+  "name": "kalimera",
+  "version": "1.0.0",
+  "description": "App web hecha en Python (Flask) + Firebase, inspirada en el diseño que mandaste. Funciona desde el navegador, tanto en móvil como en PC, y guarda tu progreso en la nube para que lo tengas en cualquier dispositivo.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joseca72/kalimera.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/joseca72/kalimera/issues"
+  },
+  "homepage": "https://github.com/joseca72/kalimera#readme",
+  "dependencies": {
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/core": "^9.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.0.0"
+  }
+}
