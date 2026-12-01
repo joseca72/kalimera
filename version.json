@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "baseUrl": "https://raw.githubusercontent.com/joseca72/kalimera/main/",
+  "baseUrl": "https://raw.githubusercontent.com/joseca72/kalimera/main/android_web/",
   "files": [
     "index.html",
     "static/css/style.css",
