@@ -6,8 +6,9 @@
     "static/css/style.css",
     "static/js/app.js",
     "static/js/firebase-config.js",
-    "data/lecciones.json",
-    "data/vocabulario.json",
-    "data/viajes.json"
+    "data/exercises.json",
+    "data/lessons.json",
+    "data/travel.json",
+    "data/vocabulary.json"
   ]
 }
