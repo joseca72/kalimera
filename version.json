@@ -1,13 +1,14 @@
 {
-  "version": 2,
-  "baseUrl": "https://raw.githubusercontent.com/joseca72/kalimera/main/",
+  "version": 4,
+  "baseUrl": "https://raw.githubusercontent.com/joseca72/kalimera/main/android_web/",
   "files": [
     "index.html",
     "static/css/style.css",
     "static/js/app.js",
     "static/js/firebase-config.js",
-    "data/lecciones.json",
-    "data/vocabulario.json",
-    "data/viajes.json"
+    "data/exercises.json",
+    "data/lessons.json",
+    "data/travel.json",
+    "data/vocabulary.json"
   ]
 }
