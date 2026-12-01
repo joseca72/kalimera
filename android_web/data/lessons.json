@@ -1,0 +1,2912 @@
+{
+  "lessons": [
+    {
+      "id": "alfabeto",
+      "number": 1,
+      "level": "a1",
+      "level_title": "A1 — Fundamentos",
+      "module": "primeros-pasos",
+      "module_number": 1,
+      "module_title": "Primeros pasos",
+      "title": "El alfabeto griego",
+      "subtitle": "Letras, mayúsculas y minúsculas",
+      "type": "alphabet",
+      "intro": "El griego usa su propio alfabeto, con 24 letras. Muchas se parecen a las que ya usas en matemáticas. Aquí tienes cada letra con cómo suena usando el alfabeto español.",
+      "alphabet": [
+        {
+          "letter": "Α α",
+          "name": "alfa",
+          "sound_es": "a",
+          "example": "άνθρωπος (ánzropos) = persona"
+        },
+        {
+          "letter": "Β β",
+          "name": "vita",
+          "sound_es": "v",
+          "example": "βιβλίο (vivlío) = libro"
+        },
+        {
+          "letter": "Γ γ",
+          "name": "gama",
+          "sound_es": "g suave (entre g y y)",
+          "example": "γάτα (gáta) = gato"
+        },
+        {
+          "letter": "Δ δ",
+          "name": "delta",
+          "sound_es": "d suave (como la d de nada)",
+          "example": "δρόμος (drómos) = calle"
+        },
+        {
+          "letter": "Ε ε",
+          "name": "épsilon",
+          "sound_es": "e",
+          "example": "ελπίδα (elpída) = esperanza"
+        },
+        {
+          "letter": "Ζ ζ",
+          "name": "zita",
+          "sound_es": "z (como en inglés zoo)",
+          "example": "ζωή (zoí) = vida"
+        },
+        {
+          "letter": "Η η",
+          "name": "ita",
+          "sound_es": "i",
+          "example": "ήλιος (ílios) = sol"
+        },
+        {
+          "letter": "Θ θ",
+          "name": "zita/theta",
+          "sound_es": "z española (como en cielo)",
+          "example": "θάλασσα (zálasa) = mar"
+        },
+        {
+          "letter": "Ι ι",
+          "name": "iota",
+          "sound_es": "i",
+          "example": "ιδέα (idéa) = idea"
+        },
+        {
+          "letter": "Κ κ",
+          "name": "kapa",
+          "sound_es": "k",
+          "example": "καλός (kalós) = bueno"
+        },
+        {
+          "letter": "Λ λ",
+          "name": "lambda",
+          "sound_es": "l",
+          "example": "λέξη (léxi) = palabra"
+        },
+        {
+          "letter": "Μ μ",
+          "name": "mi",
+          "sound_es": "m",
+          "example": "μέρα (méra) = día"
+        },
+        {
+          "letter": "Ν ν",
+          "name": "ni",
+          "sound_es": "n",
+          "example": "νερό (neró) = agua"
+        },
+        {
+          "letter": "Ξ ξ",
+          "name": "xi",
+          "sound_es": "x (ks)",
+          "example": "ξένος (xénos) = extranjero"
+        },
+        {
+          "letter": "Ο ο",
+          "name": "ómicron",
+          "sound_es": "o",
+          "example": "όνομα (ónoma) = nombre"
+        },
+        {
+          "letter": "Π π",
+          "name": "pi",
+          "sound_es": "p",
+          "example": "πόλη (póli) = ciudad"
+        },
+        {
+          "letter": "Ρ ρ",
+          "name": "ro",
+          "sound_es": "r",
+          "example": "ρολόι (rolói) = reloj"
+        },
+        {
+          "letter": "Σ σ/ς",
+          "name": "sigma",
+          "sound_es": "s",
+          "example": "σπίτι (spíti) = casa"
+        },
+        {
+          "letter": "Τ τ",
+          "name": "taf",
+          "sound_es": "t",
+          "example": "τι (ti) = qué"
+        },
+        {
+          "letter": "Υ υ",
+          "name": "ípsilon",
+          "sound_es": "i",
+          "example": "ύπνος (ípnos) = sueño"
+        },
+        {
+          "letter": "Φ φ",
+          "name": "fi",
+          "sound_es": "f",
+          "example": "φίλος (fílos) = amigo"
+        },
+        {
+          "letter": "Χ χ",
+          "name": "ji",
+          "sound_es": "j (como la jota española)",
+          "example": "χαρά (jará) = alegría"
+        },
+        {
+          "letter": "Ψ ψ",
+          "name": "psi",
+          "sound_es": "ps",
+          "example": "ψωμί (psomí) = pan"
+        },
+        {
+          "letter": "Ω ω",
+          "name": "omega",
+          "sound_es": "o",
+          "example": "ώρα (óra) = hora"
+        }
+      ],
+      "module_sublevel": "A1.1",
+      "module_icon": "book-open",
+      "module_color": "green",
+      "module_image": "modulo-1.webp",
+      "module_desc": "Alfabeto, pronunciación y primeras frases"
+    },
+    {
+      "id": "pronunciacion",
+      "number": 2,
+      "level": "a1",
+      "level_title": "A1 — Fundamentos",
+      "module": "primeros-pasos",
+      "module_number": 1,
+      "module_title": "Primeros pasos",
+      "title": "Pronunciación",
+      "subtitle": "Sonidos, dígrafos y acento",
+      "type": "grammar",
+      "intro": "Ya conoces las 24 letras. Ahora toca lo que no se ve tan a simple vista: combinaciones de dos letras que suenan distinto a como esperarías, y la tilde griega (el tónos), que es obligatoria y cambia el significado de la palabra.",
+      "concept": "El τόνος (tónos) es una tilde que va SIEMPRE en toda palabra griega de dos o más sílabas, marcando dónde recae el golpe de voz. No es opcional como en español: 'πότε' (cuándo) y 'ποτέ' (nunca) solo se distinguen por dónde está la tilde.",
+      "tables": [
+        {
+          "title": "Vocales que se combinan (diptongos)",
+          "headers": [
+            "Combinación",
+            "Suena como",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "αι",
+              "e",
+              "και (ke) = y"
+            ],
+            [
+              "ει / οι",
+              "i",
+              "είναι (íne) = es/está"
+            ],
+            [
+              "ου",
+              "u",
+              "πού (pu) = dónde"
+            ],
+            [
+              "αυ",
+              "af / av (según lo que siga)",
+              "αυτός (aftós) = él"
+            ],
+            [
+              "ευ",
+              "ef / ev (según lo que siga)",
+              "ευχαριστώ (efjaristó) = gracias"
+            ]
+          ]
+        },
+        {
+          "title": "Consonantes dobles que cambian de sonido",
+          "headers": [
+            "Combinación",
+            "Suena como",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "μπ",
+              "b (al inicio de palabra)",
+              "μπάνιο (bánio) = baño"
+            ],
+            [
+              "ντ",
+              "d (al inicio de palabra)",
+              "ντομάτα (domáta) = tomate"
+            ],
+            [
+              "γκ",
+              "g (al inicio de palabra)",
+              "γκάζι (gázi) = acelerador"
+            ],
+            [
+              "τσ",
+              "ch",
+              "τσάι (chái) = té"
+            ],
+            [
+              "τζ",
+              "dy (como en \"yo\" fuerte)",
+              "τζάμι (dyámi) = cristal"
+            ]
+          ]
+        }
+      ],
+      "module_sublevel": "A1.1",
+      "module_icon": "book-open",
+      "module_color": "green",
+      "module_image": "modulo-1.webp",
+      "module_desc": "Alfabeto, pronunciación y primeras frases"
+    },
+    {
+      "id": "saludos",
+      "number": 3,
+      "level": "a1",
+      "level_title": "A1 — Fundamentos",
+      "module": "primeros-pasos",
+      "module_number": 1,
+      "module_title": "Primeros pasos",
+      "title": "Saludos",
+      "subtitle": "Frases básicas",
+      "type": "phrases",
+      "intro": "Con estas frases ya puedes saludar y despedirte en griego, en cualquier momento del día.",
+      "phrases": [
+        {
+          "greek": "Γεια σου",
+          "pron": "Yá su",
+          "es": "Hola (informal)"
+        },
+        {
+          "greek": "Γεια σας",
+          "pron": "Yá sas",
+          "es": "Hola (formal / a varias personas)"
+        },
+        {
+          "greek": "Καλημέρα",
+          "pron": "Kaliméra",
+          "es": "Buenos días"
+        },
+        {
+          "greek": "Καλησπέρα",
+          "pron": "Kalispéra",
+          "es": "Buenas tardes"
+        },
+        {
+          "greek": "Καληνύχτα",
+          "pron": "Kaliníjta",
+          "es": "Buenas noches"
+        },
+        {
+          "greek": "Τι κάνεις;",
+          "pron": "Ti kánis?",
+          "es": "¿Qué tal? / ¿Cómo estás?"
+        },
+        {
+          "greek": "Καλά, εσύ;",
+          "pron": "Kalá, esí?",
+          "es": "Bien, ¿y tú?"
+        },
+        {
+          "greek": "Τα λέμε",
+          "pron": "Ta léme",
+          "es": "Nos vemos"
+        },
+        {
+          "greek": "Αντίο",
+          "pron": "Adío",
+          "es": "Adiós"
+        }
+      ],
+      "module_sublevel": "A1.1",
+      "module_icon": "book-open",
+      "module_color": "green",
+      "module_image": "modulo-1.webp",
+      "module_desc": "Alfabeto, pronunciación y primeras frases"
+    },
+    {
+      "id": "presentarse",
+      "number": 4,
+      "level": "a1",
+      "level_title": "A1 — Fundamentos",
+      "module": "primeros-pasos",
+      "module_number": 1,
+      "module_title": "Primeros pasos",
+      "title": "Presentarse",
+      "subtitle": "Di quién eres",
+      "type": "phrases",
+      "intro": "Con esto ya puedes decir tu nombre, de dónde eres y romper el hielo con alguien nuevo.",
+      "phrases": [
+        {
+          "greek": "Πώς σε λένε;",
+          "pron": "Pos se léne?",
+          "es": "¿Cómo te llamas?"
+        },
+        {
+          "greek": "Με λένε...",
+          "pron": "Me léne...",
+          "es": "Me llamo..."
+        },
+        {
+          "greek": "Χάρηκα",
+          "pron": "Járika",
+          "es": "Encantado/a"
+        },
+        {
+          "greek": "Από πού είσαι;",
+          "pron": "Apó pu íse?",
+          "es": "¿De dónde eres?"
+        },
+        {
+          "greek": "Είμαι από την Ισπανία",
+          "pron": "Íme apó tin Ispanía",
+          "es": "Soy de España"
+        },
+        {
+          "greek": "Πόσα χρόνων είσαι;",
+          "pron": "Pósa jrónon íse?",
+          "es": "¿Cuántos años tienes?"
+        },
+        {
+          "greek": "Είμαι ... χρονών",
+          "pron": "Íme ... jronón",
+          "es": "Tengo ... años"
+        },
+        {
+          "greek": "Χαίρω πολύ",
+          "pron": "Jéro polí",
+          "es": "Mucho gusto"
+        }
+      ],
+      "module_sublevel": "A1.1",
+      "module_icon": "book-open",
+      "module_color": "green",
+      "module_image": "modulo-1.webp",
+      "module_desc": "Alfabeto, pronunciación y primeras frases"
+    },
+    {
+      "id": "preguntas_basicas",
+      "number": 5,
+      "level": "a1",
+      "level_title": "A1 — Fundamentos",
+      "module": "primeros-pasos",
+      "module_number": 1,
+      "module_title": "Primeros pasos",
+      "title": "Preguntas básicas",
+      "subtitle": "Las palabras que abren cualquier conversación",
+      "type": "grammar",
+      "intro": "Estas siete palabras te permiten preguntar casi cualquier cosa. Van siempre al principio de la frase, igual que en español.",
+      "concept": "En griego las preguntas no cambian el orden de las palabras como en inglés: simplemente pones la palabra interrogativa delante y, en el texto escrito, se cierra con un punto y coma (;) en vez de un signo de interrogación.",
+      "table": {
+        "headers": [
+          "Griego",
+          "Pronunciación",
+          "Significado"
+        ],
+        "rows": [
+          [
+            "Τι;",
+            "Ti?",
+            "¿Qué?"
+          ],
+          [
+            "Πού;",
+            "Pu?",
+            "¿Dónde?"
+          ],
+          [
+            "Πότε;",
+            "Póte?",
+            "¿Cuándo?"
+          ],
+          [
+            "Γιατί;",
+            "Yatí?",
+            "¿Por qué?"
+          ],
+          [
+            "Πώς;",
+            "Pos?",
+            "¿Cómo?"
+          ],
+          [
+            "Ποιος/Ποια;",
+            "Pios/Pia?",
+            "¿Quién?"
+          ],
+          [
+            "Πόσο;",
+            "Póso?",
+            "¿Cuánto?"
+          ],
+          [
+            "Ποιο;",
+            "Pio?",
+            "¿Cuál?"
+          ]
+        ]
+      },
+      "module_sublevel": "A1.1",
+      "module_icon": "book-open",
+      "module_color": "green",
+      "module_image": "modulo-1.webp",
+      "module_desc": "Alfabeto, pronunciación y primeras frases"
+    },
+    {
+      "id": "numeros",
+      "number": 6,
+      "level": "a1",
+      "level_title": "A1 — Fundamentos",
+      "module": "primeros-pasos",
+      "module_number": 1,
+      "module_title": "Primeros pasos",
+      "title": "Números",
+      "subtitle": "1-100 · Precios · Edades",
+      "type": "grammar",
+      "intro": "Con los números del 1 al 20 y las decenas puedes formar cualquier cifra hasta 100 — y ya te sirven para decir tu edad o preguntar un precio.",
+      "concept": "Del 1 al 4 los números cambian según el género del sustantivo (ένας/μία/ένα). A partir de 5 son siempre iguales. Para números compuestos, simplemente se juntan: 21 = είκοσι ένα (veinte-uno).",
+      "tables": [
+        {
+          "title": "Del 1 al 20",
+          "headers": [
+            "Griego",
+            "Pronunciación",
+            "Número"
+          ],
+          "rows": [
+            [
+              "ένας, μία, ένα",
+              "énas, mía, éna",
+              "1"
+            ],
+            [
+              "δύο",
+              "dío",
+              "2"
+            ],
+            [
+              "τρία",
+              "tría",
+              "3"
+            ],
+            [
+              "τέσσερα",
+              "tésera",
+              "4"
+            ],
+            [
+              "πέντε",
+              "pénde",
+              "5"
+            ],
+            [
+              "έξι",
+              "éxi",
+              "6"
+            ],
+            [
+              "εφτά",
+              "eftá",
+              "7"
+            ],
+            [
+              "οκτώ",
+              "októ",
+              "8"
+            ],
+            [
+              "εννέα",
+              "enéa",
+              "9"
+            ],
+            [
+              "δέκα",
+              "déka",
+              "10"
+            ],
+            [
+              "έντεκα",
+              "éndeka",
+              "11"
+            ],
+            [
+              "δώδεκα",
+              "dódeka",
+              "12"
+            ],
+            [
+              "είκοσι",
+              "íkosi",
+              "20"
+            ]
+          ]
+        },
+        {
+          "title": "Decenas y cifras redondas",
+          "headers": [
+            "Griego",
+            "Pronunciación",
+            "Número"
+          ],
+          "rows": [
+            [
+              "τριάντα",
+              "triánda",
+              "30"
+            ],
+            [
+              "σαράντα",
+              "saránda",
+              "40"
+            ],
+            [
+              "πενήντα",
+              "penínda",
+              "50"
+            ],
+            [
+              "εκατό",
+              "ekató",
+              "100"
+            ]
+          ]
+        },
+        {
+          "title": "Para usarlos ya",
+          "headers": [
+            "Griego",
+            "Pronunciación",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "Πόσο κάνει;",
+              "Póso káni?",
+              "¿Cuánto cuesta?"
+            ],
+            [
+              "Κάνει δέκα ευρώ",
+              "Káni déka evró",
+              "Cuesta diez euros"
+            ],
+            [
+              "Πόσα χρόνων είσαι;",
+              "Pósa jrónon íse?",
+              "¿Cuántos años tienes?"
+            ],
+            [
+              "Είμαι είκοσι πέντε χρονών",
+              "Íme íkosi pénde jronón",
+              "Tengo veinticinco años"
+            ]
+          ]
+        }
+      ],
+      "module_sublevel": "A1.1",
+      "module_icon": "book-open",
+      "module_color": "green",
+      "module_image": "modulo-1.webp",
+      "module_desc": "Alfabeto, pronunciación y primeras frases"
+    },
+    {
+      "id": "genero_articulos",
+      "number": 7,
+      "level": "a1",
+      "level_title": "A1 — Fundamentos",
+      "module": "construir-frases",
+      "module_number": 2,
+      "module_title": "Construir frases",
+      "title": "Género y artículos",
+      "subtitle": "Masculino, femenino y neutro",
+      "type": "grammar",
+      "intro": "En griego cada sustantivo tiene un género fijo, y el artículo cambia según ese género. Es lo primero que hay que aprender de memoria junto a cada palabra nueva.",
+      "concept": "A diferencia del español, el griego tiene tres géneros (no dos): masculino, femenino y neutro. El artículo va siempre antes del sustantivo y hay que memorizarlos juntos, como un solo bloque: no 'σπίτι', sino 'το σπίτι'.",
+      "table": {
+        "headers": [
+          "Género",
+          "Artículo",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "Masculino",
+            "ο (o)",
+            "ο άντρας (o ándras) = el hombre"
+          ],
+          [
+            "Femenino",
+            "η (i)",
+            "η γυναίκα (i yinéka) = la mujer"
+          ],
+          [
+            "Neutro",
+            "το (to)",
+            "το παιδί (to pedí) = el/la niño/a"
+          ]
+        ]
+      },
+      "module_sublevel": "A1.1",
+      "module_icon": "message-circle",
+      "module_color": "blue",
+      "module_image": "modulo-2.webp",
+      "module_desc": "Artículos, género, presente y negación"
+    },
+    {
+      "id": "singular_plural",
+      "number": 8,
+      "level": "a1",
+      "level_title": "A1 — Fundamentos",
+      "module": "construir-frases",
+      "module_number": 2,
+      "module_title": "Construir frases",
+      "title": "Singular y plural",
+      "subtitle": "Cómo se forma el plural",
+      "type": "grammar",
+      "intro": "El plural en griego cambia tanto el artículo como la terminación del sustantivo. Cada género tiene su propio patrón.",
+      "concept": "Los artículos en plural son solo dos: 'οι' para masculino y femenino, 'τα' para neutro. Fíjate en que el femenino y el masculino comparten el mismo artículo plural, algo que no pasa en singular.",
+      "table": {
+        "headers": [
+          "Género",
+          "Singular",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "Masculino",
+            "ο άντρας (el hombre)",
+            "οι άντρες (los hombres)"
+          ],
+          [
+            "Femenino",
+            "η γυναίκα (la mujer)",
+            "οι γυναίκες (las mujeres)"
+          ],
+          [
+            "Neutro",
+            "το παιδί (el/la niño/a)",
+            "τα παιδιά (los/las niños/as)"
+          ],
+          [
+            "Neutro",
+            "το σπίτι (la casa)",
+            "τα σπίτια (las casas)"
+          ]
+        ]
+      },
+      "module_sublevel": "A1.1",
+      "module_icon": "message-circle",
+      "module_color": "blue",
+      "module_image": "modulo-2.webp",
+      "module_desc": "Artículos, género, presente y negación"
+    },
+    {
+      "id": "pronombres",
+      "number": 9,
+      "level": "a1",
+      "level_title": "A1 — Fundamentos",
+      "module": "construir-frases",
+      "module_number": 2,
+      "module_title": "Construir frases",
+      "title": "Pronombres",
+      "subtitle": "Personales, posesivos y reflexivos",
+      "type": "grammar",
+      "intro": "Los pronombres personales son la base para conjugar verbos; los posesivos van después del sustantivo, al revés que en español.",
+      "concept": "Los posesivos griegos son cortos y van SIEMPRE detrás del sustantivo: 'το σπίτι μου' es literalmente 'la casa mi' = mi casa.",
+      "tables": [
+        {
+          "title": "Personales",
+          "headers": [
+            "Griego",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "εγώ (egó)",
+              "yo"
+            ],
+            [
+              "εσύ (esí)",
+              "tú"
+            ],
+            [
+              "αυτός/αυτή/αυτό (aftós/aftí/aftó)",
+              "él / ella / ello"
+            ],
+            [
+              "εμείς (emís)",
+              "nosotros"
+            ],
+            [
+              "εσείς (esís)",
+              "vosotros"
+            ],
+            [
+              "αυτοί/αυτές/αυτά (aftí/aftés/aftá)",
+              "ellos / ellas"
+            ]
+          ]
+        },
+        {
+          "title": "Posesivos (van después del sustantivo)",
+          "headers": [
+            "Griego",
+            "Significado",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "μου (mu)",
+              "mi",
+              "το σπίτι μου = mi casa"
+            ],
+            [
+              "σου (su)",
+              "tu",
+              "το σπίτι σου = tu casa"
+            ],
+            [
+              "του (tu)",
+              "su (de él)",
+              "το σπίτι του = su casa (de él)"
+            ],
+            [
+              "της (tis)",
+              "su (de ella)",
+              "το σπίτι της = su casa (de ella)"
+            ],
+            [
+              "μας (mas)",
+              "nuestro",
+              "το σπίτι μας = nuestra casa"
+            ],
+            [
+              "σας (sas)",
+              "vuestro",
+              "το σπίτι σας = vuestra casa"
+            ],
+            [
+              "τους (tus)",
+              "su (de ellos)",
+              "το σπίτι τους = su casa (de ellos)"
+            ]
+          ]
+        }
+      ],
+      "module_sublevel": "A1.1",
+      "module_icon": "message-circle",
+      "module_color": "blue",
+      "module_image": "modulo-2.webp",
+      "module_desc": "Artículos, género, presente y negación"
+    },
+    {
+      "id": "presente",
+      "number": 10,
+      "level": "a1",
+      "level_title": "A1 — Fundamentos",
+      "module": "construir-frases",
+      "module_number": 2,
+      "module_title": "Construir frases",
+      "title": "Presente",
+      "subtitle": "Conjugación básica",
+      "type": "grammar",
+      "intro": "Aprende a conjugar los verbos en presente, el tiempo más usado en griego.",
+      "concept": "En griego, los verbos se conjugan según la persona, el número y el tiempo. El presente indica una acción que ocurre ahora o de forma habitual.",
+      "table": {
+        "headers": [
+          "Persona",
+          "Verbo: μιλάω (hablar)"
+        ],
+        "rows": [
+          [
+            "Εγώ",
+            "μιλάω (yo hablo)"
+          ],
+          [
+            "Εσύ",
+            "μιλάς (tú hablas)"
+          ],
+          [
+            "Αυτός/Αυτή/Αυτό",
+            "μιλάει (él/ella habla)"
+          ],
+          [
+            "Εμείς",
+            "μιλάμε (nosotros hablamos)"
+          ],
+          [
+            "Εσείς",
+            "μιλάτε (vosotros habláis)"
+          ],
+          [
+            "Αυτοί/Αυτές/Αυτά",
+            "μιλάνε (ellos/ellas hablan)"
+          ]
+        ]
+      },
+      "module_sublevel": "A1.1",
+      "module_icon": "message-circle",
+      "module_color": "blue",
+      "module_image": "modulo-2.webp",
+      "module_desc": "Artículos, género, presente y negación"
+    },
+    {
+      "id": "verbo_eimai",
+      "number": 11,
+      "level": "a1",
+      "level_title": "A1 — Fundamentos",
+      "module": "construir-frases",
+      "module_number": 2,
+      "module_title": "Construir frases",
+      "title": "Είμαι",
+      "subtitle": "Ser · Estar",
+      "type": "grammar",
+      "intro": "'Είμαι' es probablemente el verbo que más vas a usar: sirve tanto para 'ser' como para 'estar', el griego no distingue entre los dos como el español.",
+      "concept": "Es un verbo irregular que hay que memorizar entero, no sigue el patrón de 'μιλάω'. Se usa constantemente: para describirte, decir de dónde eres, o cómo te encuentras.",
+      "table": {
+        "headers": [
+          "Persona",
+          "Είμαι"
+        ],
+        "rows": [
+          [
+            "Εγώ",
+            "είμαι (imé) = yo soy/estoy"
+          ],
+          [
+            "Εσύ",
+            "είσαι (íse) = tú eres/estás"
+          ],
+          [
+            "Αυτός/Αυτή/Αυτό",
+            "είναι (íne) = él/ella es/está"
+          ],
+          [
+            "Εμείς",
+            "είμαστε (ímaste) = nosotros somos/estamos"
+          ],
+          [
+            "Εσείς",
+            "είστε (íste) = vosotros sois/estáis"
+          ],
+          [
+            "Αυτοί/Αυτές/Αυτά",
+            "είναι (íne) = ellos/ellas son/están"
+          ]
+        ]
+      },
+      "module_sublevel": "A1.1",
+      "module_icon": "message-circle",
+      "module_color": "blue",
+      "module_image": "modulo-2.webp",
+      "module_desc": "Artículos, género, presente y negación"
+    },
+    {
+      "id": "verbo_exo",
+      "number": 12,
+      "level": "a1",
+      "level_title": "A1 — Fundamentos",
+      "module": "construir-frases",
+      "module_number": 2,
+      "module_title": "Construir frases",
+      "title": "Έχω",
+      "subtitle": "Tener",
+      "type": "grammar",
+      "intro": "'Έχω' (tener) es otro de los verbos imprescindibles: para hablar de posesiones, edad, o de lo que necesitas.",
+      "concept": "Igual que 'είμαι', es un verbo muy irregular que se usa constantemente, así que merece la pena memorizarlo entero desde ya.",
+      "table": {
+        "headers": [
+          "Persona",
+          "Έχω"
+        ],
+        "rows": [
+          [
+            "Εγώ",
+            "έχω (ejo) = yo tengo"
+          ],
+          [
+            "Εσύ",
+            "έχεις (ejis) = tú tienes"
+          ],
+          [
+            "Αυτός/Αυτή/Αυτό",
+            "έχει (eji) = él/ella tiene"
+          ],
+          [
+            "Εμείς",
+            "έχουμε (éjume) = nosotros tenemos"
+          ],
+          [
+            "Εσείς",
+            "έχετε (éjete) = vosotros tenéis"
+          ],
+          [
+            "Αυτοί/Αυτές/Αυτά",
+            "έχουν (éjun) = ellos/ellas tienen"
+          ]
+        ]
+      },
+      "module_sublevel": "A1.1",
+      "module_icon": "message-circle",
+      "module_color": "blue",
+      "module_image": "modulo-2.webp",
+      "module_desc": "Artículos, género, presente y negación"
+    },
+    {
+      "id": "negacion",
+      "number": 13,
+      "level": "a1",
+      "level_title": "A1 — Fundamentos",
+      "module": "construir-frases",
+      "module_number": 2,
+      "module_title": "Construir frases",
+      "title": "Negación",
+      "subtitle": "Cómo decir que no",
+      "type": "grammar",
+      "intro": "Para negar una frase en griego basta con poner una palabra antes del verbo. Cuál usar depende de si es una afirmación, una orden o una intención.",
+      "concept": "'Δεν' se usa para negar en indicativo (lo normal: 'no hablo', 'no soy'). 'Μην' se usa para negar órdenes o con 'να' (subjuntivo): 'μην έρχεσαι' = no vengas.",
+      "table": {
+        "headers": [
+          "Griego",
+          "Pronunciación",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "δεν",
+            "den",
+            "Δεν μιλάω αγγλικά (den miláo angliká) = No hablo inglés"
+          ],
+          [
+            "δεν",
+            "den",
+            "Δεν είμαι κουρασμένος (den íme kurasménos) = No estoy cansado"
+          ],
+          [
+            "μην",
+            "min",
+            "Μην ανησυχείς (min anisijís) = No te preocupes"
+          ],
+          [
+            "όχι",
+            "óji",
+            "Όχι, ευχαριστώ (óji, efjaristó) = No, gracias"
+          ]
+        ]
+      },
+      "module_sublevel": "A1.1",
+      "module_icon": "message-circle",
+      "module_color": "blue",
+      "module_image": "modulo-2.webp",
+      "module_desc": "Artículos, género, presente y negación"
+    },
+    {
+      "id": "acusativo",
+      "number": 14,
+      "level": "a1",
+      "level_title": "A1 — Fundamentos",
+      "module": "casos-vida-cotidiana",
+      "module_number": 3,
+      "module_title": "Casos y vida cotidiana",
+      "title": "Acusativo",
+      "subtitle": "El caso del objeto directo",
+      "type": "grammar",
+      "intro": "El griego tiene 'casos': la forma de una palabra cambia según su función en la frase. El acusativo se usa para el objeto directo (lo que recibe la acción) y con la mayoría de preposiciones.",
+      "concept": "El cambio más visible está en el artículo masculino: 'ο' pasa a 'τον'. El femenino y el neutro casi no cambian en singular. Ejemplo: 'Βλέπω τον άντρα' (veo AL hombre) — el sujeto sería 'ο άντρας', pero como objeto directo se convierte en 'τον άντρα'.",
+      "table": {
+        "headers": [
+          "Género",
+          "Nominativo (sujeto)",
+          "Acusativo (objeto)"
+        ],
+        "rows": [
+          [
+            "Masculino",
+            "ο άντρας",
+            "τον άντρα"
+          ],
+          [
+            "Femenino",
+            "η γυναίκα",
+            "τη(ν) γυναίκα"
+          ],
+          [
+            "Neutro",
+            "το παιδί",
+            "το παιδί (igual)"
+          ]
+        ]
+      },
+      "module_sublevel": "A1.2",
+      "module_icon": "calendar",
+      "module_color": "purple",
+      "module_image": "modulo-3.webp",
+      "module_desc": "Casos, hora, compras y vida diaria"
+    },
+    {
+      "id": "genitivo",
+      "number": 15,
+      "level": "a1",
+      "level_title": "A1 — Fundamentos",
+      "module": "casos-vida-cotidiana",
+      "module_number": 3,
+      "module_title": "Casos y vida cotidiana",
+      "title": "Genitivo",
+      "subtitle": "El caso de la posesión",
+      "type": "grammar",
+      "intro": "El genitivo indica posesión ('de quién es algo') y se usa mucho junto a los posesivos que ya aprendiste (μου, σου...).",
+      "concept": "Los tres artículos cambian de forma clara en genitivo: ο→του, η→της, το→του. Se usa para decir 'la casa DE Yorgos' (το σπίτι του Γιώργου) — nota que el nombre propio también cambia.",
+      "table": {
+        "headers": [
+          "Género",
+          "Nominativo",
+          "Genitivo"
+        ],
+        "rows": [
+          [
+            "Masculino",
+            "ο άντρας",
+            "του άντρα"
+          ],
+          [
+            "Femenino",
+            "η γυναίκα",
+            "της γυναίκας"
+          ],
+          [
+            "Neutro",
+            "το παιδί",
+            "του παιδιού"
+          ]
+        ]
+      },
+      "module_sublevel": "A1.2",
+      "module_icon": "calendar",
+      "module_color": "purple",
+      "module_image": "modulo-3.webp",
+      "module_desc": "Casos, hora, compras y vida diaria"
+    },
+    {
+      "id": "adjetivos",
+      "number": 16,
+      "level": "a1",
+      "level_title": "A1 — Fundamentos",
+      "module": "casos-vida-cotidiana",
+      "module_number": 3,
+      "module_title": "Casos y vida cotidiana",
+      "title": "Adjetivos",
+      "subtitle": "Cómo describir personas y cosas",
+      "type": "grammar",
+      "intro": "Los adjetivos concuerdan en género y número con el sustantivo al que acompañan, igual que en español, pero con tres géneros en vez de dos.",
+      "concept": "La mayoría de adjetivos siguen el patrón -ος/-η/-ο (masculino/femenino/neutro). Van normalmente DELANTE del sustantivo, al contrario que muchos adjetivos en español.",
+      "table": {
+        "headers": [
+          "Masculino",
+          "Femenino",
+          "Neutro",
+          "Significado"
+        ],
+        "rows": [
+          [
+            "καλός (kalós)",
+            "καλή (kalí)",
+            "καλό (kaló)",
+            "bueno/a"
+          ],
+          [
+            "μεγάλος (megálos)",
+            "μεγάλη (megáli)",
+            "μεγάλο (megálo)",
+            "grande"
+          ],
+          [
+            "μικρός (mikrós)",
+            "μικρή (mikrí)",
+            "μικρό (mikró)",
+            "pequeño/a"
+          ],
+          [
+            "όμορφος (ómorfos)",
+            "όμορφη (ómorfi)",
+            "όμορφο (ómorfo)",
+            "guapo/a, bonito/a"
+          ]
+        ]
+      },
+      "module_sublevel": "A1.2",
+      "module_icon": "calendar",
+      "module_color": "purple",
+      "module_image": "modulo-3.webp",
+      "module_desc": "Casos, hora, compras y vida diaria"
+    },
+    {
+      "id": "posesivos",
+      "number": 17,
+      "level": "a1",
+      "level_title": "A1 — Fundamentos",
+      "module": "casos-vida-cotidiana",
+      "module_number": 3,
+      "module_title": "Casos y vida cotidiana",
+      "title": "Posesivos",
+      "subtitle": "Preguntar y responder de quién es algo",
+      "type": "phrases",
+      "intro": "Ya sabes decir 'mi casa' o 'tu libro'. Ahora practica preguntando y respondiendo de quién es algo, que es como se usan de verdad en una conversación.",
+      "phrases": [
+        {
+          "greek": "Ποιανού είναι αυτό;",
+          "pron": "Pianú íne aftó?",
+          "es": "¿De quién es esto?"
+        },
+        {
+          "greek": "Είναι δικό μου",
+          "pron": "Íne dikó mu",
+          "es": "Es mío"
+        },
+        {
+          "greek": "Είναι δικό σου",
+          "pron": "Íne dikó su",
+          "es": "Es tuyo"
+        },
+        {
+          "greek": "Είναι δικό του/της",
+          "pron": "Íne dikó tu/tis",
+          "es": "Es de él/de ella"
+        },
+        {
+          "greek": "Αυτό είναι το βιβλίο μου",
+          "pron": "Aftó íne to vivlío mu",
+          "es": "Este es mi libro"
+        },
+        {
+          "greek": "Είναι δικά μας",
+          "pron": "Íne diká mas",
+          "es": "Son nuestros"
+        }
+      ],
+      "module_sublevel": "A1.2",
+      "module_icon": "calendar",
+      "module_color": "purple",
+      "module_image": "modulo-3.webp",
+      "module_desc": "Casos, hora, compras y vida diaria"
+    },
+    {
+      "id": "preposiciones",
+      "number": 18,
+      "level": "a1",
+      "level_title": "A1 — Fundamentos",
+      "module": "casos-vida-cotidiana",
+      "module_number": 3,
+      "module_title": "Casos y vida cotidiana",
+      "title": "Preposiciones",
+      "subtitle": "Dónde están las cosas",
+      "type": "grammar",
+      "intro": "Las preposiciones de lugar te permiten describir dónde está algo o alguien. En griego suelen ir con el sustantivo en acusativo.",
+      "concept": "La preposición 'σε' (se) es la más usada para indicar lugar y se combina con el artículo: σε + το = στο, σε + τη(ν) = στη(ν).",
+      "table": {
+        "headers": [
+          "Griego",
+          "Pronunciación",
+          "Significado"
+        ],
+        "rows": [
+          [
+            "μέσα",
+            "mésa",
+            "dentro"
+          ],
+          [
+            "έξω",
+            "ékso",
+            "fuera"
+          ],
+          [
+            "πάνω",
+            "páno",
+            "encima / arriba"
+          ],
+          [
+            "κάτω",
+            "káto",
+            "debajo / abajo"
+          ],
+          [
+            "δίπλα",
+            "dípla",
+            "al lado"
+          ],
+          [
+            "μπροστά",
+            "brostá",
+            "delante"
+          ],
+          [
+            "πίσω",
+            "píso",
+            "detrás"
+          ],
+          [
+            "κοντά",
+            "kondá",
+            "cerca"
+          ],
+          [
+            "μακριά",
+            "makriá",
+            "lejos"
+          ],
+          [
+            "στο σπίτι",
+            "sto spíti",
+            "en casa"
+          ]
+        ]
+      },
+      "module_sublevel": "A1.2",
+      "module_icon": "calendar",
+      "module_color": "purple",
+      "module_image": "modulo-3.webp",
+      "module_desc": "Casos, hora, compras y vida diaria"
+    },
+    {
+      "id": "hora_fechas",
+      "number": 19,
+      "level": "a1",
+      "level_title": "A1 — Fundamentos",
+      "module": "casos-vida-cotidiana",
+      "module_number": 3,
+      "module_title": "Casos y vida cotidiana",
+      "title": "Hora y fechas",
+      "subtitle": "Decir la hora y el día",
+      "type": "grammar",
+      "intro": "Preguntar y decir la hora es una de las cosas más útiles del día a día. Aquí tienes la estructura básica y los días de la semana.",
+      "concept": "Para decir la hora en punto se usa 'είναι' + número + 'η ώρα'. Para las horas y media/cuarto se añade 'και μισή' (y media) o 'και τέταρτο' (y cuarto).",
+      "tables": [
+        {
+          "title": "La hora",
+          "headers": [
+            "Griego",
+            "Pronunciación",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "Τι ώρα είναι;",
+              "Ti óra íne?",
+              "¿Qué hora es?"
+            ],
+            [
+              "Είναι μία η ώρα",
+              "Íne mía i óra",
+              "Es la una"
+            ],
+            [
+              "Είναι τρεις η ώρα",
+              "Íne tris i óra",
+              "Son las tres"
+            ],
+            [
+              "και μισή",
+              "ke misí",
+              "y media"
+            ],
+            [
+              "και τέταρτο",
+              "ke tétarto",
+              "y cuarto"
+            ],
+            [
+              "παρά τέταρτο",
+              "pará tétarto",
+              "menos cuarto"
+            ]
+          ]
+        },
+        {
+          "title": "Los días de la semana",
+          "headers": [
+            "Griego",
+            "Pronunciación",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "Δευτέρα",
+              "Deftéra",
+              "Lunes"
+            ],
+            [
+              "Τρίτη",
+              "Tríti",
+              "Martes"
+            ],
+            [
+              "Τετάρτη",
+              "Tetárti",
+              "Miércoles"
+            ],
+            [
+              "Πέμπτη",
+              "Pémpti",
+              "Jueves"
+            ],
+            [
+              "Παρασκευή",
+              "Paraskeví",
+              "Viernes"
+            ],
+            [
+              "Σάββατο",
+              "Sávato",
+              "Sábado"
+            ],
+            [
+              "Κυριακή",
+              "Kiriakí",
+              "Domingo"
+            ]
+          ]
+        }
+      ],
+      "module_sublevel": "A1.2",
+      "module_icon": "calendar",
+      "module_color": "purple",
+      "module_image": "modulo-3.webp",
+      "module_desc": "Casos, hora, compras y vida diaria"
+    },
+    {
+      "id": "compras_dinero",
+      "number": 20,
+      "level": "a1",
+      "level_title": "A1 — Fundamentos",
+      "module": "casos-vida-cotidiana",
+      "module_number": 3,
+      "module_title": "Casos y vida cotidiana",
+      "title": "Compras y dinero",
+      "subtitle": "En la tienda",
+      "type": "phrases",
+      "intro": "Con estas frases puedes ir de compras sin problema: preguntar precios, tallas, y pagar.",
+      "phrases": [
+        {
+          "greek": "Πόσο κάνει αυτό;",
+          "pron": "Póso káni aftó?",
+          "es": "¿Cuánto cuesta esto?"
+        },
+        {
+          "greek": "Είναι πολύ ακριβό",
+          "pron": "Íne polí akrivó",
+          "es": "Es muy caro"
+        },
+        {
+          "greek": "Έχετε κάτι πιο φτηνό;",
+          "pron": "Éjete káti pio ftinó?",
+          "es": "¿Tiene algo más barato?"
+        },
+        {
+          "greek": "Θα το πάρω",
+          "pron": "Za to páro",
+          "es": "Me lo llevo"
+        },
+        {
+          "greek": "Δέχεστε κάρτα;",
+          "pron": "Déjeste kárta?",
+          "es": "¿Aceptan tarjeta?"
+        },
+        {
+          "greek": "Μόνο μετρητά",
+          "pron": "Móno metritá",
+          "es": "Solo efectivo"
+        },
+        {
+          "greek": "Μπορώ να το αλλάξω;",
+          "pron": "Boró na to aláxo?",
+          "es": "¿Puedo cambiarlo?"
+        },
+        {
+          "greek": "Η απόδειξη, παρακαλώ",
+          "pron": "I apódiksi, parakaló",
+          "es": "El recibo, por favor"
+        }
+      ],
+      "module_sublevel": "A1.2",
+      "module_icon": "calendar",
+      "module_color": "purple",
+      "module_image": "modulo-3.webp",
+      "module_desc": "Casos, hora, compras y vida diaria"
+    },
+    {
+      "id": "restaurante_cafeteria",
+      "number": 21,
+      "level": "a2",
+      "level_title": "A2 — Desenvolverse",
+      "module": "vida-real",
+      "module_number": 4,
+      "module_title": "Vida real",
+      "title": "Restaurante y cafetería",
+      "subtitle": "Pedir y pagar",
+      "type": "phrases",
+      "intro": "La taberna es el centro de la vida social griega. Con estas frases te desenvuelves de principio a fin: desde sentarte hasta pedir la cuenta.",
+      "phrases": [
+        {
+          "greek": "Ένα τραπέζι για δύο, παρακαλώ",
+          "pron": "Éna trapézi ya dío, parakaló",
+          "es": "Una mesa para dos, por favor"
+        },
+        {
+          "greek": "Τον κατάλογο, παρακαλώ",
+          "pron": "Ton katálogo, parakaló",
+          "es": "La carta, por favor"
+        },
+        {
+          "greek": "Τι μας προτείνετε;",
+          "pron": "Ti mas protínete?",
+          "es": "¿Qué nos recomienda?"
+        },
+        {
+          "greek": "Θα ήθελα...",
+          "pron": "Za íthela...",
+          "es": "Me gustaría..."
+        },
+        {
+          "greek": "Έναν καφέ, παρακαλώ",
+          "pron": "Énan kafé, parakaló",
+          "es": "Un café, por favor"
+        },
+        {
+          "greek": "Χωρίς ζάχαρη",
+          "pron": "Jorís zájari",
+          "es": "Sin azúcar"
+        },
+        {
+          "greek": "Είμαι χορτοφάγος",
+          "pron": "Íme jortofágos",
+          "es": "Soy vegetariano/a"
+        },
+        {
+          "greek": "Ήταν πολύ νόστιμο",
+          "pron": "Ítan polí nóstimo",
+          "es": "Estaba muy rico"
+        },
+        {
+          "greek": "Τον λογαριασμό, παρακαλώ",
+          "pron": "Ton logariazmó, parakaló",
+          "es": "La cuenta, por favor"
+        },
+        {
+          "greek": "Καλή όρεξη",
+          "pron": "Kalí órexi",
+          "es": "Buen provecho"
+        },
+        {
+          "greek": "Στην υγειά μας!",
+          "pron": "Stin iyá mas!",
+          "es": "¡Salud! (brindis)"
+        }
+      ],
+      "module_sublevel": "A2.1",
+      "module_icon": "map-pin",
+      "module_color": "orange",
+      "module_image": "modulo-4.webp",
+      "module_desc": "Restaurante, casa, ciudad, transporte y viajes"
+    },
+    {
+      "id": "casa",
+      "number": 22,
+      "level": "a2",
+      "level_title": "A2 — Desenvolverse",
+      "module": "vida-real",
+      "module_number": 4,
+      "module_title": "Vida real",
+      "title": "Casa",
+      "subtitle": "Habitaciones y objetos",
+      "type": "grammar",
+      "intro": "Vocabulario para hablar de dónde vives, describir tu casa o buscar alojamiento.",
+      "concept": "Fíjate en que casi todas las palabras de la casa son neutras (το): σπίτι, δωμάτιο, μπάνιο, ψυγείο. Es un patrón útil para acordarte del artículo.",
+      "table": {
+        "headers": [
+          "Griego",
+          "Pronunciación",
+          "Significado"
+        ],
+        "rows": [
+          [
+            "το σπίτι",
+            "to spíti",
+            "la casa"
+          ],
+          [
+            "το διαμέρισμα",
+            "to diamérizma",
+            "el apartamento"
+          ],
+          [
+            "το δωμάτιο",
+            "to domátio",
+            "la habitación"
+          ],
+          [
+            "η κουζίνα",
+            "i kuzína",
+            "la cocina"
+          ],
+          [
+            "το μπάνιο",
+            "to bánio",
+            "el baño"
+          ],
+          [
+            "το σαλόνι",
+            "to salóni",
+            "el salón"
+          ],
+          [
+            "το κρεβάτι",
+            "to kreváti",
+            "la cama"
+          ],
+          [
+            "το τραπέζι",
+            "to trapézi",
+            "la mesa"
+          ],
+          [
+            "η καρέκλα",
+            "i karékla",
+            "la silla"
+          ],
+          [
+            "η πόρτα",
+            "i pórta",
+            "la puerta"
+          ],
+          [
+            "το παράθυρο",
+            "to paráziro",
+            "la ventana"
+          ],
+          [
+            "ο κήπος",
+            "o kípos",
+            "el jardín"
+          ]
+        ]
+      },
+      "module_sublevel": "A2.1",
+      "module_icon": "map-pin",
+      "module_color": "orange",
+      "module_image": "modulo-4.webp",
+      "module_desc": "Restaurante, casa, ciudad, transporte y viajes"
+    },
+    {
+      "id": "familia",
+      "number": 23,
+      "level": "a2",
+      "level_title": "A2 — Desenvolverse",
+      "module": "vida-real",
+      "module_number": 4,
+      "module_title": "Vida real",
+      "title": "Familia",
+      "subtitle": "Hablar de los tuyos",
+      "type": "grammar",
+      "intro": "La familia es tema de conversación constante en Grecia. Aquí tienes el vocabulario y cómo usarlo en frases.",
+      "concept": "Para decir 'mi madre' o 'mi hermano' usas los posesivos que ya conoces, siempre detrás: 'η μητέρα μου', 'ο αδερφός μου'.",
+      "tables": [
+        {
+          "title": "Vocabulario",
+          "headers": [
+            "Griego",
+            "Pronunciación",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "η οικογένεια",
+              "i ikoyénia",
+              "la familia"
+            ],
+            [
+              "η μητέρα",
+              "i mitéra",
+              "la madre"
+            ],
+            [
+              "ο πατέρας",
+              "o patéras",
+              "el padre"
+            ],
+            [
+              "ο αδερφός",
+              "o aderfós",
+              "el hermano"
+            ],
+            [
+              "η αδερφή",
+              "i aderfí",
+              "la hermana"
+            ],
+            [
+              "ο γιος",
+              "o yos",
+              "el hijo"
+            ],
+            [
+              "η κόρη",
+              "i kóri",
+              "la hija"
+            ],
+            [
+              "ο παππούς",
+              "o papús",
+              "el abuelo"
+            ],
+            [
+              "η γιαγιά",
+              "i yayá",
+              "la abuela"
+            ],
+            [
+              "ο άντρας μου",
+              "o ándras mu",
+              "mi marido"
+            ],
+            [
+              "η γυναίκα μου",
+              "i yinéka mu",
+              "mi mujer"
+            ]
+          ]
+        },
+        {
+          "title": "Frases útiles",
+          "headers": [
+            "Griego",
+            "Pronunciación",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "Έχεις αδέρφια;",
+              "Éjis adérfia?",
+              "¿Tienes hermanos?"
+            ],
+            [
+              "Έχω δύο αδερφές",
+              "Éjo dío aderfés",
+              "Tengo dos hermanas"
+            ],
+            [
+              "Είσαι παντρεμένος;",
+              "Íse pandreménos?",
+              "¿Estás casado?"
+            ],
+            [
+              "Έχω δύο παιδιά",
+              "Éjo dío pediá",
+              "Tengo dos hijos"
+            ]
+          ]
+        }
+      ],
+      "module_sublevel": "A2.1",
+      "module_icon": "map-pin",
+      "module_color": "orange",
+      "module_image": "modulo-4.webp",
+      "module_desc": "Restaurante, casa, ciudad, transporte y viajes"
+    },
+    {
+      "id": "ciudad",
+      "number": 24,
+      "level": "a2",
+      "level_title": "A2 — Desenvolverse",
+      "module": "vida-real",
+      "module_number": 4,
+      "module_title": "Vida real",
+      "title": "Ciudad",
+      "subtitle": "Sitios y lugares",
+      "type": "grammar",
+      "intro": "Los sitios que necesitas localizar en cualquier ciudad griega.",
+      "concept": "Muchos nombres de lugares griegos te sonarán del español: φαρμακείο (farmacia), μουσείο (museo), νοσοκομείο (hospital). La terminación -είο es muy común en lugares.",
+      "table": {
+        "headers": [
+          "Griego",
+          "Pronunciación",
+          "Significado"
+        ],
+        "rows": [
+          [
+            "η πόλη",
+            "i póli",
+            "la ciudad"
+          ],
+          [
+            "ο δρόμος",
+            "o drómos",
+            "la calle"
+          ],
+          [
+            "η πλατεία",
+            "i platía",
+            "la plaza"
+          ],
+          [
+            "η τράπεζα",
+            "i trápeza",
+            "el banco"
+          ],
+          [
+            "το φαρμακείο",
+            "to farmakío",
+            "la farmacia"
+          ],
+          [
+            "το νοσοκομείο",
+            "to nosokomío",
+            "el hospital"
+          ],
+          [
+            "το μουσείο",
+            "to musío",
+            "el museo"
+          ],
+          [
+            "η αγορά",
+            "i agorá",
+            "el mercado"
+          ],
+          [
+            "το ξενοδοχείο",
+            "to ksenodojío",
+            "el hotel"
+          ],
+          [
+            "η εκκλησία",
+            "i eklisía",
+            "la iglesia"
+          ],
+          [
+            "το πάρκο",
+            "to párko",
+            "el parque"
+          ],
+          [
+            "η παραλία",
+            "i paralía",
+            "la playa"
+          ]
+        ]
+      },
+      "module_sublevel": "A2.1",
+      "module_icon": "map-pin",
+      "module_color": "orange",
+      "module_image": "modulo-4.webp",
+      "module_desc": "Restaurante, casa, ciudad, transporte y viajes"
+    },
+    {
+      "id": "direcciones",
+      "number": 25,
+      "level": "a2",
+      "level_title": "A2 — Desenvolverse",
+      "module": "vida-real",
+      "module_number": 4,
+      "module_title": "Vida real",
+      "title": "Direcciones",
+      "subtitle": "Preguntar y entender el camino",
+      "type": "phrases",
+      "intro": "Preguntar cómo llegar a un sitio, y sobre todo entender la respuesta, que suele ser lo difícil.",
+      "phrases": [
+        {
+          "greek": "Πού είναι...;",
+          "pron": "Pu íne...?",
+          "es": "¿Dónde está...?"
+        },
+        {
+          "greek": "Πώς πάω στο κέντρο;",
+          "pron": "Pos páo sto kéndro?",
+          "es": "¿Cómo voy al centro?"
+        },
+        {
+          "greek": "Είναι μακριά;",
+          "pron": "Íne makriá?",
+          "es": "¿Está lejos?"
+        },
+        {
+          "greek": "Ευθεία",
+          "pron": "Efzía",
+          "es": "Todo recto"
+        },
+        {
+          "greek": "Δεξιά",
+          "pron": "Deksiá",
+          "es": "A la derecha"
+        },
+        {
+          "greek": "Αριστερά",
+          "pron": "Aristerá",
+          "es": "A la izquierda"
+        },
+        {
+          "greek": "Στρίψτε δεξιά",
+          "pron": "Strípste deksiá",
+          "es": "Gire a la derecha"
+        },
+        {
+          "greek": "Στη γωνία",
+          "pron": "Sti gonía",
+          "es": "En la esquina"
+        },
+        {
+          "greek": "Χάθηκα",
+          "pron": "Játhika",
+          "es": "Me he perdido"
+        },
+        {
+          "greek": "Μπορείτε να μου δείξετε στον χάρτη;",
+          "pron": "Boríte na mu díksete ston járti?",
+          "es": "¿Puede enseñármelo en el mapa?"
+        }
+      ],
+      "module_sublevel": "A2.1",
+      "module_icon": "map-pin",
+      "module_color": "orange",
+      "module_image": "modulo-4.webp",
+      "module_desc": "Restaurante, casa, ciudad, transporte y viajes"
+    },
+    {
+      "id": "transporte",
+      "number": 26,
+      "level": "a2",
+      "level_title": "A2 — Desenvolverse",
+      "module": "vida-real",
+      "module_number": 4,
+      "module_title": "Vida real",
+      "title": "Transporte",
+      "subtitle": "Moverte por el país",
+      "type": "phrases",
+      "intro": "Para comprar billetes, coger el metro en Atenas o el ferry a las islas.",
+      "phrases": [
+        {
+          "greek": "Ένα εισιτήριο, παρακαλώ",
+          "pron": "Éna isitírio, parakaló",
+          "es": "Un billete, por favor"
+        },
+        {
+          "greek": "Με επιστροφή",
+          "pron": "Me epistrofí",
+          "es": "De ida y vuelta"
+        },
+        {
+          "greek": "Πού είναι η στάση;",
+          "pron": "Pu íne i stási?",
+          "es": "¿Dónde está la parada?"
+        },
+        {
+          "greek": "Τι ώρα φεύγει το τρένο;",
+          "pron": "Ti óra févyi to tréno?",
+          "es": "¿A qué hora sale el tren?"
+        },
+        {
+          "greek": "Πόσο κάνει η διαδρομή;",
+          "pron": "Póso káni i diadromí?",
+          "es": "¿Cuánto dura el trayecto?"
+        },
+        {
+          "greek": "Το λεωφορείο",
+          "pron": "To leoforío",
+          "es": "El autobús"
+        },
+        {
+          "greek": "Το μετρό",
+          "pron": "To metró",
+          "es": "El metro"
+        },
+        {
+          "greek": "Το πλοίο",
+          "pron": "To plío",
+          "es": "El barco / ferry"
+        },
+        {
+          "greek": "Το ταξί",
+          "pron": "To taxí",
+          "es": "El taxi"
+        },
+        {
+          "greek": "Στο αεροδρόμιο, παρακαλώ",
+          "pron": "Sto aerodrómio, parakaló",
+          "es": "Al aeropuerto, por favor"
+        }
+      ],
+      "module_sublevel": "A2.1",
+      "module_icon": "map-pin",
+      "module_color": "orange",
+      "module_image": "modulo-4.webp",
+      "module_desc": "Restaurante, casa, ciudad, transporte y viajes"
+    },
+    {
+      "id": "viajes",
+      "number": 27,
+      "level": "a2",
+      "level_title": "A2 — Desenvolverse",
+      "module": "vida-real",
+      "module_number": 4,
+      "module_title": "Vida real",
+      "title": "Viajes",
+      "subtitle": "Hotel y turismo",
+      "type": "phrases",
+      "intro": "Reservar, alojarte y resolver lo típico que surge viajando por Grecia.",
+      "phrases": [
+        {
+          "greek": "Έχετε δωμάτια;",
+          "pron": "Éjete domátia?",
+          "es": "¿Tienen habitaciones?"
+        },
+        {
+          "greek": "Έχω κάνει κράτηση",
+          "pron": "Éjo káni krátisi",
+          "es": "Tengo una reserva"
+        },
+        {
+          "greek": "Για δύο νύχτες",
+          "pron": "Ya dío níjtes",
+          "es": "Para dos noches"
+        },
+        {
+          "greek": "Συμπεριλαμβάνεται το πρωινό;",
+          "pron": "Simberilamvánete to proinó?",
+          "es": "¿Incluye el desayuno?"
+        },
+        {
+          "greek": "Έχετε wifi;",
+          "pron": "Éjete wifi?",
+          "es": "¿Tienen wifi?"
+        },
+        {
+          "greek": "Τι αξίζει να δω εδώ;",
+          "pron": "Ti axízi na do edó?",
+          "es": "¿Qué merece la pena ver aquí?"
+        },
+        {
+          "greek": "Πόσο κοστίζει η είσοδος;",
+          "pron": "Póso kostízi i ísodos?",
+          "es": "¿Cuánto cuesta la entrada?"
+        },
+        {
+          "greek": "Μπορώ να βγάλω φωτογραφία;",
+          "pron": "Boró na vgálo fotografía?",
+          "es": "¿Puedo hacer una foto?"
+        },
+        {
+          "greek": "Καλό ταξίδι",
+          "pron": "Kaló taxídi",
+          "es": "Buen viaje"
+        }
+      ],
+      "module_sublevel": "A2.1",
+      "module_icon": "map-pin",
+      "module_color": "orange",
+      "module_image": "modulo-4.webp",
+      "module_desc": "Restaurante, casa, ciudad, transporte y viajes"
+    },
+    {
+      "id": "na_verbo",
+      "number": 28,
+      "level": "a2",
+      "level_title": "A2 — Desenvolverse",
+      "module": "dominar-verbos",
+      "module_number": 5,
+      "module_title": "Dominar los verbos",
+      "title": "να + verbo",
+      "subtitle": "El subjuntivo griego",
+      "type": "grammar",
+      "intro": "El griego no tiene infinitivo. Donde en español dices 'quiero comer', en griego dices literalmente 'quiero que coma': θέλω να φάω. Esta construcción con 'να' es una de las más usadas del idioma.",
+      "concept": "Cuando dos verbos van seguidos, el segundo NO va en infinitivo: va precedido de 'να' y conjugado en la misma persona que el primero. 'Θέλω να πάω' = quiero ir (lit. quiero que vaya).",
+      "table": {
+        "headers": [
+          "Griego",
+          "Pronunciación",
+          "Significado"
+        ],
+        "rows": [
+          [
+            "Θέλω να πάω",
+            "Zélo na páo",
+            "Quiero ir"
+          ],
+          [
+            "Θέλεις να φας;",
+            "Zélis na fas?",
+            "¿Quieres comer?"
+          ],
+          [
+            "Μπορώ να βοηθήσω",
+            "Boró na voizíso",
+            "Puedo ayudar"
+          ],
+          [
+            "Πρέπει να φύγω",
+            "Prépi na fígo",
+            "Tengo que irme"
+          ],
+          [
+            "Ξέρω να μαγειρεύω",
+            "Kséro na mayirévo",
+            "Sé cocinar"
+          ],
+          [
+            "Πάω να δω",
+            "Páo na do",
+            "Voy a ver"
+          ]
+        ]
+      },
+      "module_sublevel": "A2.1",
+      "module_icon": "hourglass",
+      "module_color": "red",
+      "module_image": "modulo-5.webp",
+      "module_desc": "Aoristo, imperfecto, να, θα e imperativo"
+    },
+    {
+      "id": "aoristo",
+      "number": 29,
+      "level": "a2",
+      "level_title": "A2 — Desenvolverse",
+      "module": "dominar-verbos",
+      "module_number": 5,
+      "module_title": "Dominar los verbos",
+      "title": "Aoristo",
+      "subtitle": "El pasado puntual",
+      "type": "grammar",
+      "intro": "El aoristo es el pasado de las acciones terminadas, que ocurrieron una vez y se acabaron. Equivale a nuestro pretérito indefinido: 'comí', 'fui', 'hablé'.",
+      "concept": "El aoristo suele desplazar el acento hacia el principio de la palabra y añade una 'σ' antes de la terminación. Ojo: en 1ª, 2ª y 3ª persona del singular aparece una 'έ-' delante (aumento), que desaparece en plural.",
+      "table": {
+        "headers": [
+          "Persona",
+          "μιλάω → aoristo",
+          "Significado"
+        ],
+        "rows": [
+          [
+            "Εγώ",
+            "μίλησα (mílisa)",
+            "hablé"
+          ],
+          [
+            "Εσύ",
+            "μίλησες (mílises)",
+            "hablaste"
+          ],
+          [
+            "Αυτός/ή/ό",
+            "μίλησε (mílise)",
+            "habló"
+          ],
+          [
+            "Εμείς",
+            "μιλήσαμε (milísame)",
+            "hablamos"
+          ],
+          [
+            "Εσείς",
+            "μιλήσατε (milísate)",
+            "hablasteis"
+          ],
+          [
+            "Αυτοί/ές/ά",
+            "μίλησαν (mílisan)",
+            "hablaron"
+          ]
+        ]
+      },
+      "module_sublevel": "A2.1",
+      "module_icon": "hourglass",
+      "module_color": "red",
+      "module_image": "modulo-5.webp",
+      "module_desc": "Aoristo, imperfecto, να, θα e imperativo"
+    },
+    {
+      "id": "imperfecto",
+      "number": 30,
+      "level": "a2",
+      "level_title": "A2 — Desenvolverse",
+      "module": "dominar-verbos",
+      "module_number": 5,
+      "module_title": "Dominar los verbos",
+      "title": "Imperfecto",
+      "subtitle": "El pasado que dura",
+      "type": "grammar",
+      "intro": "El imperfecto describe acciones repetidas o que duraban en el pasado: 'hablaba todos los días', 'mientras comía'. Equivale a nuestro pretérito imperfecto.",
+      "concept": "Se forma sobre la raíz del presente (sin la 'σ' del aoristo) y también lleva el aumento 'έ-' en singular. Es el tiempo de las descripciones y las costumbres del pasado.",
+      "table": {
+        "headers": [
+          "Persona",
+          "μιλάω → imperfecto",
+          "Significado"
+        ],
+        "rows": [
+          [
+            "Εγώ",
+            "μιλούσα (milúsa)",
+            "hablaba"
+          ],
+          [
+            "Εσύ",
+            "μιλούσες (milúses)",
+            "hablabas"
+          ],
+          [
+            "Αυτός/ή/ό",
+            "μιλούσε (milúse)",
+            "hablaba"
+          ],
+          [
+            "Εμείς",
+            "μιλούσαμε (milúsame)",
+            "hablábamos"
+          ],
+          [
+            "Εσείς",
+            "μιλούσατε (milúsate)",
+            "hablabais"
+          ],
+          [
+            "Αυτοί/ές/ά",
+            "μιλούσαν (milúsan)",
+            "hablaban"
+          ]
+        ]
+      },
+      "module_sublevel": "A2.1",
+      "module_icon": "hourglass",
+      "module_color": "red",
+      "module_image": "modulo-5.webp",
+      "module_desc": "Aoristo, imperfecto, να, θα e imperativo"
+    },
+    {
+      "id": "aoristo_vs_imperfecto",
+      "number": 31,
+      "level": "a2",
+      "level_title": "A2 — Desenvolverse",
+      "module": "dominar-verbos",
+      "module_number": 5,
+      "module_title": "Dominar los verbos",
+      "title": "Aoristo vs imperfecto",
+      "subtitle": "Cuál usar y cuándo",
+      "type": "grammar",
+      "intro": "Buena noticia para ti: esta distinción funciona casi exactamente igual que en español. Si sabes cuándo decir 'comí' y cuándo 'comía', ya sabes usar el aoristo y el imperfecto.",
+      "concept": "Aoristo = acción puntual, terminada, que pasó una vez ('ayer comí pescado'). Imperfecto = acción repetida, habitual o en curso ('de pequeño comía pescado todos los viernes').",
+      "table": {
+        "headers": [
+          "Aoristo (puntual)",
+          "Imperfecto (duradero)",
+          "Diferencia"
+        ],
+        "rows": [
+          [
+            "Έφαγα ψάρι (Comí pescado)",
+            "Έτρωγα ψάρι (Comía pescado)",
+            "una vez / habitualmente"
+          ],
+          [
+            "Πήγα στην Αθήνα (Fui a Atenas)",
+            "Πήγαινα στην Αθήνα (Iba a Atenas)",
+            "un viaje / varios viajes"
+          ],
+          [
+            "Διάβασα το βιβλίο (Leí el libro)",
+            "Διάβαζα το βιβλίο (Leía el libro)",
+            "lo terminé / estaba leyéndolo"
+          ],
+          [
+            "Είδα τον Γιώργο (Vi a Yorgos)",
+            "Έβλεπα τον Γιώργο (Veía a Yorgos)",
+            "un encuentro / lo veía a menudo"
+          ]
+        ]
+      },
+      "module_sublevel": "A2.1",
+      "module_icon": "hourglass",
+      "module_color": "red",
+      "module_image": "modulo-5.webp",
+      "module_desc": "Aoristo, imperfecto, να, θα e imperativo"
+    },
+    {
+      "id": "futuro",
+      "number": 32,
+      "level": "a2",
+      "level_title": "A2 — Desenvolverse",
+      "module": "dominar-verbos",
+      "module_number": 5,
+      "module_title": "Dominar los verbos",
+      "title": "Futuro",
+      "subtitle": "θα + verbo",
+      "type": "grammar",
+      "intro": "El futuro griego es de lo más fácil que hay: se pone 'θα' delante del verbo y ya está. No hay terminaciones nuevas que memorizar.",
+      "concept": "'θα' + aoristo = acción futura puntual ('mañana hablaré con él'). 'θα' + presente = acción futura continua o repetida ('todos los días hablaré con él'). Igual que la distinción aoristo/imperfecto, pero en futuro.",
+      "table": {
+        "headers": [
+          "Persona",
+          "Futuro puntual",
+          "Significado"
+        ],
+        "rows": [
+          [
+            "Εγώ",
+            "θα μιλήσω (za milíso)",
+            "hablaré"
+          ],
+          [
+            "Εσύ",
+            "θα μιλήσεις (za milísis)",
+            "hablarás"
+          ],
+          [
+            "Αυτός/ή/ό",
+            "θα μιλήσει (za milísi)",
+            "hablará"
+          ],
+          [
+            "Εμείς",
+            "θα μιλήσουμε (za milísume)",
+            "hablaremos"
+          ],
+          [
+            "Εσείς",
+            "θα μιλήσετε (za milísete)",
+            "hablaréis"
+          ],
+          [
+            "Αυτοί/ές/ά",
+            "θα μιλήσουν (za milísun)",
+            "hablarán"
+          ]
+        ]
+      },
+      "module_sublevel": "A2.1",
+      "module_icon": "hourglass",
+      "module_color": "red",
+      "module_image": "modulo-5.webp",
+      "module_desc": "Aoristo, imperfecto, να, θα e imperativo"
+    },
+    {
+      "id": "imperativo",
+      "number": 33,
+      "level": "a2",
+      "level_title": "A2 — Desenvolverse",
+      "module": "dominar-verbos",
+      "module_number": 5,
+      "module_title": "Dominar los verbos",
+      "title": "Imperativo",
+      "subtitle": "Dar órdenes e instrucciones",
+      "type": "grammar",
+      "intro": "El imperativo se usa para pedir, mandar o instruir. Tiene una forma para 'tú' y otra para 'vosotros/usted'.",
+      "concept": "La forma de 'tú' suele terminar en -α, -σε o -στε según el verbo; la de 'vosotros/usted' termina casi siempre en -τε. Para negar una orden se usa 'μην', no 'δεν': μην πας = no vayas.",
+      "table": {
+        "headers": [
+          "Verbo",
+          "Tú (informal)",
+          "Vosotros/Usted (formal)"
+        ],
+        "rows": [
+          [
+            "μιλάω (hablar)",
+            "μίλα (míla)",
+            "μιλάτε (miláte)"
+          ],
+          [
+            "έρχομαι (venir)",
+            "έλα (éla)",
+            "ελάτε (eláte)"
+          ],
+          [
+            "κάθομαι (sentarse)",
+            "κάτσε (kátse)",
+            "καθίστε (kazíste)"
+          ],
+          [
+            "βλέπω (ver/mirar)",
+            "κοίτα (kíta)",
+            "κοιτάξτε (kitáxte)"
+          ],
+          [
+            "ανοίγω (abrir)",
+            "άνοιξε (ánikse)",
+            "ανοίξτε (aníkste)"
+          ],
+          [
+            "κλείνω (cerrar)",
+            "κλείσε (klíse)",
+            "κλείστε (klíste)"
+          ],
+          [
+            "περιμένω (esperar)",
+            "περίμενε (perímene)",
+            "περιμένετε (periménete)"
+          ]
+        ]
+      },
+      "module_sublevel": "A2.1",
+      "module_icon": "hourglass",
+      "module_color": "red",
+      "module_image": "modulo-5.webp",
+      "module_desc": "Aoristo, imperfecto, να, θα e imperativo"
+    },
+    {
+      "id": "verbos_irregulares",
+      "number": 34,
+      "level": "a2",
+      "level_title": "A2 — Desenvolverse",
+      "module": "dominar-verbos",
+      "module_number": 5,
+      "module_title": "Dominar los verbos",
+      "title": "Verbos irregulares",
+      "subtitle": "Los que hay que memorizar",
+      "type": "grammar",
+      "intro": "Como en todos los idiomas, los verbos más usados son los más irregulares. Estos no siguen las reglas del aoristo que has aprendido: su pasado hay que memorizarlo aparte.",
+      "concept": "No hay truco: estos seis verbos aparecen en casi cualquier conversación, así que compensa aprenderse sus formas de memoria en vez de intentar deducirlas.",
+      "table": {
+        "headers": [
+          "Presente",
+          "Aoristo (pasado)",
+          "Significado"
+        ],
+        "rows": [
+          [
+            "είμαι (íme)",
+            "ήμουν (ímun)",
+            "ser/estar → era/estuve"
+          ],
+          [
+            "έχω (ejo)",
+            "είχα (íja)",
+            "tener → tenía/tuve"
+          ],
+          [
+            "πάω (páo)",
+            "πήγα (píga)",
+            "ir → fui"
+          ],
+          [
+            "τρώω (tróo)",
+            "έφαγα (éfaga)",
+            "comer → comí"
+          ],
+          [
+            "βλέπω (vlépo)",
+            "είδα (ída)",
+            "ver → vi"
+          ],
+          [
+            "λέω (léo)",
+            "είπα (ípa)",
+            "decir → dije"
+          ],
+          [
+            "πίνω (píno)",
+            "ήπια (ípia)",
+            "beber → bebí"
+          ],
+          [
+            "δίνω (díno)",
+            "έδωσα (édosa)",
+            "dar → di"
+          ]
+        ]
+      },
+      "module_sublevel": "A2.1",
+      "module_icon": "hourglass",
+      "module_color": "red",
+      "module_image": "modulo-5.webp",
+      "module_desc": "Aoristo, imperfecto, να, θα e imperativo"
+    },
+    {
+      "id": "conectores",
+      "number": 35,
+      "level": "a2",
+      "level_title": "A2 — Desenvolverse",
+      "module": "hablar-naturalmente",
+      "module_number": 6,
+      "module_title": "Hablar naturalmente",
+      "title": "Conectores",
+      "subtitle": "Unir ideas en una frase",
+      "type": "grammar",
+      "intro": "Los conectores son lo que separa hablar con frases sueltas de hablar de verdad. Con estos ya puedes explicar causas, contrastes y condiciones.",
+      "concept": "Fíjate en 'και': además de 'y', se usa muchísimo como muletilla al empezar una frase, igual que el 'y...' del español coloquial.",
+      "table": {
+        "headers": [
+          "Griego",
+          "Pronunciación",
+          "Significado"
+        ],
+        "rows": [
+          [
+            "και",
+            "ke",
+            "y"
+          ],
+          [
+            "αλλά",
+            "allá",
+            "pero"
+          ],
+          [
+            "ή",
+            "i",
+            "o"
+          ],
+          [
+            "γιατί",
+            "yatí",
+            "porque"
+          ],
+          [
+            "επειδή",
+            "epidí",
+            "porque / dado que"
+          ],
+          [
+            "αν",
+            "an",
+            "si (condicional)"
+          ],
+          [
+            "όταν",
+            "ótan",
+            "cuando"
+          ],
+          [
+            "επίσης",
+            "epísis",
+            "también"
+          ],
+          [
+            "όμως",
+            "ómos",
+            "sin embargo"
+          ],
+          [
+            "λοιπόν",
+            "lipón",
+            "entonces / pues"
+          ],
+          [
+            "δηλαδή",
+            "diladí",
+            "es decir"
+          ],
+          [
+            "πριν",
+            "prin",
+            "antes de"
+          ],
+          [
+            "μετά",
+            "metá",
+            "después de"
+          ]
+        ]
+      },
+      "module_sublevel": "A2.2",
+      "module_icon": "message-square",
+      "module_color": "yellow",
+      "module_image": "modulo-6.webp",
+      "module_desc": "Conversación, expresiones coloquiales y modismos"
+    },
+    {
+      "id": "comparativos",
+      "number": 36,
+      "level": "a2",
+      "level_title": "A2 — Desenvolverse",
+      "module": "hablar-naturalmente",
+      "module_number": 6,
+      "module_title": "Hablar naturalmente",
+      "title": "Comparativos",
+      "subtitle": "Comparar personas y cosas",
+      "type": "grammar",
+      "intro": "Para comparar en griego se usa 'πιο' (más) delante del adjetivo, y 'από' (que) para introducir el segundo término.",
+      "concept": "Comparativo: πιο + adjetivo + από (más... que). Superlativo: ο/η/το πιο + adjetivo (el/la más...). Igual que en español, 'bueno' y 'malo' tienen formas irregulares.",
+      "table": {
+        "headers": [
+          "Estructura",
+          "Ejemplo",
+          "Significado"
+        ],
+        "rows": [
+          [
+            "πιο + adjetivo + από",
+            "πιο μεγάλος από (pio megálos apó)",
+            "más grande que"
+          ],
+          [
+            "λιγότερο + adjetivo + από",
+            "λιγότερο ακριβό από (ligótero akrivó apó)",
+            "menos caro que"
+          ],
+          [
+            "τόσο... όσο",
+            "τόσο καλός όσο (tóso kalós óso)",
+            "tan bueno como"
+          ],
+          [
+            "ο/η/το πιο + adjetivo",
+            "ο πιο ψηλός (o pio psilós)",
+            "el más alto"
+          ],
+          [
+            "irregular",
+            "καλύτερος (kalíteros)",
+            "mejor"
+          ],
+          [
+            "irregular",
+            "χειρότερος (jiróteros)",
+            "peor"
+          ]
+        ]
+      },
+      "module_sublevel": "A2.2",
+      "module_icon": "message-square",
+      "module_color": "yellow",
+      "module_image": "modulo-6.webp",
+      "module_desc": "Conversación, expresiones coloquiales y modismos"
+    },
+    {
+      "id": "conversacion_cotidiana",
+      "number": 37,
+      "level": "a2",
+      "level_title": "A2 — Desenvolverse",
+      "module": "hablar-naturalmente",
+      "module_number": 6,
+      "module_title": "Hablar naturalmente",
+      "title": "Conversación cotidiana",
+      "subtitle": "Mantener el diálogo vivo",
+      "type": "phrases",
+      "intro": "Las frases que hacen que una conversación fluya: pedir que repitan, ganar tiempo, mostrar interés.",
+      "phrases": [
+        {
+          "greek": "Συγγνώμη, δεν κατάλαβα",
+          "pron": "Signómi, den katálava",
+          "es": "Perdón, no he entendido"
+        },
+        {
+          "greek": "Μπορείς να το επαναλάβεις;",
+          "pron": "Borís na to epanalávis?",
+          "es": "¿Puedes repetirlo?"
+        },
+        {
+          "greek": "Πιο αργά, παρακαλώ",
+          "pron": "Pio argá, parakaló",
+          "es": "Más despacio, por favor"
+        },
+        {
+          "greek": "Πώς το λες στα ελληνικά;",
+          "pron": "Pos to les sta eliniká?",
+          "es": "¿Cómo se dice en griego?"
+        },
+        {
+          "greek": "Τι σημαίνει αυτό;",
+          "pron": "Ti siméni aftó?",
+          "es": "¿Qué significa esto?"
+        },
+        {
+          "greek": "Μαθαίνω ελληνικά",
+          "pron": "Mazéno eliniká",
+          "es": "Estoy aprendiendo griego"
+        },
+        {
+          "greek": "Σωστά;",
+          "pron": "Sostá?",
+          "es": "¿Verdad? / ¿Correcto?"
+        },
+        {
+          "greek": "Ακριβώς",
+          "pron": "Akrivós",
+          "es": "Exacto"
+        },
+        {
+          "greek": "Δεν ξέρω",
+          "pron": "Den kséro",
+          "es": "No sé"
+        },
+        {
+          "greek": "Φυσικά",
+          "pron": "Fisiká",
+          "es": "Por supuesto"
+        }
+      ],
+      "module_sublevel": "A2.2",
+      "module_icon": "message-square",
+      "module_color": "yellow",
+      "module_image": "modulo-6.webp",
+      "module_desc": "Conversación, expresiones coloquiales y modismos"
+    },
+    {
+      "id": "expresiones_frecuentes",
+      "number": 38,
+      "level": "a2",
+      "level_title": "A2 — Desenvolverse",
+      "module": "hablar-naturalmente",
+      "module_number": 6,
+      "module_title": "Hablar naturalmente",
+      "title": "Expresiones frecuentes",
+      "subtitle": "Lo que oirás todo el rato",
+      "type": "phrases",
+      "intro": "Expresiones que los griegos usan constantemente y que no siempre se traducen literalmente.",
+      "phrases": [
+        {
+          "greek": "Έλα!",
+          "pron": "Éla!",
+          "es": "¡Venga! / ¡Dime! (también al contestar el teléfono)"
+        },
+        {
+          "greek": "Ορίστε;",
+          "pron": "Oríste?",
+          "es": "¿Perdón? / ¿Dígame?"
+        },
+        {
+          "greek": "Εντάξει",
+          "pron": "Endáksi",
+          "es": "Vale / de acuerdo"
+        },
+        {
+          "greek": "Τι λες;",
+          "pron": "Ti les?",
+          "es": "¿Qué dices? / ¿En serio?"
+        },
+        {
+          "greek": "Πάμε!",
+          "pron": "Páme!",
+          "es": "¡Vamos!"
+        },
+        {
+          "greek": "Σιγά σιγά",
+          "pron": "Sigá sigá",
+          "es": "Poco a poco / con calma"
+        },
+        {
+          "greek": "Τι να κάνουμε",
+          "pron": "Ti na kánume",
+          "es": "Qué le vamos a hacer"
+        },
+        {
+          "greek": "Καλή τύχη",
+          "pron": "Kalí tíji",
+          "es": "Buena suerte"
+        },
+        {
+          "greek": "Με την ησυχία σου",
+          "pron": "Me tin isijía su",
+          "es": "Tómate tu tiempo"
+        },
+        {
+          "greek": "Δεν πειράζει",
+          "pron": "Den pirázi",
+          "es": "No pasa nada"
+        }
+      ],
+      "module_sublevel": "A2.2",
+      "module_icon": "message-square",
+      "module_color": "yellow",
+      "module_image": "modulo-6.webp",
+      "module_desc": "Conversación, expresiones coloquiales y modismos"
+    },
+    {
+      "id": "griego_coloquial",
+      "number": 39,
+      "level": "a2",
+      "level_title": "A2 — Desenvolverse",
+      "module": "hablar-naturalmente",
+      "module_number": 6,
+      "module_title": "Hablar naturalmente",
+      "title": "Griego coloquial",
+      "subtitle": "Cómo se habla en la calle",
+      "type": "phrases",
+      "intro": "El griego de verdad, el que se habla entre amigos y que no sale en los libros de texto.",
+      "phrases": [
+        {
+          "greek": "Ρε",
+          "pron": "Re",
+          "es": "Tío / oye (muletilla muy frecuente)"
+        },
+        {
+          "greek": "Τι γίνεται;",
+          "pron": "Ti yínete?",
+          "es": "¿Qué pasa? / ¿Qué tal?"
+        },
+        {
+          "greek": "Όλα καλά",
+          "pron": "Óla kalá",
+          "es": "Todo bien"
+        },
+        {
+          "greek": "Μια χαρά",
+          "pron": "Mia jará",
+          "es": "Estupendo / genial"
+        },
+        {
+          "greek": "Τέλεια!",
+          "pron": "Télia!",
+          "es": "¡Perfecto! / ¡Genial!"
+        },
+        {
+          "greek": "Χαλάρωσε",
+          "pron": "Jaláruse",
+          "es": "Relájate"
+        },
+        {
+          "greek": "Μπράβο σου",
+          "pron": "Brávo su",
+          "es": "Bien hecho"
+        },
+        {
+          "greek": "Σοβαρά;",
+          "pron": "Sovará?",
+          "es": "¿En serio?"
+        },
+        {
+          "greek": "Κρίμα",
+          "pron": "Kríma",
+          "es": "Qué pena / qué lástima"
+        },
+        {
+          "greek": "Άντε!",
+          "pron": "Ánde!",
+          "es": "¡Venga ya! / ¡Anda!"
+        }
+      ],
+      "module_sublevel": "A2.2",
+      "module_icon": "message-square",
+      "module_color": "yellow",
+      "module_image": "modulo-6.webp",
+      "module_desc": "Conversación, expresiones coloquiales y modismos"
+    },
+    {
+      "id": "modismos",
+      "number": 40,
+      "level": "a2",
+      "level_title": "A2 — Desenvolverse",
+      "module": "hablar-naturalmente",
+      "module_number": 6,
+      "module_title": "Hablar naturalmente",
+      "title": "Modismos",
+      "subtitle": "Expresiones que no se traducen literal",
+      "type": "grammar",
+      "intro": "Como en español 'estar en las nubes' no va de meteorología, el griego tiene sus propias expresiones que hay que aprender enteras.",
+      "concept": "Estas expresiones son las que hacen que suenes natural. Si las traduces palabra por palabra no tienen sentido, así que memorízalas como un bloque junto a su significado real.",
+      "table": {
+        "headers": [
+          "Griego",
+          "Literalmente",
+          "Significa"
+        ],
+        "rows": [
+          [
+            "Μου έφυγε το καφάσι",
+            "se me fue la caja",
+            "me quedé de piedra"
+          ],
+          [
+            "Έχω νεύρα",
+            "tengo nervios",
+            "estoy de mal humor"
+          ],
+          [
+            "Τρώει τα νύχια του",
+            "se come las uñas",
+            "está impaciente/nervioso"
+          ],
+          [
+            "Έγινε της κακομοίρας",
+            "se hizo de la desgraciada",
+            "se lió parda"
+          ],
+          [
+            "Πάει το ποτάμι",
+            "va el río",
+            "dejarse llevar"
+          ],
+          [
+            "Μου κόβει",
+            "me corta",
+            "es listo/espabilado"
+          ],
+          [
+            "Σιγά τα λάχανα",
+            "despacio las coles",
+            "¡vaya cosa! (con ironía)"
+          ],
+          [
+            "Κάνει την πάπια",
+            "hace el pato",
+            "se hace el tonto"
+          ]
+        ]
+      },
+      "module_sublevel": "A2.2",
+      "module_icon": "message-square",
+      "module_color": "yellow",
+      "module_image": "modulo-6.webp",
+      "module_desc": "Conversación, expresiones coloquiales y modismos"
+    },
+    {
+      "id": "errores_tipicos",
+      "number": 41,
+      "level": "a2",
+      "level_title": "A2 — Desenvolverse",
+      "module": "hablar-naturalmente",
+      "module_number": 6,
+      "module_title": "Hablar naturalmente",
+      "title": "Errores típicos",
+      "subtitle": "Fallos comunes de hispanohablantes",
+      "type": "grammar",
+      "intro": "Los errores que casi todos los hispanohablantes cometemos al aprender griego. Conocerlos de antemano te ahorra meses de corregirlos.",
+      "concept": "La mayoría vienen de traducir estructuras del español directamente. El griego se parece bastante al español en muchas cosas, y eso hace que las diferencias pasen desapercibidas.",
+      "table": {
+        "headers": [
+          "Error típico",
+          "Correcto",
+          "Por qué"
+        ],
+        "rows": [
+          [
+            "Θέλω τρώω",
+            "Θέλω να φάω",
+            "No hay infinitivo: dos verbos van unidos con 'να'"
+          ],
+          [
+            "το μου σπίτι",
+            "το σπίτι μου",
+            "El posesivo va SIEMPRE detrás del sustantivo"
+          ],
+          [
+            "Olvidar la tilde",
+            "πότε / ποτέ",
+            "El tónos es obligatorio y cambia el significado"
+          ],
+          [
+            "Usar solo dos géneros",
+            "ο / η / το",
+            "El griego tiene tres géneros, no dos"
+          ],
+          [
+            "Βλέπω ο άντρας",
+            "Βλέπω τον άντρα",
+            "El objeto directo va en acusativo"
+          ],
+          [
+            "Pronunciar β como 'b'",
+            "β = 'v'",
+            "La beta griega suena 'v', no 'b'"
+          ],
+          [
+            "μην con indicativo",
+            "δεν μιλάω",
+            "'δεν' para negar hechos, 'μην' para órdenes"
+          ],
+          [
+            "Pronunciar χ como 'ch'",
+            "χ = 'j'",
+            "Suena como la jota española"
+          ]
+        ]
+      },
+      "module_sublevel": "A2.2",
+      "module_icon": "message-square",
+      "module_color": "yellow",
+      "module_image": "modulo-6.webp",
+      "module_desc": "Conversación, expresiones coloquiales y modismos"
+    }
+  ]
+}

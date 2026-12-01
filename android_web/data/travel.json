@@ -1,0 +1,118 @@
+{
+  "categories": [
+    {
+      "id": "basicas",
+      "title": "Básicas",
+      "subtitle": "Lo esencial para empezar",
+      "icon": "message-circle",
+      "phrases": [
+        {"greek": "Ναι / Όχι", "pron": "Ne / Óji", "es": "Sí / No"},
+        {"greek": "Παρακαλώ", "pron": "Parakaló", "es": "Por favor"},
+        {"greek": "Ευχαριστώ", "pron": "Efjaristó", "es": "Gracias"},
+        {"greek": "Συγγνώμη", "pron": "Signómi", "es": "Perdón / Disculpa"},
+        {"greek": "Πού είναι η τουαλέτα;", "pron": "Pu íne i tualéta?", "es": "¿Dónde está el baño?"},
+        {"greek": "Μπορείτε να με βοηθήσετε;", "pron": "Boríte na me voizísete?", "es": "¿Puede ayudarme?"},
+        {"greek": "Δεν καταλαβαίνω", "pron": "Den katalavéno", "es": "No entiendo"},
+        {"greek": "Μιλάτε αγγλικά;", "pron": "Miláte angliká?", "es": "¿Habla inglés?"}
+      ]
+    },
+    {
+      "id": "transporte",
+      "title": "Transporte",
+      "subtitle": "Muévete por Grecia sin problemas",
+      "icon": "bus",
+      "phrases": [
+        {"greek": "Ένα εισιτήριο, παρακαλώ", "pron": "Éna isitírio, parakaló", "es": "Un billete, por favor"},
+        {"greek": "Με επιστροφή", "pron": "Me epistrofí", "es": "De ida y vuelta"},
+        {"greek": "Πού είναι η στάση;", "pron": "Pu íne i stási?", "es": "¿Dónde está la parada?"},
+        {"greek": "Τι ώρα φεύγει το τρένο;", "pron": "Ti óra févyi to tréno?", "es": "¿A qué hora sale el tren?"},
+        {"greek": "Στο αεροδρόμιο, παρακαλώ", "pron": "Sto aerodrómio, parakaló", "es": "Al aeropuerto, por favor"},
+        {"greek": "Πού είναι ο σταθμός;", "pron": "Pu íne o stazmós?", "es": "¿Dónde está la estación?"}
+      ]
+    },
+    {
+      "id": "alojamiento",
+      "title": "Alojamiento",
+      "subtitle": "Pregunta, reserva y descansa",
+      "icon": "bed",
+      "phrases": [
+        {"greek": "Έχετε δωμάτια;", "pron": "Éjete domátia?", "es": "¿Tienen habitaciones?"},
+        {"greek": "Έχω κάνει κράτηση", "pron": "Éjo káni krátisi", "es": "Tengo una reserva"},
+        {"greek": "Συμπεριλαμβάνεται το πρωινό;", "pron": "Simberilamvánete to proinó?", "es": "¿Incluye el desayuno?"},
+        {"greek": "Έχετε wifi;", "pron": "Éjete wifi?", "es": "¿Tienen wifi?"},
+        {"greek": "Πού είναι το ασανσέρ;", "pron": "Pu íne to asansér?", "es": "¿Dónde está el ascensor?"},
+        {"greek": "Θέλω να κάνω check-out", "pron": "Zélo na káno check-out", "es": "Quiero hacer el check-out"}
+      ]
+    },
+    {
+      "id": "comida",
+      "title": "Comida",
+      "subtitle": "Disfruta de la gastronomía griega",
+      "icon": "utensils",
+      "phrases": [
+        {"greek": "Ένα τραπέζι για δύο, παρακαλώ", "pron": "Éna trapézi ya dío, parakaló", "es": "Una mesa para dos, por favor"},
+        {"greek": "Τον κατάλογο, παρακαλώ", "pron": "Ton katálogo, parakaló", "es": "La carta, por favor"},
+        {"greek": "Θα ήθελα...", "pron": "Za íthela...", "es": "Me gustaría..."},
+        {"greek": "Είμαι χορτοφάγος", "pron": "Íme jortofágos", "es": "Soy vegetariano/a"},
+        {"greek": "Τον λογαριασμό, παρακαλώ", "pron": "Ton logariazmó, parakaló", "es": "La cuenta, por favor"},
+        {"greek": "Καλή όρεξη", "pron": "Kalí órexi", "es": "Buen provecho"},
+        {"greek": "Στην υγειά μας!", "pron": "Stin iyá mas!", "es": "¡Salud! (brindis)"}
+      ]
+    },
+    {
+      "id": "direcciones",
+      "title": "Direcciones",
+      "subtitle": "Llega a donde quieras",
+      "icon": "compass",
+      "phrases": [
+        {"greek": "Πού είναι...;", "pron": "Pu íne...?", "es": "¿Dónde está...?"},
+        {"greek": "Πώς πάω στο κέντρο;", "pron": "Pos páo sto kéndro?", "es": "¿Cómo voy al centro?"},
+        {"greek": "Ευθεία", "pron": "Efzía", "es": "Todo recto"},
+        {"greek": "Δεξιά", "pron": "Deksiá", "es": "A la derecha"},
+        {"greek": "Αριστερά", "pron": "Aristerá", "es": "A la izquierda"},
+        {"greek": "Χάθηκα", "pron": "Játhika", "es": "Me he perdido"}
+      ]
+    },
+    {
+      "id": "compras",
+      "title": "Compras",
+      "subtitle": "Lleva un buen recuerdo",
+      "icon": "shopping-bag",
+      "phrases": [
+        {"greek": "Πόσο κάνει αυτό;", "pron": "Póso káni aftó?", "es": "¿Cuánto cuesta esto?"},
+        {"greek": "Δέχεστε κάρτα;", "pron": "Déjeste kárta?", "es": "¿Aceptan tarjeta?"},
+        {"greek": "Έχει έκπτωση;", "pron": "Éji ékptosi?", "es": "¿Tiene descuento?"},
+        {"greek": "Μπορώ να το δοκιμάσω;", "pron": "Boró na to dokimáso?", "es": "¿Puedo probármelo?"},
+        {"greek": "Μπορώ να έχω απόδειξη;", "pron": "Boró na ejo apódiksi?", "es": "¿Puedo tener un recibo?"}
+      ]
+    },
+    {
+      "id": "emergencias",
+      "title": "Emergencias",
+      "subtitle": "Por si acaso",
+      "icon": "shield-alert",
+      "phrases": [
+        {"greek": "Βοήθεια!", "pron": "Voízia!", "es": "¡Ayuda!"},
+        {"greek": "Χρειάζομαι γιατρό", "pron": "Jriázome yiatró", "es": "Necesito un médico"},
+        {"greek": "Καλέστε ασθενοφόρο!", "pron": "Kaléste asthenofóro!", "es": "¡Llame a una ambulancia!"},
+        {"greek": "Έχω χάσει το διαβατήριό μου", "pron": "Éjo jási to diavatírió mu", "es": "He perdido mi pasaporte"},
+        {"greek": "Κλέψανε την τσάντα μου", "pron": "Klépsane tin tsánda mu", "es": "Me han robado el bolso"},
+        {"greek": "Πού είναι το πλησιέστερο νοσοκομείο;", "pron": "Pu íne to plisiéstero nosokomío?", "es": "¿Dónde está el hospital más cercano?"},
+        {"greek": "Καλέστε την αστυνομία!", "pron": "Kaléste tin astinomía!", "es": "¡Llame a la policía!"}
+      ]
+    },
+    {
+      "id": "ocio_turismo",
+      "title": "Ocio y turismo",
+      "subtitle": "Aprovecha cada rincón",
+      "icon": "camera",
+      "phrases": [
+        {"greek": "Τι αξίζει να δω εδώ;", "pron": "Ti axízi na do edó?", "es": "¿Qué merece la pena ver aquí?"},
+        {"greek": "Μπορώ να βγάλω φωτογραφία;", "pron": "Boró na vgálo fotografía?", "es": "¿Puedo hacer una foto?"},
+        {"greek": "Πόσο κοστίζει η είσοδος;", "pron": "Póso kostízi i ísodos?", "es": "¿Cuánto cuesta la entrada?"},
+        {"greek": "Τι ώρα ανοίγει;", "pron": "Ti óra anígi?", "es": "¿A qué hora abre?"},
+        {"greek": "Καλό ταξίδι", "pron": "Kaló taxídi", "es": "Buen viaje"}
+      ]
+    }
+  ]
+}
