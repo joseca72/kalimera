@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "baseUrl": "https://raw.githubusercontent.com/joseca72/kalimera/main/android_web/",
   "files": [
     "index.html",
